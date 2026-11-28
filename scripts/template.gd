@@ -66,6 +66,8 @@ func init_scroll_array():
 func _ready():
 	init()
 	init_header()
+	if Global.practice_index >= 0 and name != "PracticeInfoScreen":
+		title.text = "%s.%s · %s" % [Global.get_masterclass().id, int(Global.get_practice().id) + 1, title.text]
 	# Full descriptions belong on the scrollable Info page, not an unbounded header.
 	title.max_lines_visible = 3
 	title.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
@@ -103,6 +105,7 @@ func get_practice_info_text() -> String:
 	var practice = Global.get_practice()
 	var info = practice.info
 	var lines = PackedStringArray([
+		"Activity: %s.%s" % [Global.get_masterclass().id, int(practice.id) + 1],
 		"Practice ID: " + practice.get("practice_uid", practice.get("source_practice_id", "unspecified")),
 		"Source assignment: " + practice.get("source_practice_id", "unspecified"),
 		"Role: " + ("Optional app adaptation; not required class verification" if practice.get("optional", false) else "Source-linked activity"),
@@ -112,6 +115,10 @@ func get_practice_info_text() -> String:
 		"Source: " + str(info.get("source_audio", "")),
 		"Review: " + str(info.get("review_status", "unverified")), ""
 	])
+	if practice.has("phone_adaptation"):
+		lines.append("Phone delivery: " + practice.phone_adaptation)
+		lines.append("Phone instructions: " + practice.phone.instructions)
+		lines.append("Phone activity completion records participation, not the original verification round or instrument technique.")
 	for window in info.get("source_windows", []):
 		lines.append("%s–%s: %s" % [source_time(window.start), source_time(window.end), window.description])
 	for field in ["audience", "materials", "presentation", "response", "source_instructions", "correction", "completion", "implementation_decisions", "app_adaptations", "uncertainties"]:

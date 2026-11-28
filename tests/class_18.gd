@@ -272,14 +272,16 @@ func check_reference18(practice: Dictionary):
 
 func check_completion18(global, practices: Array):
 	var saved = global.file_data
-	var fake = {18: {}, "formula_progress": {}}
+	var fake = {18: {}, "formula_progress": {}, "phone_progress": {}}
 	global.file_data = fake
 	assert(not global.is_masterclass_finished(18))
 	for practice in practices:
 		if practice.get("optional", false):
 			continue
 		var amount = 30 if practice.get("session", {}).get("kind", "") == "patterns" else maxi(1, int(practice.get("maxHits", 0)))
-		if practice.has("formula"):
+		if practice.has("phone"):
+			fake.phone_progress[global.phone_progress_key(practice)] = {"attempts": 1}
+		elif practice.has("formula"):
 			fake.formula_progress[global.formula_progress_key(practice)] = amount
 		else:
 			fake[18][practice.id] = amount

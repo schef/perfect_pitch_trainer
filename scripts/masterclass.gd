@@ -10,9 +10,11 @@ func init_scroll_array():
 	scroll_array.add_child(generate_button(ElementIndex.BACK, "<-", "on_button_pressed"))
 	var ElementIndex = 0
 	for practice in Global.get_practices():
-		var text = Global.get_field_from_object(practice, "title")
+		var text = "%s.%s · %s" % [Global.get_field("id"), int(practice.id) + 1, Global.get_field_from_object(practice, "title")]
 		if practice.get("optional", false):
 			text += " [optional]"
+		elif practice.has("phone"):
+			text += " [phone]"
 		elif practice.get("implementation_status", "") == "deferred":
 			text += " [pending]"
 		elif practice.get("implementation_status", "") == "manual_guidance":

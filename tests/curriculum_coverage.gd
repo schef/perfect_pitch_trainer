@@ -38,8 +38,9 @@ func run():
 				assert(practice.info.get(key) == expected[source_id].info[key], "Source Info must remain exact: " + source_id)
 			if source_id not in represented:
 				represented.append(source_id)
-			if practice.get("implementation_status", "") == "deferred":
+			if practice.get("source_delivery_status", practice.get("implementation_status", "")) == "deferred":
 				assert(number == 12 and not practice.has("formula"), "Unresolved collections must not be guessed")
+				assert(practice.has("phone") and practice.phone.choose_pool, "Unresolved source pool still has configurable phone delivery")
 				deferred += 1
 		assert(represented.size() == expected.size(), "No source assignment may silently disappear")
 		covered += represented.size()

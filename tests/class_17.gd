@@ -219,7 +219,7 @@ func check_first_recall17(practice: Dictionary):
 
 func check_required_completion17(global, practices: Array):
 	var saved = global.file_data
-	var fake = {17: {}, "formula_progress": {}}
+	var fake = {17: {}, "formula_progress": {}, "phone_progress": {}}
 	global.file_data = fake
 	assert(not global.is_masterclass_finished(17))
 	for practice in practices:
@@ -232,7 +232,9 @@ func check_required_completion17(global, practices: Array):
 			amount = 20
 		else:
 			amount = maxi(1, int(practice.get("maxHits", 0)))
-		if practice.has("formula"):
+		if practice.has("phone"):
+			fake.phone_progress[global.phone_progress_key(practice)] = {"attempts": 1}
+		elif practice.has("formula"):
 			fake.formula_progress[global.formula_progress_key(practice)] = amount
 		else:
 			fake[17][practice.id] = amount

@@ -258,23 +258,20 @@ func check_recall_scene(global, practice: Dictionary):
 	await dispose_scene(scene)
 
 func check_manual_scene(practice: Dictionary):
-	assert(practice.practiceType == "GUIDED_PRACTICE")
+	assert(practice.practiceType == "PHONE_PRACTICE")
 	assert(not practice.has("formula"), "Guidance is not a made-up generated test")
 	assert(practice.session.kind == "manual" and practice.session.assessment == "self_report")
 	for field in ["bpm", "tempo_bpm", "time_limit", "turn_order", "health_score", "readiness_score"]:
 		assert(not practice.has(field) and not practice.session.has(field), "Source guidance must not become invented timing, turns or a health test")
 	assert(practice.get("implementation_status", "") != "deferred")
-	var scene = load("res://scenes/practice_guided_practice.tscn").instantiate()
+	var scene = load("res://scenes/practice_phone_practice.tscn").instantiate()
 	root.get_node("MidiPlayer").allNotesOff()
 	root.add_child(scene)
 	await process_frame
-	var notice = scene.find_child("ManualNotice", true, false)
-	var instructions = scene.find_child("GuidedInstructions", true, false)
-	assert(notice != null and "not verification" in str(notice.text).to_lower())
-	assert(instructions != null and practice.source_practice_id in instructions.text)
-	for step in practice.info.source_instructions:
-		assert(str(step) in instructions.text)
-	assert(scene.find_child("ManualComplete", true, false) is Button)
+	var instructions = scene.find_child("PhoneInstructions", true, false)
+	assert(instructions != null and instructions.text == practice.phone.instructions)
+	assert(not scene.notes.is_empty())
+	assert(scene.find_child("Check", true, false) is Button or practice.phone.mode == "intonation")
 	assert(root.get_node("MidiPlayer").noteActionQueue.is_empty())
 	# Do NOT emit ManualComplete: logging deliberately writes progress.
 	await dispose_scene(scene)

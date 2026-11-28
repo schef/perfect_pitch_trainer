@@ -1,0 +1,123 @@
+extends SceneTree
+
+var presses := 0
+
+func _initialize():
+	call_deferred("run")
+
+func settle():
+	for i in 8:
+		await process_frame
+
+func pointer_down(position: Vector2):
+	var event = InputEventMouseButton.new()
+	event.button_index = MOUSE_BUTTON_LEFT
+	event.pressed = true
+	event.position = position
+	Input.parse_input_event(event)
+
+func pointer_up(position: Vector2):
+	var event = InputEventMouseButton.new()
+	event.button_index = MOUSE_BUTTON_LEFT
+	event.position = position
+	Input.parse_input_event(event)
+
+func run():
+	root.size = Vector2i(540, 960)
+	Input.emulate_touch_from_mouse = true
+	Input.emulate_mouse_from_touch = true
+	root.get_node("TouchControls").touch_mode = true
+	var display = load("res://components/display.tscn").instantiate()
+	root.add_child(display)
+	var scroll = display.get_node("ScrollContainer")
+	var list = display.get_node("ScrollContainer/MarginContainer/VBoxContainer/ScrollArray")
+	for i in 20:
+		var button = load("res://components/button.tscn").instantiate()
+		button.text = "Choice %d" % i
+		button.pressed.connect(func(): presses += 1)
+		list.add_child(button)
+	await settle()
+	scroll.scroll_vertical = 300
+	await settle()
+	var scale = Vector2(root.size) / root.get_visible_rect().size
+	var button = list.get_child(1)
+	for test_case in [
+		{"toggle": false, "selected": false},
+		{"toggle": true, "selected": false},
+		{"toggle": true, "selected": true},
+	]:
+		presses = 0
+		button.toggle_mode = test_case.toggle
+		if test_case.toggle:
+			button.set_pressed_no_signal(test_case.selected)
+		scroll.scroll_vertical = 300
+		await settle()
+		var position = button.get_global_rect().get_center() * scale
+		var old_scroll = scroll.scroll_vertical
+		var original_normal = button.get_theme_stylebox("normal")
+		var original_pressed = button.get_theme_stylebox("pressed")
+		var expected_style = original_pressed if test_case.selected else original_normal
+		pointer_down(position)
+		await process_frame
+		assert(button.get_theme_stylebox("pressed") == expected_style, "Touching before a swipe must not light up the button")
+		assert(button.get_theme_stylebox("normal") == expected_style, "Selected instruments must stay highlighted during touch")
+		for i in 5:
+			var event = InputEventMouseMotion.new()
+			event.button_mask = MOUSE_BUTTON_MASK_LEFT
+			position.y -= 30
+			event.position = position
+			event.relative = Vector2(0, -30)
+			event.velocity = Vector2(0, -300)
+			Input.parse_input_event(event)
+			await process_frame
+		pointer_up(position)
+		await settle()
+		assert(scroll.scroll_vertical > old_scroll + 100, "A swipe starting on a button must scroll")
+		assert(presses == 0, "Swiping must not activate the button")
+		assert(button.button_pressed == test_case.selected, "Swiping must not change instrument selection")
+		assert(button.get_theme_stylebox("normal") == original_normal)
+		assert(button.get_theme_stylebox("pressed") == original_pressed)
+		assert(not button.has_meta("touch_appearance"), "Scroll cancellation must restore button styling")
+		scroll.scroll_vertical = 300
+		await settle()
+		position = button.get_global_rect().get_center() * scale
+		pointer_down(position)
+		await process_frame
+		pointer_up(position)
+		await settle()
+		assert(presses == 1, "An ordinary tap must still activate the button exactly once")
+		assert(button.button_pressed == (test_case.toggle and not test_case.selected))
+		assert(not button.has_meta("touch_appearance"), "Taps must restore selected/unselected artwork")
+		assert(button.get_theme_stylebox("pressed") == original_pressed)
+	var coverage = load("res://components/comment.tscn").instantiate()
+	coverage.text = "Coverage and source information. Swipe this text to scroll the entire page.\n".repeat(60)
+	list.add_child(coverage)
+	list.move_child(coverage, 0)
+	await settle()
+	scroll.scroll_vertical = 500
+	await settle()
+	assert(coverage.mouse_filter == Control.MOUSE_FILTER_PASS)
+	assert(not coverage.scroll_active)
+	var text_position = Vector2(root.size.x * 0.5, root.size.y * 0.65)
+	var old_scroll = scroll.scroll_vertical
+	var old_presses = presses
+	pointer_down(text_position)
+	for i in 5:
+		var event = InputEventMouseMotion.new()
+		event.button_mask = MOUSE_BUTTON_MASK_LEFT
+		text_position.y -= 30
+		event.position = text_position
+		event.relative = Vector2(0, -30)
+		event.velocity = Vector2(0, -300)
+		Input.parse_input_event(event)
+		await process_frame
+	pointer_up(text_position)
+	await settle()
+	assert(scroll.scroll_vertical > old_scroll + 100, "Swiping coverage text must scroll the page")
+	assert(presses == old_presses)
+	display.queue_free()
+	await process_frame
+	root.get_node("MidiPlayer").synth.queue_free()
+	await create_timer(0.25).timeout
+	print("Touch scrolling passed: no touch-down highlight, selected artwork preserved, button/text swipes and taps work.")
+	quit()

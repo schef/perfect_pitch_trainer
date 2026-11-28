@@ -1,5 +1,23 @@
 # Completed numbered-course implementation
 
+## v2.1.0 source verification
+
+All 21 test scripts passed against a fresh source snapshot with isolated test
+data. This includes all 449 practice entries, 79 phone adaptations across 18
+interaction modes, curriculum coverage, progress preservation, all practice
+layouts at three portrait sizes, wide-to-phone keyboard resizing, and touch
+scrolling without temporary button highlights or changed instrument selection.
+
+Android version code is 5. Platform export checks and device-testing limitations
+are recorded in the v2.1.0 release notes. Headless tests do not substitute for a
+physical-phone audio and interaction review.
+
+**Delivery update:** the manual-only model described below has been superseded
+by [PHONE_PRACTICE.md](PHONE_PRACTICE.md). All 79 formerly manual entries now have
+phone interactions; the five unclear guitar assignments have configurable phone
+delivery while their source uncertainty remains. The validation below is the
+earlier implementation baseline, not a device-release claim for this update.
+
 Validated on Linux with Godot 4.7.2. All numbered classes **1–24** are loaded,
 including source-linked manual guidance for earlier assignments previously
 mentioned only in comments. The five supplemental recordings remain source

@@ -227,16 +227,16 @@ func check_interactive(global, practice: Dictionary, number: int):
 	assert_silent(midi)
 
 func check_guided(practice: Dictionary):
-	assert(practice.practiceType == "GUIDED_PRACTICE")
+	assert(practice.practiceType == "PHONE_PRACTICE")
 	assert(practice.session.kind == "manual" and practice.session.target == 1)
 	assert(practice.session.assessment == "self_report")
 	var midi = root.get_node("MidiPlayer")
 	midi.allNotesOff()
-	var scene = load("res://scenes/practice_guided_practice.tscn").instantiate()
+	var scene = load("res://scenes/practice_phone_practice.tscn").instantiate()
 	root.add_child(scene)
 	await process_frame
 	assert_silent(midi)
-	assert(scene.find_child("Keyboard", true, false) == null)
+	assert(not scene.notes.is_empty())
 	scene.queue_free()
 	await process_frame
 

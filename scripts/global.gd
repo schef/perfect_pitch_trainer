@@ -9,6 +9,7 @@ var practice_index = -1
 const FILE_PATH = "user://perfectpitchtrainer.data"
 var file_data = {}
 var practice_owners = {}
+var phone_progress_persistence = true
 
 var color_finished = Color("578754")
 
@@ -49,6 +50,7 @@ func load_root():
 					push_error("Duplicate supplemental practice: " + str(practice.id))
 					continue
 				lesson.practices.append(practice)
+	preload("res://scripts/phone_practice_catalog.gd").apply(root)
 	# Source metadata is substantial; avoid repeated deep-dictionary comparisons
 	# across the full course when reading/writing formula progress.
 	practice_owners.clear()
@@ -203,6 +205,8 @@ func get_practice_by_id(masterclass_id, practice_id) -> Variant:
 
 func is_practice_finished(masterclass_id, practice_id):
 	var practice = get_practice_by_id(masterclass_id, practice_id)
+	if practice.has("phone"):
+		return file_data.get("phone_progress", {}).get(phone_progress_key(practice), {}).get("attempts", 0) > 0
 	if practice.get("implementation_status", "") == "deferred":
 		return false
 	if practice.has("session") and practice.session.kind == "open":
@@ -218,6 +222,25 @@ func is_practice_finished(masterclass_id, practice_id):
 	if (score >= max_hits):
 		return true
 	return false
+
+func phone_progress_key(practice: Dictionary) -> String:
+	return "%s:%s:phone-v1" % [get_masterclass_id_for_practice(practice), practice.id]
+
+func record_phone_attempt(result: String, details: Dictionary = {}, persist: bool = true):
+	if not file_data.has("phone_progress"):
+		file_data.phone_progress = {}
+	var key = phone_progress_key(get_practice())
+	var progress = file_data.phone_progress.get(key, {"attempts": 0, "correct": 0, "history": [], "colors": {}})
+	progress.attempts += 1
+	if result == "correct":
+		progress.correct += 1
+	progress.history.append({"result": result, "details": details.duplicate(true), "time": Time.get_unix_time_from_system()})
+	# Bound local history without discarding aggregate counters or the chart.
+	if progress.history.size() > 200:
+		progress.history.pop_front()
+	file_data.phone_progress[key] = progress
+	if persist and phone_progress_persistence:
+		save_file()
 
 func formula_progress_key(practice: Dictionary) -> String:
 	# Leave old counters intact, but do not present them as verified formula progress.

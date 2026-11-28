@@ -2,7 +2,6 @@ extends Node
 
 var pitchList = []
 var textbox
-var initialized = false
 var button_callback: Callable
 
 func find_node_by_name(root, name):
@@ -15,7 +14,7 @@ func find_node_by_name(root, name):
 	return null
 
 func get_key_node(name: String):
-	return find_node_by_name(get_tree().get_root(), name)
+	return find_node_by_name(self, name)
 
 func register_key(label: String, pitch: String):
 	var key_c = get_key_node(label)
@@ -50,16 +49,6 @@ func on_key_pressed(pitch: String):
 func on_textbox_pressed():
 	pitchList.pop_back()
 	update_text()
-
-func init():
-	if (!initialized):
-		initialized = true
-		var min_size = textbox.get_custom_minimum_size()
-		min_size.x = get_key_node("KEY_D").get_position()[0] + get_key_node("KEY_C").get_size()[0] - get_key_node("KEY_C").get_position()[0]
-		textbox.set_custom_minimum_size(min_size)
-		
-func _process(delta):
-	init()
 
 func register_on_key_press_callback(fun_obj, fun_name):
 	button_callback = Callable(fun_obj, fun_name)

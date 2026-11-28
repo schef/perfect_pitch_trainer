@@ -160,31 +160,20 @@ func check_triple_scene(global, practice: Dictionary):
 	root.get_node("MidiPlayer").allNotesOff()
 
 func check_guided_scene(practice: Dictionary, deferred: bool):
-	assert(practice.practiceType == "GUIDED_PRACTICE")
-	assert(not practice.has("formula") and not practice.has("practiceBatch"), "Manual work must not fabricate a playable note pool")
+	assert(practice.practiceType == "PHONE_PRACTICE")
+	assert(practice.has("phone_adaptation"))
 	check_no_invented_tempo(practice)
 	var midi = root.get_node("MidiPlayer")
 	midi.allNotesOff()
-	var scene = load("res://scenes/practice_guided_practice.tscn").instantiate()
+	var scene = load("res://scenes/practice_phone_practice.tscn").instantiate()
 	root.add_child(scene)
 	await process_frame
-	assert(midi.noteActionQueue.is_empty(), "Guided work must not autoplay audio")
+	assert(midi.noteActionQueue.is_empty(), "Phone work must not autoplay audio")
 	assert(midi.synth.audio_stream_players.all(func(player): return not player.playing and not player.linked.playing))
-	assert(scene.get("keyboard") == null)
-	assert(scene.find_child("Keyboard", true, false) == null)
-	var complete = scene.find_child("ManualComplete", true, false)
-	var notice = scene.find_child("DeferredNotice", true, false)
+	assert(not scene.notes.is_empty())
 	if deferred:
-		assert(complete == null or not complete.visible or complete.disabled, "Unknown guitar pool must not be finishable")
-		assert(notice != null)
-		assert(notice.visible and not str(notice.text).is_empty())
-	else:
-		assert(complete != null)
-		assert(scene.find_child("ManualNotice", true, false) != null)
-		assert(complete.visible and not complete.disabled)
-		var text = str(complete.text).to_lower()
-		assert("done" in text or "record" in text or "complete" in text or "log" in text)
-		assert("verified" not in text or "not verified" in text, "Manual record is not verified ear-training accuracy")
+		assert(practice.source_delivery_status == "deferred")
+		assert(practice.phone.choose_pool and "not a resolved" in practice.phone.instructions)
 	scene.queue_free()
 	await process_frame
 

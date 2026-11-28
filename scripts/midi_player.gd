@@ -132,3 +132,25 @@ func allNotesOff():
 	noteActionQueue.clear()
 	if is_instance_valid(synth):
 		synth.stop()
+		set_tuning_cents(0)
+
+func set_tuning_cents(cents: float):
+	# The synth's channel 0 default bend sensitivity is two semitones.
+	var event = InputEventMIDI.new()
+	event.channel = 0
+	event.message = MIDI_MESSAGE_PITCH_BEND
+	event.pitch = clampi(roundi(8192.0 + cents / 200.0 * 8192.0), 0, 16383)
+	synth.receive_raw_midi_message(event)
+
+func play_phone_notes(groups: Array, duration_ms: int = NOTE_DURATION):
+	allNotesOff()
+	var timestamp = getMillis()
+	for group in groups:
+		for midi in group:
+			var action = NoteAction.new()
+			action.midi = int(midi)
+			action.status = false
+			action.startTimestamp = timestamp
+			action.timeout = duration_ms
+			noteActionQueue.append(action)
+		timestamp += duration_ms

@@ -286,7 +286,7 @@ func check_final_spaced(global, practice: Dictionary):
 
 func check_final_optional_gate(global, lesson_id: int, practices: Array):
 	var saved = global.file_data
-	global.file_data = {lesson_id: {}, "formula_progress": {}, "formula_familiarity": {}}
+	global.file_data = {lesson_id: {}, "formula_progress": {}, "formula_familiarity": {}, "phone_progress": {}}
 	for practice in practices:
 		if practice.get("optional", false):
 			continue
@@ -295,7 +295,9 @@ func check_final_optional_gate(global, lesson_id: int, practices: Array):
 		amount = maxi(amount, int(session.get("target", 0)) * int(session.get("rounds", 1)))
 		if session.get("kind", "") == "patterns":
 			amount = int(session.patterns_per_round) * int(session.rounds)
-		if practice.has("formula"):
+		if practice.has("phone"):
+			global.file_data.phone_progress[global.phone_progress_key(practice)] = {"attempts": 1}
+		elif practice.has("formula"):
 			var key = global.formula_progress_key(practice)
 			global.file_data.formula_progress[key] = amount
 			global.file_data.formula_familiarity[key] = true
@@ -356,9 +358,9 @@ func run():
 				var number = final_number(practice)
 				base_found = base_found or int(practice.id) == number + 1
 				if lesson_id == 24 and number == 2:
-					assert(practice.practiceType == "GUIDED_PRACTICE" and practice.get("optional", false), "Four/five-note polishing is optional manual guidance")
+					assert(practice.practiceType == "PHONE_PRACTICE" and practice.get("optional", false), "Four/five-note polishing is a playable optional phone adaptation")
 				if lesson_id == 24 and number in [5, 6, 7, 8, 9, 10] and int(practice.id) == number + 1:
-					assert(practice.practiceType == "GUIDED_PRACTICE", "Tuning, voice, timbre and score-reading assignments remain manual")
+					assert(practice.practiceType == "PHONE_PRACTICE", "Tuning, voice, timbre and score-reading assignments must be phone playable")
 				if practice.has("optional"):
 					assert(practice.optional is bool)
 				assert(practice.get("implementation_status", "") != "deferred", "App-guided manual practice is not a deferred/unimplemented activity")
@@ -388,7 +390,7 @@ func run():
 					"SPACED_RECALL":
 						await check_final_spaced(global, practice)
 						tested.spaced += 1
-					"GUIDED_PRACTICE":
+					"PHONE_PRACTICE":
 						await check_manual_scene(practice)
 						tested.manual += 1
 					_:

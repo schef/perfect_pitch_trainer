@@ -27,6 +27,12 @@ saving practice scores) and exits from the main menu. The on-screen back arrow
 is hidden on Android without leaving an empty row; desktop builds keep it.
 Touchscreen buttons avoid
 sticky mouse-hover/focus highlights; the chosen instrument remains selected.
+Swipes can start on a button: dragging scrolls the page without activating the
+button, while a normal tap still selects it. Touch-down does not flash the pressed
+artwork before a swipe; selected instruments keep their highlight. Coverage,
+guidance and Practice Info text also pass swipes through to the full-page scroller.
+The practice keyboard resizes when switching between desktop and phone widths;
+long typed answers wrap instead of pushing controls outside the screen.
 
 ## Headless checks
 
@@ -50,6 +56,8 @@ godot --headless --path . --script res://tests/curriculum_coverage.gd -- --sourc
 godot --headless --path . --script res://tests/missing_tones.gd
 godot --headless --path . --script res://tests/progress_file.gd
 godot --headless --path . --script res://tests/navigation.gd
+godot --headless --path . --script res://tests/touch_scroll.gd
+godot --headless --path . --script res://tests/responsive_keyboard.gd
 ```
 
 The smoke test opens every practice, checks keyboard answers, and exercises
@@ -147,6 +155,23 @@ of helped attempts from verification are disclosed app choices. Required guidanc
 retains the meditation-versus-identification ambiguity; related open examples are
 optional and do not turn unknown source quotas into mandatory scores.
 
+### Phone-first practice
+
+All 79 formerly guidance-only assignments now have playable phone adaptations:
+the phone supplies tones, replaces the partner, and provides answer/check
+controls. Existing drills continue to use their existing engines. No external
+instrument is required. Singing is self-assessed, not microphone-graded.
+Activity numbers such as **7.7** appear in menus, headings and Info without
+renumbering saved records. See [docs/PHONE_PRACTICE.md](docs/PHONE_PRACTICE.md)
+for controls, configurable source-uncertain collections, and validation limits.
+
+```sh
+godot --headless --path . --script res://tests/phone_practices.gd
+```
+
+The historical coverage notes below describe source representation; their
+manual-only/pending delivery statements are superseded by phone adaptations.
+
 ### Complete numbered course
 
 All numbered classes **1–24** are loaded. New classes 19–24 live separately under
@@ -240,7 +265,7 @@ and configure signing locally. To build an installable debug APK:
 
 ```sh
 godot --headless --editor --path . --quit
-godot --headless --path . --export-debug Android apk/perfect_pitch_trainer_2.0.0-debug.apk
+godot --headless --path . --export-debug Android apk/perfect_pitch_trainer_2.1.0-debug.apk
 ```
 
 The debug APK has been built with Godot 4.7.2 and checked for valid signing,
@@ -260,8 +285,8 @@ godot --headless --path . --export-release "Linux x86_64"
 godot --headless --path . --export-release "Windows x86_64"
 ```
 
-- Linux: `builds/linux-x86_64/perfect_pitch_trainer_2.0.0.x86_64`
-- Windows: `builds/windows-x86_64/perfect_pitch_trainer_2.0.0.exe`
+- Linux: `builds/linux-x86_64/perfect_pitch_trainer_2.1.0.x86_64`
+- Windows: `builds/windows-x86_64/perfect_pitch_trainer_2.1.0.exe`
 
 Linux startup is tested locally; Windows startup is tested under Wine, not on
 a native Windows machine. The Windows executable is unsigned. Check the
