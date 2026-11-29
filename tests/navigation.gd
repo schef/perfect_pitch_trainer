@@ -51,11 +51,37 @@ func run():
 	await settle()
 	assert(current_scene.scene_file_path == "res://scenes/root.tscn")
 	assert(global.masterclass_index == -1)
+	# Phone adaptations use the same Back dispatch as every other practice.
+	# Check both the desktop arrow handler and Android's system notification.
+	var phone_count = 0
+	for m in global.root.masterclasses.size():
+		for p in global.root.masterclasses[m].practices.size():
+			if global.root.masterclasses[m].practices[p].practiceType != "PHONE_PRACTICE":
+				continue
+			for system_back in [false, true]:
+				global.set_masterclass_index(m)
+				global.set_practice_index(p)
+				change_scene_to_file("res://scenes/practice_phone_practice.tscn")
+				await settle()
+				if system_back:
+					global.notification(Node.NOTIFICATION_WM_GO_BACK_REQUEST)
+				else:
+					current_scene.on_button_pressed(-1)
+				await settle()
+				assert(current_scene.scene_file_path == "res://scenes/masterclass.tscn", "Phone practice Back must reach the lesson menu")
+				assert(global.practice_index == -1)
+				assert(global.masterclass_index == m)
+			phone_count += 1
+	assert(phone_count == 79)
+	global.reset_practice_index()
+	global.reset_masterclass_index()
+	change_scene_to_file("res://scenes/root.tscn")
+	await settle()
 	# Ordinary buttons are not toggles, even on touch-enabled screens.
 	for button in current_scene.scroll_array.get_children():
 		assert(not button.toggle_mode)
 		assert(button.focus_mode == Control.FOCUS_NONE)
 		assert(button.get_theme_stylebox("hover") == button.get_theme_stylebox("normal"))
-	print("Navigation tests passed: Android Back hierarchy and touch button styling.")
+	print("Navigation tests passed: Android Back hierarchy, all 79 phone practices via arrow/system Back, and touch button styling.")
 	# At the main menu, Back must exit rather than selecting lesson -1.
 	global.notification(Node.NOTIFICATION_WM_GO_BACK_REQUEST)

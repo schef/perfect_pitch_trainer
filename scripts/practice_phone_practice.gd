@@ -617,7 +617,12 @@ func classes_text(values: Array) -> String:
 	return " · ".join(names)
 
 func on_button_pressed(_index: int):
-	navigate_back()
+	# Template.navigate_back() dispatches here. Calling it again only trips its
+	# duplicate-navigation guard and leaves the learner stuck on this screen.
+	stop_speed()
+	example_epoch += 1
+	Global.reset_practice_index()
+	get_tree().change_scene_to_file("res://scenes/masterclass.tscn")
 
 func show_practice_info():
 	stop_speed()

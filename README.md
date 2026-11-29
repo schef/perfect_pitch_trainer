@@ -28,8 +28,10 @@ is hidden on Android without leaving an empty row; desktop builds keep it.
 Touchscreen buttons avoid
 sticky mouse-hover/focus highlights; the chosen instrument remains selected.
 Swipes can start on a button: dragging scrolls the page without activating the
-button, while a normal tap still selects it. Touch-down does not flash the pressed
-artwork before a swipe; selected instruments keep their highlight. Coverage,
+button, while a normal tap still selects it. Touch feedback waits 100 ms to avoid
+flashing during a swipe. A confirmed quick tap gets a short tint (64 ms) followed
+by a 120 ms fade; click actions are not delayed for the animation. A later scroll
+cancels feedback, and selected instruments keep their highlight. Coverage,
 guidance and Practice Info text also pass swipes through to the full-page scroller.
 The practice keyboard resizes when switching between desktop and phone widths;
 long typed answers wrap instead of pushing controls outside the screen.

@@ -2,6 +2,15 @@ extends Node
 
 var touch_mode := false
 
+# Android ViewConfiguration uses a 100 ms tap timeout in scrolling containers
+# and a 64 ms pressed-state duration for quick taps. Fade our artwork gently
+# afterwards rather than replacing it with Android's rectangular ripple.
+const TAP_DELAY = 0.100
+const TAP_HOLD = 0.064
+const TAP_FADE = 0.120
+const TOUCH_TINT = Color(0.82, 0.82, 0.82, 1.0)
+var feedback_serial := 0
+
 func _ready():
 	touch_mode = OS.has_feature("mobile") or DisplayServer.is_touchscreen_available()
 	get_tree().node_added.connect(on_node_added)
@@ -14,7 +23,7 @@ func on_node_added(node: Node):
 	elif touch_mode and node is RichTextLabel:
 		call_deferred("configure_touch_text", node)
 
-func configure_touch_text(label: RichTextLabel):
+func configure_touch_text(label):
 	if not is_instance_valid(label) or not label.is_inside_tree():
 		return
 	# Coverage, guidance and Info text grow with the page. They must not trap
@@ -22,7 +31,7 @@ func configure_touch_text(label: RichTextLabel):
 	if not label.scroll_active:
 		label.mouse_filter = Control.MOUSE_FILTER_PASS
 
-func style_touch_button(button: Button):
+func style_touch_button(button):
 	if not is_instance_valid(button) or not button.is_inside_tree():
 		return
 	# Godot emulates mouse input from a touch. Its pointer remains at the last
@@ -40,6 +49,10 @@ func style_touch_button(button: Button):
 	if not button.button_down.is_connected(hold_touch_appearance.bind(button)):
 		button.button_down.connect(hold_touch_appearance.bind(button))
 		button.button_up.connect(restore_touch_appearance.bind(button))
+		# BaseButton emits pressed before button_up; start the fade after the
+		# release cleanup, without delaying the application's click action.
+		button.pressed.connect(confirm_touch_feedback.bind(button), CONNECT_DEFERRED)
+		button.mouse_exited.connect(cancel_touch_feedback.bind(button))
 
 func hold_touch_appearance(button: Button):
 	# A finger-down may become a scroll, not a tap. Keep the pre-touch artwork
@@ -61,8 +74,10 @@ func hold_touch_appearance(button: Button):
 			button.add_theme_color_override(color_name, font if prefix == "font" else icon)
 		button.add_theme_stylebox_override(name, style)
 	button.set_meta("touch_appearance", saved)
+	begin_touch_feedback(button)
 
 func restore_touch_appearance(button: Button):
+	cancel_touch_feedback(button)
 	if not button.has_meta("touch_appearance"):
 		return
 	var saved = button.get_meta("touch_appearance")
@@ -71,3 +86,45 @@ func restore_touch_appearance(button: Button):
 	for name in saved.colors:
 		button.add_theme_color_override(name, saved.colors[name])
 	button.remove_meta("touch_appearance")
+
+func begin_touch_feedback(button: Button):
+	cancel_touch_feedback(button)
+	feedback_serial += 1
+	var serial = feedback_serial
+	button.set_meta("touch_feedback", {"serial": serial, "base": button.self_modulate})
+	await get_tree().create_timer(TAP_DELAY).timeout
+	if not is_instance_valid(button) or not button.is_inside_tree():
+		return
+	if not button.has_meta("touch_feedback"):
+		return
+	var feedback = button.get_meta("touch_feedback")
+	if feedback.serial != serial or not button.has_meta("touch_appearance"):
+		return
+	if button.disabled or not button.is_visible_in_tree():
+		cancel_touch_feedback(button)
+		return
+	button.self_modulate = feedback.base * TOUCH_TINT
+
+func confirm_touch_feedback(button):
+	# Only the actual pressed signal confirms a tap: button_up also fires when
+	# ScrollContainer cancels a press, so it must never start the release pulse.
+	if not is_instance_valid(button) or not button.is_inside_tree() or button.is_queued_for_deletion():
+		return
+	cancel_touch_feedback(button)
+	var base = button.self_modulate
+	button.self_modulate = base * TOUCH_TINT
+	var tween = button.create_tween()
+	feedback_serial += 1
+	button.set_meta("touch_feedback", {"serial": feedback_serial, "base": base, "tween": tween})
+	tween.tween_interval(TAP_HOLD)
+	tween.tween_property(button, "self_modulate", base, TAP_FADE)
+	tween.tween_callback(cancel_touch_feedback.bind(button))
+
+func cancel_touch_feedback(button: Button):
+	if not button.has_meta("touch_feedback"):
+		return
+	var feedback = button.get_meta("touch_feedback")
+	if feedback.has("tween") and feedback.tween.is_valid():
+		feedback.tween.kill()
+	button.self_modulate = feedback.base
+	button.remove_meta("touch_feedback")
