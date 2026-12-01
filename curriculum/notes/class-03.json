@@ -1,0 +1,682 @@
+{
+  "2": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "Live-instrument exploration only: begin in the center, try an octave higher, and listen gently. Discussed notes are not an automatically randomized recognition pool. Preserve the first listening before the assigned reading."
+    ],
+    "audience": [
+      "all musicians"
+    ],
+    "completion": {
+      "details": "Have another listen before reading the handbook; no round, count or accuracy criterion.",
+      "kind": "exploratory_assignment"
+    },
+    "correction": "If the quality is fleeting or absent, relax and continue rather than strain.",
+    "evidence": [
+      {
+        "end": 369.24,
+        "quote": "Did you try listening up an octave?",
+        "segment_id": 64,
+        "start": 364.88
+      },
+      {
+        "end": 371.66,
+        "quote": "If not, you'll have to do that a little later here.",
+        "segment_id": 65,
+        "start": 369.46
+      },
+      {
+        "end": 421.46,
+        "quote": "in the center of the keyboard or the center of the fretboard, if you're a guitarist, first",
+        "segment_id": 76,
+        "start": 415.48
+      },
+      {
+        "end": 559.38,
+        "quote": "The F sharp is twangy and the E flat is mellow, but let's listen to the A flat.",
+        "segment_id": 104,
+        "start": 555.3
+      },
+      {
+        "end": 626.94,
+        "quote": "What I would like you to do is go back to your instrument and listen to all these things",
+        "segment_id": 116,
+        "start": 622.76
+      },
+      {
+        "end": 2201.59,
+        "quote": "So now let's go and do three things. First, listen a little more for yourself. Go back to your own",
+        "segment_id": 448,
+        "start": 2187.32
+      },
+      {
+        "end": 1895.84,
+        "quote": "a concert F sharp is always the twangy one",
+        "segment_id": 387,
+        "start": 1888.58
+      }
+    ],
+    "implementation_decisions": [
+      "Treat discussed tones as listening examples, not a randomly generated mandatory three-note recognition pool."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "Live-instrument exploration only: begin in the center, try an octave higher, and listen gently. Discussed notes are not an automatically randomized recognition pool. Preserve the first listening before the assigned reading."
+      ],
+      "audience": [
+        "all musicians"
+      ],
+      "completion": {
+        "details": "Have another listen before reading the handbook; no round, count or accuracy criterion.",
+        "kind": "exploratory_assignment"
+      },
+      "correction": "If the quality is fleeting or absent, relax and continue rather than strain.",
+      "evidence": [
+        {
+          "end": 369.24,
+          "quote": "Did you try listening up an octave?",
+          "segment_id": 64,
+          "start": 364.88
+        },
+        {
+          "end": 371.66,
+          "quote": "If not, you'll have to do that a little later here.",
+          "segment_id": 65,
+          "start": 369.46
+        },
+        {
+          "end": 421.46,
+          "quote": "in the center of the keyboard or the center of the fretboard, if you're a guitarist, first",
+          "segment_id": 76,
+          "start": 415.48
+        },
+        {
+          "end": 559.38,
+          "quote": "The F sharp is twangy and the E flat is mellow, but let's listen to the A flat.",
+          "segment_id": 104,
+          "start": 555.3
+        },
+        {
+          "end": 626.94,
+          "quote": "What I would like you to do is go back to your instrument and listen to all these things",
+          "segment_id": 116,
+          "start": 622.76
+        },
+        {
+          "end": 2201.59,
+          "quote": "So now let's go and do three things. First, listen a little more for yourself. Go back to your own",
+          "segment_id": 448,
+          "start": 2187.32
+        },
+        {
+          "end": 1895.84,
+          "quote": "a concert F sharp is always the twangy one",
+          "segment_id": 387,
+          "start": 1888.58
+        }
+      ],
+      "id": "master-class-03-p01",
+      "implementation_decisions": [
+        "Treat discussed tones as listening examples, not a randomly generated mandatory three-note recognition pool."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "Return to your own instrument and listen again to the qualities discussed: F-sharp, E-flat, and A-flat.\n\nIf not already tried, listen up an octave. Begin learning colors in the center of the keyboard or fretboard; do not demand immediate clarity at extremes.\n\nListen gently, without forcing clarity or requiring verbal adjectives.\n\nSource presentation: Self-play individual tones and attend to their intrinsic qualities, not only the interval between them.\n\nSource response: Listening only; no scored note naming.\n\nSource correction: If the quality is fleeting or absent, relax and continue rather than strain.\n\nSource completion (manual, not an app grade): {\"kind\": \"exploratory_assignment\", \"details\": \"Have another listen before reading the handbook; no round, count or accuracy criterion.\"}\n\nSource uncertainty: No prescribed number of octaves, examples, minutes or accuracy threshold; additional octave demonstrations do not require extreme-register testing.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nLive-instrument exploration only: begin in the center, try an octave higher, and listen gently. Discussed notes are not an automatically randomized recognition pool. Preserve the first listening before the assigned reading.",
+      "materials": {
+        "discussed_tones": [
+          "F-sharp",
+          "E-flat",
+          "A-flat"
+        ],
+        "instrument": "own familiar instrument",
+        "pitch_standard": "concert pitches for these color examples",
+        "register": "center first; try an octave higher"
+      },
+      "name": "Return to pitch-quality listening, including octave exploration",
+      "prerequisites": [
+        "master-class-02-p01"
+      ],
+      "presentation": "Self-play individual tones and attend to their intrinsic qualities, not only the interval between them.",
+      "purpose": "Listen within individual tones gently, recognizing subtle qualities across register.",
+      "relationship": "modified",
+      "response": "Listening only; no scored note naming.",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Listen within individual tones gently, recognizing subtle qualities across register.",
+      "source_audio": "David Lucas Burge - Master Class 03 - The Perfect Pitch Ear Training SuperCourse [ycBcUX6jcRk].mp3",
+      "source_instructions": [
+        "Return to your own instrument and listen again to the qualities discussed: F-sharp, E-flat, and A-flat.",
+        "If not already tried, listen up an octave. Begin learning colors in the center of the keyboard or fretboard; do not demand immediate clarity at extremes.",
+        "Listen gently, without forcing clarity or requiring verbal adjectives."
+      ],
+      "source_lesson_id": "master-class-03",
+      "source_order": 1,
+      "source_practice_group": "master-class-03-p01",
+      "source_practice_id": "master-class-03-p01",
+      "source_sha256": "4f906cc1044d134be4acce7f791852246cb696bfe56b7d11931e7a60ff359ac3",
+      "source_windows": [
+        {
+          "description": "Octave exploration; center register before extreme tones.",
+          "end": 441.58,
+          "start": 364.88
+        },
+        {
+          "description": "Return to your instrument for the first listening assignment.",
+          "end": 2232.93,
+          "start": 2187.32
+        }
+      ],
+      "uncertainties": [
+        "No prescribed number of octaves, examples, minutes or accuracy threshold; additional octave demonstrations do not require extreme-register testing."
+      ]
+    },
+    "instructions": "Return to your own instrument and listen again to the qualities discussed: F-sharp, E-flat, and A-flat.\n\nIf not already tried, listen up an octave. Begin learning colors in the center of the keyboard or fretboard; do not demand immediate clarity at extremes.\n\nListen gently, without forcing clarity or requiring verbal adjectives.\n\nSource presentation: Self-play individual tones and attend to their intrinsic qualities, not only the interval between them.\n\nSource response: Listening only; no scored note naming.\n\nSource correction: If the quality is fleeting or absent, relax and continue rather than strain.\n\nSource completion (manual, not an app grade): {\"kind\": \"exploratory_assignment\", \"details\": \"Have another listen before reading the handbook; no round, count or accuracy criterion.\"}\n\nSource uncertainty: No prescribed number of octaves, examples, minutes or accuracy threshold; additional octave demonstrations do not require extreme-register testing.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nLive-instrument exploration only: begin in the center, try an octave higher, and listen gently. Discussed notes are not an automatically randomized recognition pool. Preserve the first listening before the assigned reading.",
+    "materials": {
+      "discussed_tones": [
+        "F-sharp",
+        "E-flat",
+        "A-flat"
+      ],
+      "instrument": "own familiar instrument",
+      "pitch_standard": "concert pitches for these color examples",
+      "register": "center first; try an octave higher"
+    },
+    "name": "Return to pitch-quality listening, including octave exploration",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [
+      "master-class-02-p01"
+    ],
+    "presentation": "Self-play individual tones and attend to their intrinsic qualities, not only the interval between them.",
+    "relationship": "modified",
+    "response": "Listening only; no scored note naming.",
+    "skill": "Listen within individual tones gently, recognizing subtle qualities across register.",
+    "sourceInfo": {
+      "purpose": "Listen within individual tones gently, recognizing subtle qualities across register.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 03 - The Perfect Pitch Ear Training SuperCourse [ycBcUX6jcRk].mp3",
+      "source_lesson_id": "master-class-03",
+      "source_windows": [
+        {
+          "description": "Octave exploration; center register before extreme tones.",
+          "end": 441.58,
+          "start": 364.88
+        },
+        {
+          "description": "Return to your instrument for the first listening assignment.",
+          "end": 2232.93,
+          "start": 2187.32
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "Return to your own instrument and listen again to the qualities discussed: F-sharp, E-flat, and A-flat.",
+      "If not already tried, listen up an octave. Begin learning colors in the center of the keyboard or fretboard; do not demand immediate clarity at extremes.",
+      "Listen gently, without forcing clarity or requiring verbal adjectives."
+    ],
+    "source_order": 1,
+    "source_practice_group": "master-class-03-p01",
+    "source_sha256": "4f906cc1044d134be4acce7f791852246cb696bfe56b7d11931e7a60ff359ac3",
+    "uncertainties": [
+      "No prescribed number of octaves, examples, minutes or accuracy threshold; additional octave demonstrations do not require extreme-register testing."
+    ]
+  },
+  "3": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "Play and compare F-sharp-major/E-flat-major on your own chord-capable instrument. This is subtle listening, not a chord-naming test. The related A-flat-major demonstration is not promoted to an extra compulsory assignment; no voicing, register or automatic playback is invented."
+    ],
+    "audience": [
+      "musicians with a chord-capable instrument"
+    ],
+    "completion": {
+      "details": "Try the comparison; no scored round.",
+      "kind": "exploratory_assignment"
+    },
+    "correction": null,
+    "evidence": [
+      {
+        "end": 712.45,
+        "quote": "Let's listen to the F sharp major chord",
+        "segment_id": 134,
+        "start": 710.51
+      },
+      {
+        "end": 714.07,
+        "quote": "and an E flat major chord.",
+        "segment_id": 135,
+        "start": 712.45
+      },
+      {
+        "end": 735.77,
+        "quote": "Try this on a piano live or on your own instrument",
+        "segment_id": 137,
+        "start": 731.09
+      },
+      {
+        "end": 737.87,
+        "quote": "if you can play chords on your instrument",
+        "segment_id": 138,
+        "start": 735.77
+      },
+      {
+        "end": 746.37,
+        "quote": "It's a subtle thing.",
+        "segment_id": 142,
+        "start": 745.51
+      }
+    ],
+    "implementation_decisions": [
+      "Do not convert the earlier A-flat chord illustration into an additional required scored exercise."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "Play and compare F-sharp-major/E-flat-major on your own chord-capable instrument. This is subtle listening, not a chord-naming test. The related A-flat-major demonstration is not promoted to an extra compulsory assignment; no voicing, register or automatic playback is invented."
+      ],
+      "audience": [
+        "musicians with a chord-capable instrument"
+      ],
+      "completion": {
+        "details": "Try the comparison; no scored round.",
+        "kind": "exploratory_assignment"
+      },
+      "correction": null,
+      "evidence": [
+        {
+          "end": 712.45,
+          "quote": "Let's listen to the F sharp major chord",
+          "segment_id": 134,
+          "start": 710.51
+        },
+        {
+          "end": 714.07,
+          "quote": "and an E flat major chord.",
+          "segment_id": 135,
+          "start": 712.45
+        },
+        {
+          "end": 735.77,
+          "quote": "Try this on a piano live or on your own instrument",
+          "segment_id": 137,
+          "start": 731.09
+        },
+        {
+          "end": 737.87,
+          "quote": "if you can play chords on your instrument",
+          "segment_id": 138,
+          "start": 735.77
+        },
+        {
+          "end": 746.37,
+          "quote": "It's a subtle thing.",
+          "segment_id": 142,
+          "start": 745.51
+        }
+      ],
+      "id": "master-class-03-p02",
+      "implementation_decisions": [
+        "Do not convert the earlier A-flat chord illustration into an additional required scored exercise."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "Try the F-sharp-major and E-flat-major chord comparison live on piano or your own chord-capable instrument.\n\nListen for a subtle change in quality, not merely higher/lower pitch or the interval relationship.\n\nSource presentation: Self-play the major chords and listen to their qualities.\n\nSource response: Notice a subtle difference; no required chord-name answer.\n\nSource completion (manual, not an app grade): {\"kind\": \"exploratory_assignment\", \"details\": \"Try the comparison; no scored round.\"}\n\nSource uncertainty: Voicing, octave, duration, repetition count and performance accuracy are unspecified/unverified.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nPlay and compare F-sharp-major/E-flat-major on your own chord-capable instrument. This is subtle listening, not a chord-naming test. The related A-flat-major demonstration is not promoted to an extra compulsory assignment; no voicing, register or automatic playback is invented.",
+      "materials": {
+        "chords": [
+          "F-sharp major",
+          "E-flat major"
+        ],
+        "instrument": "piano or own chord-capable instrument",
+        "related_demonstration": "F-sharp major versus A-flat major"
+      },
+      "name": "Explore pitch qualities in major chords",
+      "prerequisites": [],
+      "presentation": "Self-play the major chords and listen to their qualities.",
+      "purpose": "Notice intrinsic differences between similarly structured major chords.",
+      "relationship": "introduced",
+      "response": "Notice a subtle difference; no required chord-name answer.",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Notice intrinsic differences between similarly structured major chords.",
+      "source_audio": "David Lucas Burge - Master Class 03 - The Perfect Pitch Ear Training SuperCourse [ycBcUX6jcRk].mp3",
+      "source_instructions": [
+        "Try the F-sharp-major and E-flat-major chord comparison live on piano or your own chord-capable instrument.",
+        "Listen for a subtle change in quality, not merely higher/lower pitch or the interval relationship."
+      ],
+      "source_lesson_id": "master-class-03",
+      "source_order": 2,
+      "source_practice_group": "master-class-03-p02",
+      "source_practice_id": "master-class-03-p02",
+      "source_sha256": "4f906cc1044d134be4acce7f791852246cb696bfe56b7d11931e7a60ff359ac3",
+      "source_windows": [
+        {
+          "description": "Try F-sharp-major versus E-flat-major live, noticing subtle rather than interval differences.",
+          "end": 782.76,
+          "start": 710.51
+        }
+      ],
+      "uncertainties": [
+        "Voicing, octave, duration, repetition count and performance accuracy are unspecified/unverified."
+      ]
+    },
+    "instructions": "Try the F-sharp-major and E-flat-major chord comparison live on piano or your own chord-capable instrument.\n\nListen for a subtle change in quality, not merely higher/lower pitch or the interval relationship.\n\nSource presentation: Self-play the major chords and listen to their qualities.\n\nSource response: Notice a subtle difference; no required chord-name answer.\n\nSource completion (manual, not an app grade): {\"kind\": \"exploratory_assignment\", \"details\": \"Try the comparison; no scored round.\"}\n\nSource uncertainty: Voicing, octave, duration, repetition count and performance accuracy are unspecified/unverified.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nPlay and compare F-sharp-major/E-flat-major on your own chord-capable instrument. This is subtle listening, not a chord-naming test. The related A-flat-major demonstration is not promoted to an extra compulsory assignment; no voicing, register or automatic playback is invented.",
+    "materials": {
+      "chords": [
+        "F-sharp major",
+        "E-flat major"
+      ],
+      "instrument": "piano or own chord-capable instrument",
+      "related_demonstration": "F-sharp major versus A-flat major"
+    },
+    "name": "Explore pitch qualities in major chords",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [],
+    "presentation": "Self-play the major chords and listen to their qualities.",
+    "relationship": "introduced",
+    "response": "Notice a subtle difference; no required chord-name answer.",
+    "skill": "Notice intrinsic differences between similarly structured major chords.",
+    "sourceInfo": {
+      "purpose": "Notice intrinsic differences between similarly structured major chords.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 03 - The Perfect Pitch Ear Training SuperCourse [ycBcUX6jcRk].mp3",
+      "source_lesson_id": "master-class-03",
+      "source_windows": [
+        {
+          "description": "Try F-sharp-major versus E-flat-major live, noticing subtle rather than interval differences.",
+          "end": 782.76,
+          "start": 710.51
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "Try the F-sharp-major and E-flat-major chord comparison live on piano or your own chord-capable instrument.",
+      "Listen for a subtle change in quality, not merely higher/lower pitch or the interval relationship."
+    ],
+    "source_order": 2,
+    "source_practice_group": "master-class-03-p02",
+    "source_sha256": "4f906cc1044d134be4acce7f791852246cb696bfe56b7d11931e7a60ff359ac3",
+    "uncertainties": [
+      "Voicing, octave, duration, repetition count and performance accuracy are unspecified/unverified."
+    ]
+  },
+  "4": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "External material required: the original historical Perfect Pitch handbook is not bundled here. You need access to your own original assigned handbook to carry out the reading assignment. Generated transcription-based handbook material is not claimed identical to that original and is not substituted for it. No pages, edition, reading reconstruction or fabricated excerpt are supplied. Reviewing this guidance does not certify that you possess or have read the original."
+    ],
+    "audience": [
+      "all learners"
+    ],
+    "completion": {
+      "details": "Finish the assigned reading before the next listening; no quiz or score.",
+      "kind": "assignment_done"
+    },
+    "correction": null,
+    "evidence": [
+      {
+        "end": 2232.93,
+        "quote": "This is the first thing to do. The second is to read your perfect pitch handbook.",
+        "segment_id": 453,
+        "start": 2226.93
+      },
+      {
+        "end": 2242.93,
+        "quote": "Now when you've read your handbook, the third thing is to go back again",
+        "segment_id": 455,
+        "start": 2237.53
+      }
+    ],
+    "implementation_decisions": [
+      "The historical course handbook is the assigned material; previously generated app/handbook drills are not source evidence."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "External material required: the original historical Perfect Pitch handbook is not bundled here. You need access to your own original assigned handbook to carry out the reading assignment. Generated transcription-based handbook material is not claimed identical to that original and is not substituted for it. No pages, edition, reading reconstruction or fabricated excerpt are supplied. Reviewing this guidance does not certify that you possess or have read the original."
+      ],
+      "audience": [
+        "all learners"
+      ],
+      "completion": {
+        "details": "Finish the assigned reading before the next listening; no quiz or score.",
+        "kind": "assignment_done"
+      },
+      "correction": null,
+      "evidence": [
+        {
+          "end": 2232.93,
+          "quote": "This is the first thing to do. The second is to read your perfect pitch handbook.",
+          "segment_id": 453,
+          "start": 2226.93
+        },
+        {
+          "end": 2242.93,
+          "quote": "Now when you've read your handbook, the third thing is to go back again",
+          "segment_id": 455,
+          "start": 2237.53
+        }
+      ],
+      "id": "master-class-03-p03",
+      "implementation_decisions": [
+        "The historical course handbook is the assigned material; previously generated app/handbook drills are not source evidence."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "After the first listening, read your Perfect Pitch handbook; then return to the instrument.\n\nSource presentation: Noninteractive reading assignment.\n\nSource response: Read for review and subtleties.\n\nSource completion (manual, not an app grade): {\"kind\": \"assignment_done\", \"details\": \"Finish the assigned reading before the next listening; no quiz or score.\"}\n\nSource uncertainty: Edition and page range are not stated; access to the original assigned handbook is not established here.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nExternal material required: the original historical Perfect Pitch handbook is not bundled here. You need access to your own original assigned handbook to carry out the reading assignment. Generated transcription-based handbook material is not claimed identical to that original and is not substituted for it. No pages, edition, reading reconstruction or fabricated excerpt are supplied. Reviewing this guidance does not certify that you possess or have read the original.",
+      "materials": {
+        "reading": "the course's Perfect Pitch handbook; no page range given"
+      },
+      "name": "Read the Perfect Pitch handbook",
+      "prerequisites": [
+        "master-class-03-p01"
+      ],
+      "presentation": "Noninteractive reading assignment.",
+      "purpose": "Review the concepts between live listening sessions.",
+      "relationship": "introduced",
+      "response": "Read for review and subtleties.",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Review the concepts between live listening sessions.",
+      "source_audio": "David Lucas Burge - Master Class 03 - The Perfect Pitch Ear Training SuperCourse [ycBcUX6jcRk].mp3",
+      "source_instructions": [
+        "After the first listening, read your Perfect Pitch handbook; then return to the instrument."
+      ],
+      "source_lesson_id": "master-class-03",
+      "source_order": 3,
+      "source_practice_group": "master-class-03-p03",
+      "source_practice_id": "master-class-03-p03",
+      "source_sha256": "4f906cc1044d134be4acce7f791852246cb696bfe56b7d11931e7a60ff359ac3",
+      "source_windows": [
+        {
+          "description": "Read the Perfect Pitch handbook after listening.",
+          "end": 2242.93,
+          "start": 2226.93
+        }
+      ],
+      "uncertainties": [
+        "Edition and page range are not stated; access to the original assigned handbook is not established here."
+      ]
+    },
+    "instructions": "After the first listening, read your Perfect Pitch handbook; then return to the instrument.\n\nSource presentation: Noninteractive reading assignment.\n\nSource response: Read for review and subtleties.\n\nSource completion (manual, not an app grade): {\"kind\": \"assignment_done\", \"details\": \"Finish the assigned reading before the next listening; no quiz or score.\"}\n\nSource uncertainty: Edition and page range are not stated; access to the original assigned handbook is not established here.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nExternal material required: the original historical Perfect Pitch handbook is not bundled here. You need access to your own original assigned handbook to carry out the reading assignment. Generated transcription-based handbook material is not claimed identical to that original and is not substituted for it. No pages, edition, reading reconstruction or fabricated excerpt are supplied. Reviewing this guidance does not certify that you possess or have read the original.",
+    "materials": {
+      "reading": "the course's Perfect Pitch handbook; no page range given"
+    },
+    "name": "Read the Perfect Pitch handbook",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [
+      "master-class-03-p01"
+    ],
+    "presentation": "Noninteractive reading assignment.",
+    "relationship": "introduced",
+    "response": "Read for review and subtleties.",
+    "skill": "Review the concepts between live listening sessions.",
+    "sourceInfo": {
+      "purpose": "Review the concepts between live listening sessions.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 03 - The Perfect Pitch Ear Training SuperCourse [ycBcUX6jcRk].mp3",
+      "source_lesson_id": "master-class-03",
+      "source_windows": [
+        {
+          "description": "Read the Perfect Pitch handbook after listening.",
+          "end": 2242.93,
+          "start": 2226.93
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "After the first listening, read your Perfect Pitch handbook; then return to the instrument."
+    ],
+    "source_order": 3,
+    "source_practice_group": "master-class-03-p03",
+    "source_sha256": "4f906cc1044d134be4acce7f791852246cb696bfe56b7d11931e7a60ff359ac3",
+    "uncertainties": [
+      "Edition and page range are not stated; access to the original assigned handbook is not established here."
+    ]
+  },
+  "5": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "Return to the live instrument after reading the original assigned handbook; preserve listen–read–listen order. Access to the original reading material is not established here. No generated transcription document is silently substituted and no new note pool or timed round is added."
+    ],
+    "audience": [
+      "all musicians"
+    ],
+    "completion": {
+      "details": "Complete listen–read–listen, then continue with session four.",
+      "kind": "assignment_done"
+    },
+    "correction": null,
+    "evidence": [
+      {
+        "end": 2250.85,
+        "quote": "to your instrument and have yet another listen to the tones. Remember, listen gently and",
+        "segment_id": 456,
+        "start": 2243.43
+      },
+      {
+        "end": 2257.85,
+        "quote": "easily to the tones. No straining or forcing. And don't try to hear the colors clearly. Just be",
+        "segment_id": 457,
+        "start": 2251.49
+      },
+      {
+        "end": 2265.47,
+        "quote": "do these three things. Listen, read, and then listen some more.",
+        "segment_id": 458,
+        "start": 2257.85
+      }
+    ],
+    "implementation_decisions": [
+      "Preserve the reading/listening sequence rather than a scored trainer round."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "Return to the live instrument after reading the original assigned handbook; preserve listen–read–listen order. Access to the original reading material is not established here. No generated transcription document is silently substituted and no new note pool or timed round is added."
+      ],
+      "audience": [
+        "all musicians"
+      ],
+      "completion": {
+        "details": "Complete listen–read–listen, then continue with session four.",
+        "kind": "assignment_done"
+      },
+      "correction": null,
+      "evidence": [
+        {
+          "end": 2250.85,
+          "quote": "to your instrument and have yet another listen to the tones. Remember, listen gently and",
+          "segment_id": 456,
+          "start": 2243.43
+        },
+        {
+          "end": 2257.85,
+          "quote": "easily to the tones. No straining or forcing. And don't try to hear the colors clearly. Just be",
+          "segment_id": 457,
+          "start": 2251.49
+        },
+        {
+          "end": 2265.47,
+          "quote": "do these three things. Listen, read, and then listen some more.",
+          "segment_id": 458,
+          "start": 2257.85
+        }
+      ],
+      "id": "master-class-03-p04",
+      "implementation_decisions": [
+        "Preserve the reading/listening sequence rather than a scored trainer round."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "Return to your instrument after reading and listen yet again.\n\nListen gently and naturally, without straining, forcing, or trying to make the colors concrete.\n\nSource presentation: Non-scored self-directed listening after the handbook.\n\nSource response: Listen and notice how you hear the tones now.\n\nSource completion (manual, not an app grade): {\"kind\": \"assignment_done\", \"details\": \"Complete listen–read–listen, then continue with session four.\"}\n\nSource uncertainty: No minutes, example count or naming criterion is assigned.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nReturn to the live instrument after reading the original assigned handbook; preserve listen–read–listen order. Access to the original reading material is not established here. No generated transcription document is silently substituted and no new note pool or timed round is added.",
+      "materials": {
+        "instrument": "own instrument",
+        "tones": "the same discussed tones; no new pool introduced"
+      },
+      "name": "Listen again after reading",
+      "prerequisites": [
+        "master-class-03-p03"
+      ],
+      "presentation": "Non-scored self-directed listening after the handbook.",
+      "purpose": "Revisit subtle tone qualities after conceptual review.",
+      "relationship": "continued",
+      "response": "Listen and notice how you hear the tones now.",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Revisit subtle tone qualities after conceptual review.",
+      "source_audio": "David Lucas Burge - Master Class 03 - The Perfect Pitch Ear Training SuperCourse [ycBcUX6jcRk].mp3",
+      "source_instructions": [
+        "Return to your instrument after reading and listen yet again.",
+        "Listen gently and naturally, without straining, forcing, or trying to make the colors concrete."
+      ],
+      "source_lesson_id": "master-class-03",
+      "source_order": 4,
+      "source_practice_group": "master-class-03-p04",
+      "source_practice_id": "master-class-03-p04",
+      "source_sha256": "4f906cc1044d134be4acce7f791852246cb696bfe56b7d11931e7a60ff359ac3",
+      "source_windows": [
+        {
+          "description": "Return after reading and listen gently without straining.",
+          "end": 2269.85,
+          "start": 2237.53
+        }
+      ],
+      "uncertainties": [
+        "No minutes, example count or naming criterion is assigned."
+      ]
+    },
+    "instructions": "Return to your instrument after reading and listen yet again.\n\nListen gently and naturally, without straining, forcing, or trying to make the colors concrete.\n\nSource presentation: Non-scored self-directed listening after the handbook.\n\nSource response: Listen and notice how you hear the tones now.\n\nSource completion (manual, not an app grade): {\"kind\": \"assignment_done\", \"details\": \"Complete listen–read–listen, then continue with session four.\"}\n\nSource uncertainty: No minutes, example count or naming criterion is assigned.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nReturn to the live instrument after reading the original assigned handbook; preserve listen–read–listen order. Access to the original reading material is not established here. No generated transcription document is silently substituted and no new note pool or timed round is added.",
+    "materials": {
+      "instrument": "own instrument",
+      "tones": "the same discussed tones; no new pool introduced"
+    },
+    "name": "Listen again after reading",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [
+      "master-class-03-p03"
+    ],
+    "presentation": "Non-scored self-directed listening after the handbook.",
+    "relationship": "continued",
+    "response": "Listen and notice how you hear the tones now.",
+    "skill": "Revisit subtle tone qualities after conceptual review.",
+    "sourceInfo": {
+      "purpose": "Revisit subtle tone qualities after conceptual review.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 03 - The Perfect Pitch Ear Training SuperCourse [ycBcUX6jcRk].mp3",
+      "source_lesson_id": "master-class-03",
+      "source_windows": [
+        {
+          "description": "Return after reading and listen gently without straining.",
+          "end": 2269.85,
+          "start": 2237.53
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "Return to your instrument after reading and listen yet again.",
+      "Listen gently and naturally, without straining, forcing, or trying to make the colors concrete."
+    ],
+    "source_order": 4,
+    "source_practice_group": "master-class-03-p04",
+    "source_sha256": "4f906cc1044d134be4acce7f791852246cb696bfe56b7d11931e7a60ff359ac3",
+    "uncertainties": [
+      "No minutes, example count or naming criterion is assigned."
+    ]
+  }
+}

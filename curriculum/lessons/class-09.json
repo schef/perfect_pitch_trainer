@@ -1,0 +1,547 @@
+{
+  "description": "Phase 1: white sixths for keyboard; A-major chord-to-any-tone guitar drill; fifth tone added to meditation and team collections.",
+  "id": 9,
+  "title": "Masterclass 9",
+  "schema_version": 1,
+  "entries": [
+    {
+      "section": "listen",
+      "id": 0
+    },
+    {
+      "section": "comments",
+      "id": 1
+    },
+    {
+      "section": "practices",
+      "id": 2
+    },
+    {
+      "section": "practices",
+      "id": 3
+    },
+    {
+      "section": "practices",
+      "id": 4
+    },
+    {
+      "section": "practices",
+      "id": 5
+    },
+    {
+      "section": "practices",
+      "id": 6
+    },
+    {
+      "section": "practices",
+      "id": 7
+    },
+    {
+      "section": "practices",
+      "id": 8
+    },
+    {
+      "section": "practices",
+      "id": 9
+    },
+    {
+      "section": "practices",
+      "id": 10
+    },
+    {
+      "section": "practices",
+      "id": 11
+    },
+    {
+      "section": "practices",
+      "id": 12
+    },
+    {
+      "section": "practices",
+      "id": 13
+    }
+  ],
+  "practices": [
+    {
+      "description": "Identify two pitches across a white-key sixth. Play without looking, using two white keys separated by four intervening white keys. Listen and name, not sing. Complete twenty consecutive correct examples; an error resets the streak. Then explicitly confirm comfort/familiarity; twenty alone is insufficient.",
+      "id": 2,
+      "maxHits": 20,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "requires_familiarity": true,
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-09-p01",
+      "title": "White sixths — ascending melodic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "white_interval",
+          "white_steps": 5
+        }
+      }
+    },
+    {
+      "description": "Identify two pitches across a white-key sixth. Play without looking, using two white keys separated by four intervening white keys. Listen and name, not sing. Complete twenty consecutive correct examples; an error resets the streak. Then explicitly confirm comfort/familiarity; twenty alone is insufficient.",
+      "id": 3,
+      "maxHits": 20,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "requires_familiarity": true,
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-09-p02",
+      "title": "White sixths — descending melodic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "descending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "white_interval",
+          "white_steps": 5
+        }
+      }
+    },
+    {
+      "description": "Identify two pitches across a white-key sixth. Play without looking, using two white keys separated by four intervening white keys. Listen and name, not sing. Complete twenty consecutive correct examples; an error resets the streak. Then explicitly confirm comfort/familiarity; twenty alone is insufficient. Name from bottom to top; correct pitch classes in the wrong order may be reordered after a hint.",
+      "id": 4,
+      "maxHits": 20,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "requires_familiarity": true,
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-09-p03",
+      "title": "White sixths — strict harmonic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "white_interval",
+          "white_steps": 5
+        }
+      }
+    },
+    {
+      "description": "Aural recall and conscious singing. Choose a tone, imagine its sound first, sing it, then check it on the instrument. Imagine the named pitch before any reference; sing, check and self-report. Retain the inherited twenty-consecutive rule; the current lesson does not restate the meditation round count. Complete twenty consecutive correct examples; an error resets the streak.",
+      "id": 5,
+      "maxHits": 20,
+      "session": {
+        "assessment": "self_report",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-09-p04",
+      "title": "Ear-training meditation — non-guitar meditation participants",
+      "template": "MEDITATION",
+      "type": "meditation",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7
+          ],
+          "presentation": "simultaneous",
+          "response": "recall",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Aural recall and conscious singing. Choose a tone, imagine its sound first, sing it, then check it on the instrument. Imagine the named pitch before any reference; sing, check and self-report. Retain the inherited twenty-consecutive rule; the current lesson does not restate the meditation round count. Complete twenty consecutive correct examples; an error resets the streak.",
+      "id": 6,
+      "maxHits": 20,
+      "session": {
+        "assessment": "self_report",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-09-p05",
+      "title": "Ear-training meditation — guitar meditation participants",
+      "template": "MEDITATION",
+      "type": "meditation",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            1,
+            2,
+            4,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "recall",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Chromatic pitch identification relative to a chord. Play an A-major chord, then any random tone and identify it. Listen and name, not sing. Hear the cue chord before each target. Complete two separate rounds of twenty consecutive correct answers, not forty uninterrupted; an error resets the current round.",
+      "id": 7,
+      "maxHits": 20,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 2,
+        "target": 20
+      },
+      "source_practice_id": "master-class-09-p06",
+      "title": "A-major chord then any random tone",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            57,
+            61,
+            64
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection. Listen and name, not sing. Complete twenty consecutive correct examples; an error resets the streak.",
+      "id": 8,
+      "maxHits": 20,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-09-p07",
+      "title": "Melodic singles — team players — C-based collection",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection. Listen and name, not sing. Complete twenty consecutive correct examples; an error resets the streak.",
+      "id": 9,
+      "maxHits": 20,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-09-p08",
+      "title": "Melodic doubles — team players — C-based collection",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection. Listen and name, not sing. Complete twenty consecutive correct examples; an error resets the streak. Name from bottom to top; correct pitch classes in the wrong order may be reordered after a hint.",
+      "id": 10,
+      "maxHits": 20,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-09-p09",
+      "title": "Harmonic doubles — team players — C-based collection",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection. Listen and name, not sing. Complete twenty consecutive correct examples; an error resets the streak.",
+      "id": 11,
+      "maxHits": 20,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-09-p10",
+      "title": "Melodic singles — team guitarists — A-based collection",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            1,
+            2,
+            4,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection. Listen and name, not sing. Complete twenty consecutive correct examples; an error resets the streak.",
+      "id": 12,
+      "maxHits": 20,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-09-p11",
+      "title": "Melodic doubles — team guitarists — A-based collection",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            1,
+            2,
+            4,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection. Listen and name, not sing. Complete twenty consecutive correct examples; an error resets the streak. Name from bottom to top; correct pitch classes in the wrong order may be reordered after a hint.",
+      "id": 13,
+      "maxHits": 20,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-09-p12",
+      "title": "Harmonic doubles — team guitarists — A-based collection",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            1,
+            2,
+            4,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    }
+  ],
+  "listen": [
+    {
+      "description": "Source lesson player; no audio is bundled.",
+      "id": 0,
+      "link": "https://www.youtube.com/watch?v=yvqndQRUzFs",
+      "maxHits": 1,
+      "title": "Listen to masterclass",
+      "template": "PLAYER"
+    }
+  ],
+  "comments": [
+    {
+      "description": "Read source coverage, completion rules, adaptations and uncertainties.",
+      "id": 1,
+      "maxHits": 1,
+      "text": "All 12 source practices are individually exposed: white sixths (not thirds), two five-tone recall collections, A-major cue naming and both team collections.\n\nSource status: text_supported_audio_unverified; source windows are evidence references, not independently checked audio. MIDI 36–84, synthesized playback, keyboard entry and random sampling are app adaptations, not source register, voicing, timing or distribution requirements. Naming means listen and name, not sing. Recall means imagine before reference playback, sing, check and self-report; no numeric singing tolerance or octave-specific vocal threshold is invented. Meditation retains the inherited twenty-correct rule: this lesson continues/adds tones without restating its round count.\n\nCue drills return to the chord before every chromatic target and require two separately tracked rounds of twenty consecutive correct answers, not forty uninterrupted. A wrong answer restarts the current round. The app cue is a synthesized close-position triad, not a claim to reproduce a physical guitar voicing. Distinct examples exclude exact repeated MIDI notes but allow octave duplicates; source repeat policy and exact range are unspecified. Harmonic naming is bottom-up; right pitch classes in the wrong order receive a reordering hint rather than an immediate wrong-answer reset.\n\nWhite sixths require explicit confirmation of comfort/familiarity after twenty consecutive correct examples; counting alone does not pass. Loose harmonic sixths may be used as assistance before strict simultaneous verification. The source permits any A-major voicing and demonstrates A/E/A/C#/E; the app A3/C#4/E4 triad is an adaptation, not that demonstration or a required guitar shape.",
+      "title": "Coverage, source status and app adaptations",
+      "template": "COMMENTS"
+    }
+  ],
+  "settings": [],
+  "source_notes": "res://curriculum/notes/class-09.json"
+}

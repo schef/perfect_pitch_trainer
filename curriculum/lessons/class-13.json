@@ -1,0 +1,441 @@
+{
+  "description": "Phase 2 entry and expanded inner-ear meditation: gentle listening/imagination, recall, anchored comparisons, chord adaptations and random recall. Flexible techniques, not a numbered verification prescription.",
+  "id": 13,
+  "title": "Masterclass 13",
+  "schema_version": 1,
+  "entries": [
+    {
+      "section": "listen",
+      "id": 0
+    },
+    {
+      "section": "comments",
+      "id": 1
+    },
+    {
+      "section": "practices",
+      "id": 2
+    },
+    {
+      "section": "practices",
+      "id": 3
+    },
+    {
+      "section": "practices",
+      "id": 4
+    },
+    {
+      "section": "practices",
+      "id": 5
+    },
+    {
+      "section": "practices",
+      "id": 6
+    },
+    {
+      "section": "practices",
+      "id": 7
+    },
+    {
+      "section": "practices",
+      "id": 8
+    },
+    {
+      "section": "practices",
+      "id": 9
+    },
+    {
+      "section": "practices",
+      "id": 10
+    },
+    {
+      "section": "practices",
+      "id": 11
+    }
+  ],
+  "practices": [
+    {
+      "description": "Understand gentle inner listening. Listen to the played tone, optionally close the eyes, then hear it silently in the mind. Demonstration only: listen to the instructor C/D examples in the linked lesson at the retained source windows. This manual entry does not synthesize a fake reenactment or present the demonstration as a learner assignment. Acknowledgement logs review only, not performance.",
+      "id": 2,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-13-p01",
+      "title": "Instructor C/D listen–imagine demonstration",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": null,
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Listen, imagine the tones silently, sing if comfortable, then Check and compare. Take your own time.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            0,
+            2
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Absorb the sound of a known pitch internally. Play a known C on your own instrument; it need not be concert C. Interactive listen–imagine guidance starts with C (MIDI 60 by app default); D and a return to C are available through named note controls. Listen/replay on request, imagine in silence, and play again to check. No sung answer is required at this basic stage. The learner chooses pacing and repetitions.",
+      "id": 3,
+      "implementation_status": "interactive_guidance",
+      "maxHits": 0,
+      "session": {
+        "assessment": "self_report",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-13-p02",
+      "title": "Single-tone listening and imagination",
+      "template": "MEDITATION_GUIDE",
+      "type": "meditation",
+      "generation": {
+        "meditation": {
+          "anchor_midi": 60,
+          "midi_max": 84,
+          "midi_min": 48,
+          "mode": "listen_imagine"
+        }
+      }
+    },
+    {
+      "description": "Recall and compare individual pitch qualities. Begin on white notes; gently listen and imagine C, D, E and the other notes. Interactive keyboard guidance offers named white, black and mixed collections in that order. White pitch classes are 0,2,4,5,7,9,11; black are 1,3,6,8,10; mixed contains all twelve. The learner chooses when familiarity warrants changing stage, chooses named notes, imagines/sings and requests a check. C→G→B is illustrative, not a compulsory route. No stage accuracy gate is invented.",
+      "id": 4,
+      "implementation_status": "interactive_guidance",
+      "maxHits": 0,
+      "session": {
+        "assessment": "self_report",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-13-p03",
+      "title": "Keyboard meditation progression: white, black, then mixed",
+      "template": "MEDITATION_GUIDE",
+      "type": "meditation",
+      "generation": {
+        "meditation": {
+          "anchor_midi": 60,
+          "collection": "white",
+          "midi_max": 84,
+          "midi_min": 48,
+          "mode": "keyboard_progression"
+        }
+      }
+    },
+    {
+      "description": "Imagine and sing chromatic pitches on a single string. Use chromatic tones on a single string rather than white/black categories. Manual physical-guitar guidance: choose one actual string and a comfortable portion of the fretboard; D string is only an example. No mandatory string, fret range, digital keyboard substitute or automatic technique assessment is claimed. Acknowledgement logs review/practice, not mastery.",
+      "id": 5,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-13-p04",
+      "title": "Guitar meditation on one string",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": null,
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "exact_notes": [
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "high": 72,
+          "instructions": "Listen, imagine the tones silently, sing if comfortable, then Check and compare. Take your own time.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Stabilize a reference tone by alternating it with other chromatic tones. Study C, then C#, then C again, then D, then C, Eb, C, E, and continue upwards. Interactive bottom-anchor guidance defaults to MIDI 60 and dynamically alternates the selected anchor with successively higher chromatic comparisons, offsets 1 through 12 inclusive, returning to the anchor after each: anchor, anchor+1, anchor, anchor+2, …, anchor+12, anchor. Include the octave as a distinct study tone, then finish on the lower anchor. This is a finite described set, not a numeric verification target or compulsory set count. Changing anchor regenerates the sequence within app bounds; the default octave/register is app-chosen. No formula or fixed practiceBatch is used.",
+      "id": 6,
+      "implementation_status": "interactive_guidance",
+      "maxHits": 0,
+      "session": {
+        "assessment": "self_report",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-13-p05",
+      "title": "Bottom-note meditation drill",
+      "template": "MEDITATION_GUIDE",
+      "type": "meditation",
+      "generation": {
+        "meditation": {
+          "anchor_midi": 60,
+          "midi_max": 84,
+          "midi_min": 48,
+          "mode": "bottom_anchor"
+        }
+      }
+    },
+    {
+      "description": "Uncued aural recall of current meditation anchor. At the first morning practice, imagine the current bottom tone before touching any note. Interactive first-recall guidance defaults to C (MIDI 60), with controls to choose the currently studied anchor/root. Start silently: imagine and sing before requesting playback/check. Never automatically sound a reference before the attempt, on entry, or on anchor changes. Morning is suggested, not a scheduled deadline; days per root are not fixed.",
+      "id": 7,
+      "implementation_status": "interactive_guidance",
+      "maxHits": 0,
+      "session": {
+        "assessment": "self_report",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-13-p06",
+      "title": "First-tone recall before reference playback",
+      "template": "MEDITATION_GUIDE",
+      "type": "meditation",
+      "generation": {
+        "meditation": {
+          "anchor_midi": 60,
+          "midi_max": 84,
+          "midi_min": 48,
+          "mode": "first_recall"
+        }
+      }
+    },
+    {
+      "description": "Anchor comparisons on an upper reference. Reverse the bottom-note approach: take C as the top tone. Interactive top-anchor guidance defaults to MIDI 72 and alternates the upper anchor with descending chromatic comparison tones. A 12-semitone comparison window is a bounded app choice only: the source lower bound is null and does not define a full endpoint. The window is not a source-prescribed octave set, completion criterion or required count. Named anchor controls and requested playback remain learner-paced.",
+      "id": 8,
+      "implementation_status": "interactive_guidance",
+      "maxHits": 0,
+      "session": {
+        "assessment": "self_report",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-13-p07",
+      "title": "Top-note meditation drill",
+      "template": "MEDITATION_GUIDE",
+      "type": "meditation",
+      "generation": {
+        "meditation": {
+          "anchor_midi": 72,
+          "midi_max": 84,
+          "midi_min": 48,
+          "mode": "top_anchor"
+        }
+      }
+    },
+    {
+      "description": "Imagine individual chord tones, then the complete sonority. Play a C-major triad and imagine/hear it internally. Manual flexible chord/interval adaptation: use an appropriate instrument, imagine individual tones slowly and then the sonority together. C/E/G is the first example; minor, dominant seventh, fourths and diminished seventh are optional explorations, not separately passed drills. No exact voicing, mandatory transposition extent, fixed chord checklist or harmonic label quiz is invented. Acknowledgement is review/practice logging only.",
+      "id": 9,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-13-p08",
+      "title": "Chord and interval meditation adaptations",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": null,
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "chord_qualities": {
+            "Diminished seventh": [
+              0,
+              3,
+              6,
+              9
+            ],
+            "Dominant seventh": [
+              0,
+              4,
+              7,
+              10
+            ],
+            "Fourth": [
+              0,
+              5
+            ],
+            "Major": [
+              0,
+              4,
+              7
+            ],
+            "Minor": [
+              0,
+              3,
+              7
+            ]
+          },
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Choose a chord quality. Listen, imagine the chord and its individual tones, then Check to hear them separately.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Confident mental pitch recall without constant prompts. As proficiency develops, move among notes at random; D, G#, B, C# are examples. Interactive later-stage recall uses self-selected named notes, not a mandatory generic random prompt. Named note controls let the learner choose any available pitch; an optional random-selection button is only a user-requested convenience. No reference sounds automatically before imagination/singing. Check when doubtful; reduce checks only with subjective confidence, never suppress needed checking or remove all checks through a score threshold. D, G#, B and C# are examples, not a fixed pool.",
+      "id": 10,
+      "implementation_status": "interactive_guidance",
+      "maxHits": 0,
+      "session": {
+        "assessment": "self_report",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-13-p09",
+      "title": "Random inner recall with progressively fewer checks",
+      "template": "MEDITATION_GUIDE",
+      "type": "meditation",
+      "generation": {
+        "meditation": {
+          "anchor_midi": 60,
+          "collection": "mixed",
+          "midi_max": 84,
+          "midi_min": 48,
+          "mode": "random_recall"
+        }
+      }
+    },
+    {
+      "description": "Stabilize focused listening in musical use. After the ear-training practice, play normal lessons, songs, or concert preparation. Manual normal instrument practice after meditation: play usual lessons, songs or concert preparation for at least a few minutes as described. Exact minutes remain unspecified; no numeric timer, enforced deadline or automatic performance assessment. Acknowledgement logs review/practice only.",
+      "id": 11,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-13-p10",
+      "title": "Normal music practice after meditation",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": null,
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "instrument_exploration",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Play music on the phone keyboard after ear training. Toggle chord mode to build and play chords. No external instrument is needed.",
+          "interaction": "instrument_exploration",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    }
+  ],
+  "listen": [
+    {
+      "description": "Source lesson player; no audio is bundled.",
+      "id": 0,
+      "link": "https://www.youtube.com/watch?v=rNSNEJNpw6U",
+      "maxHits": 1,
+      "title": "Listen to masterclass",
+      "template": "PLAYER"
+    }
+  ],
+  "comments": [
+    {
+      "description": "Non-graded meditation guidance, manual activities and source limitations.",
+      "id": 1,
+      "maxHits": 1,
+      "text": "All ten source activities are individually exposed (p01–p10 → numeric 2–11). Six entries provide interactive MEDITATION_GUIDE sessions: p02, p03, p05, p06, p07 and p09. Four GUIDED_PRACTICE entries remain manual: the instructor-only demonstration, physical guitar, flexible chord adaptations and normal instrument practice. All controls are learner-paced: no automatic reference playback, silence deadline, compulsory repetition count, microphone grading, cents tolerance, accuracy target or verification rounds. Play/check only when requested. App MIDI 48–84 and the default register are adaptations, not source requirements. Use your own instrument when appropriate; a transposing-instrument C need not be concert C. Session logging is not mastery. Bottom-anchor sets include the octave and finish on the lower anchor, without a compulsory set count. The top-anchor 12-semitone window is an app choice, not a source lower endpoint. First recall never auto-plays its reference; later random recall preserves self-selected named-note controls with randomness optional. All source metadata remains text_supported_audio_unverified; quotes/windows are not independently verified audio.",
+      "title": "Coverage, source status and app adaptations",
+      "template": "COMMENTS"
+    }
+  ],
+  "settings": [],
+  "source_notes": "res://curriculum/notes/class-13.json"
+}

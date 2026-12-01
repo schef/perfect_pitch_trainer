@@ -17,6 +17,8 @@ func run():
 	var modes = {}
 	for m in global.root.masterclasses.size():
 		var lesson = global.root.masterclasses[m]
+		if lesson.id == 0:
+			continue
 		for p in lesson.practices.size():
 			var practice = lesson.practices[p]
 			assert(practice.practiceType != "GUIDED_PRACTICE", "No phone learner may be sent to a guidance-only substitute")
@@ -33,7 +35,11 @@ func run():
 			assert(not scene.notes.is_empty(), practice.source_practice_id)
 			assert(midi.noteActionQueue.is_empty(), "No automatic starting reference")
 			assert(scene.title.text.begins_with("%s.%s" % [lesson.id, int(practice.id) + 1]))
-			var mode = scene.profile.mode
+			var mode = scene.profile.interaction
+			# Exercise independent capabilities as well as the seven responses.
+			if scene.profile.get("timing", "manual") == "continuous": mode = "speed"
+			if scene.profile.get("semitone_help", false): mode = "neighbors"
+			if scene.profile.has("collections"): mode = "diminished"
 			if not modes.has(mode):
 				# Include the expanded options panel, not only its collapsed state.
 				for size in [Vector2i(540, 960), Vector2i(540, 1206), Vector2i(720, 1600)]:
@@ -62,7 +68,7 @@ func run():
 				if scene.profile.has("min_span"):
 					assert(scene.notes.max() - scene.notes.min() >= scene.profile.min_span)
 			match mode:
-				"name", "neighbors", "diminished":
+				"pitch_naming", "neighbors", "diminished":
 					scene.play_question()
 					assert(not midi.noteActionQueue.is_empty())
 					if mode == "neighbors":
@@ -85,24 +91,24 @@ func run():
 					scene._process(scene.speed_interval + 0.01)
 					assert(scene.speed_total == 2, "Unanswered tones must not pause the stream")
 					scene.stop_speed()
-				"colors":
+				"personal_association":
 					scene.save_color(Color.RED)
 					scene.move_color(12)
 					scene.save_color(Color.BLUE)
 					assert(scene.colors["0"] != scene.colors["12"], "Octave C has its own chart occurrence")
-				"freeplay":
+				"instrument_exploration":
 					scene.free_key(60)
 					scene.toggle_chord_mode()
 					scene.free_key(60)
 					scene.free_key(64)
 					scene.play_free_chord()
 					assert(scene.chord_notes == [60, 64])
-				"tune":
+				"pitch_adjustment":
 					scene.play_tuning()
 					scene.adjust_tuning(-5)
 					await scene.check_tuning()
 					assert(scene.checked and scene.recorded)
-				"intonation":
+				"listening_judgment":
 					scene.judge_intonation(0)
 					assert(not scene.recorded, "Must hear the comparison before answering")
 					await scene.play_intonation()
@@ -118,7 +124,7 @@ func run():
 			midi.allNotesOff()
 			scene.queue_free()
 			await settle()
-	assert(count == 79 and modes.size() >= 15)
+	assert(count == 79 and modes.size() >= 7)
 	assert(midi.instrument_index == instrument)
 	global.file_data = original
 	global.phone_progress_persistence = true

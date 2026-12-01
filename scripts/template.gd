@@ -9,6 +9,8 @@ var label = preload("res://components/label.tscn")
 var rng = RandomNumberGenerator.new()
 var back_navigation_pending := false
 var practice_info_screen: Node
+var menu_scroll_key := ""
+var tap_navigation_pending := false
 
 func generate_label(index: int, text: String):
 	var l = label.instantiate()
@@ -32,8 +34,25 @@ func generate_button(index: int, text: String, callback: String):
 		b.text = text
 		btn = load("res://assets/btn_v%d.tres" % [rng.randi_range(1, 3)])
 	b.set_theme(btn)
-	b.connect("pressed", Callable(self, callback).bind(index))
+	if scene_file_path in ["res://scenes/root.tscn", "res://scenes/masterclass.tscn"] or index in [-1, -2]:
+		b.pressed.connect(on_navigation_tap.bind(b, callback, index))
+	else:
+		b.connect("pressed", Callable(self, callback).bind(index))
 	return b
+
+func on_navigation_tap(control: Button, callback: String, index: int):
+	if tap_navigation_pending or back_navigation_pending:
+		return
+	tap_navigation_pending = true
+	if TouchControls.touch_mode:
+		# Leave the old page visible long enough to render quick-tap feedback.
+		# Audio/answer buttons do not use this path and remain immediate.
+		await get_tree().create_timer(TouchControls.TAP_HOLD + 0.032).timeout
+	if not is_inside_tree() or back_navigation_pending:
+		return
+	if is_instance_valid(control) and not control.disabled:
+		call(callback, index)
+	tap_navigation_pending = false
 	
 func generate_hbox(elements: Array):
 	var ma = multiple_array.instantiate()
@@ -75,6 +94,20 @@ func _ready():
 	subtitle.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
 	init_scroll_array()
 	init_practice_info()
+	if scene_file_path == "res://scenes/root.tscn":
+		menu_scroll_key = "root"
+	elif scene_file_path == "res://scenes/masterclass.tscn":
+		menu_scroll_key = "class:%s" % Global.get_masterclass().id
+	if not menu_scroll_key.is_empty():
+		restore_menu_scroll()
+
+func restore_menu_scroll():
+	var position = Global.menu_scroll_positions.get(menu_scroll_key, 0)
+	# Containers need to finish laying out wrapped button labels first.
+	await get_tree().process_frame
+	await get_tree().process_frame
+	if is_inside_tree():
+		scroll_container.scroll_vertical = position
 
 func init_practice_info():
 	if Global.practice_index < 0 or not Global.get_practice().has("info"):
@@ -118,7 +151,11 @@ func get_practice_info_text() -> String:
 	if practice.has("phone_adaptation"):
 		lines.append("Phone delivery: " + practice.phone_adaptation)
 		lines.append("Phone instructions: " + practice.phone.instructions)
-		lines.append("Phone activity completion records participation, not the original verification round or instrument technique.")
+		lines.append("Phone attempts and verification rounds are recorded separately. Singing is self-assessed; physical instrument technique is not assessed.")
+	if practice.has("interaction_type"):
+		lines.append("Interaction: " + preload("res://scripts/practice_interaction.gd").LABELS[practice.interaction_type])
+		lines.append("Configuration: " + str(practice.interaction_config))
+		lines.append("Session / verification policy: " + str(preload("res://scripts/verification_policy.gd").for_practice(practice)))
 	for window in info.get("source_windows", []):
 		lines.append("%s–%s: %s" % [source_time(window.start), source_time(window.end), window.description])
 	for field in ["audience", "materials", "presentation", "response", "source_instructions", "correction", "completion", "implementation_decisions", "app_adaptations", "uncertainties"]:
@@ -159,6 +196,8 @@ func reset_current_round(score: int) -> int:
 	return 0
 
 func _exit_tree():
+	if not menu_scroll_key.is_empty():
+		Global.menu_scroll_positions[menu_scroll_key] = scroll_container.scroll_vertical
 	MidiPlayer.allNotesOff()
 
 func navigate_back():

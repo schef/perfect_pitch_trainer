@@ -271,7 +271,7 @@ func check_manual_scene(practice: Dictionary):
 	var instructions = scene.find_child("PhoneInstructions", true, false)
 	assert(instructions != null and instructions.text == practice.phone.instructions)
 	assert(not scene.notes.is_empty())
-	assert(scene.find_child("Check", true, false) is Button or practice.phone.mode == "intonation")
+	assert(scene.find_child("Check", true, false) is Button or practice.phone.interaction == "listening_judgment")
 	assert(root.get_node("MidiPlayer").noteActionQueue.is_empty())
 	# Do NOT emit ManualComplete: logging deliberately writes progress.
 	await dispose_scene(scene)

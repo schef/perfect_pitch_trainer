@@ -1,0 +1,1922 @@
+{
+  "2": {
+    "completion": {
+      "details": {
+        "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Expand same drills into three independently completed variants for each listed interval.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Expand same drills into three independently completed variants for each listed interval.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing."
+      ],
+      "purpose": "Identify the two pitches of a white-key interval. Repeat the same drills used for thirds and sixths, now for the listed interval.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "White seconds — ascending melodic — assignment context and practice guidance (source segments 10–11).",
+          "end": 93.81,
+          "start": 84.79
+        },
+        {
+          "description": "White seconds — ascending melodic — assignment context and practice guidance (source segments 13).",
+          "end": 105.61,
+          "start": 95.59
+        },
+        {
+          "description": "White seconds — ascending melodic — completion or progression guidance (source segments 15).",
+          "end": 111.07,
+          "start": 109.01
+        },
+        {
+          "description": "White seconds — ascending melodic — instructions and/or worked examples (source segments 17–23).",
+          "end": 132.57,
+          "start": 113.45
+        },
+        {
+          "description": "White seconds — ascending melodic — instructions and/or worked examples (source segments 31–33).",
+          "end": 166.89,
+          "start": 159.51
+        }
+      ],
+      "uncertainties": [
+        "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+      ]
+    },
+    "source_instructions": [
+      "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+      "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+    ],
+    "uncertainties": [
+      "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+    ]
+  },
+  "3": {
+    "completion": {
+      "details": {
+        "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Expand same drills into three independently completed variants for each listed interval.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Expand same drills into three independently completed variants for each listed interval.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing."
+      ],
+      "purpose": "Identify the two pitches of a white-key interval. Repeat the same drills used for thirds and sixths, now for the listed interval.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "White seconds — descending melodic — assignment context and practice guidance (source segments 10–11).",
+          "end": 93.81,
+          "start": 84.79
+        },
+        {
+          "description": "White seconds — descending melodic — assignment context and practice guidance (source segments 13).",
+          "end": 105.61,
+          "start": 95.59
+        },
+        {
+          "description": "White seconds — descending melodic — completion or progression guidance (source segments 15).",
+          "end": 111.07,
+          "start": 109.01
+        },
+        {
+          "description": "White seconds — descending melodic — instructions and/or worked examples (source segments 17–23).",
+          "end": 132.57,
+          "start": 113.45
+        },
+        {
+          "description": "White seconds — descending melodic — instructions and/or worked examples (source segments 31–33).",
+          "end": 166.89,
+          "start": 159.51
+        }
+      ],
+      "uncertainties": [
+        "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+      ]
+    },
+    "source_instructions": [
+      "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+      "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+    ],
+    "uncertainties": [
+      "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+    ]
+  },
+  "4": {
+    "completion": {
+      "details": {
+        "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Expand same drills into three independently completed variants for each listed interval.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+      "Allow a right-pitch-classes/wrong-order hint and reordering before marking an error; harmonic answers still require bottom-up order (master-class-09 segments 3–8)."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Expand same drills into three independently completed variants for each listed interval.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+        "Allow a right-pitch-classes/wrong-order hint and reordering before marking an error; harmonic answers still require bottom-up order (master-class-09 segments 3–8)."
+      ],
+      "purpose": "Identify the two pitches of a white-key interval. Repeat the same drills used for thirds and sixths, now for the listed interval.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "White seconds — strict harmonic — assignment context and practice guidance (source segments 10–11).",
+          "end": 93.81,
+          "start": 84.79
+        },
+        {
+          "description": "White seconds — strict harmonic — assignment context and practice guidance (source segments 13).",
+          "end": 105.61,
+          "start": 95.59
+        },
+        {
+          "description": "White seconds — strict harmonic — completion or progression guidance (source segments 15).",
+          "end": 111.07,
+          "start": 109.01
+        },
+        {
+          "description": "White seconds — strict harmonic — instructions and/or worked examples (source segments 17–23).",
+          "end": 132.57,
+          "start": 113.45
+        },
+        {
+          "description": "White seconds — strict harmonic — instructions and/or worked examples (source segments 31–33).",
+          "end": 166.89,
+          "start": 159.51
+        }
+      ],
+      "uncertainties": [
+        "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+      ]
+    },
+    "source_instructions": [
+      "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+      "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+    ],
+    "uncertainties": [
+      "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+    ]
+  },
+  "5": {
+    "completion": {
+      "details": {
+        "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Expand same drills into three independently completed variants for each listed interval.",
+      "Keep B–F in the fifths assignment; do not filter it out as a diminished fifth.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Expand same drills into three independently completed variants for each listed interval.",
+        "Keep B–F in the fifths assignment; do not filter it out as a diminished fifth.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing."
+      ],
+      "purpose": "Identify the two pitches of a white-key interval. Repeat the same drills used for thirds and sixths, now for the listed interval.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "White fifths — ascending melodic — assignment context and practice guidance (source segments 10–11).",
+          "end": 93.81,
+          "start": 84.79
+        },
+        {
+          "description": "White fifths — ascending melodic — assignment context and practice guidance (source segments 13).",
+          "end": 105.61,
+          "start": 95.59
+        },
+        {
+          "description": "White fifths — ascending melodic — completion or progression guidance (source segments 15).",
+          "end": 111.07,
+          "start": 109.01
+        },
+        {
+          "description": "White fifths — ascending melodic — instructions and/or worked examples, correction or recall guidance (source segments 17–33).",
+          "end": 166.89,
+          "start": 113.45
+        }
+      ],
+      "uncertainties": [
+        "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+      ]
+    },
+    "source_instructions": [
+      "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+      "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+    ],
+    "uncertainties": [
+      "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+    ]
+  },
+  "6": {
+    "completion": {
+      "details": {
+        "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Expand same drills into three independently completed variants for each listed interval.",
+      "Keep B–F in the fifths assignment; do not filter it out as a diminished fifth.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Expand same drills into three independently completed variants for each listed interval.",
+        "Keep B–F in the fifths assignment; do not filter it out as a diminished fifth.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing."
+      ],
+      "purpose": "Identify the two pitches of a white-key interval. Repeat the same drills used for thirds and sixths, now for the listed interval.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "White fifths — descending melodic — assignment context and practice guidance (source segments 10–11).",
+          "end": 93.81,
+          "start": 84.79
+        },
+        {
+          "description": "White fifths — descending melodic — assignment context and practice guidance (source segments 13).",
+          "end": 105.61,
+          "start": 95.59
+        },
+        {
+          "description": "White fifths — descending melodic — completion or progression guidance (source segments 15).",
+          "end": 111.07,
+          "start": 109.01
+        },
+        {
+          "description": "White fifths — descending melodic — instructions and/or worked examples, correction or recall guidance (source segments 17–33).",
+          "end": 166.89,
+          "start": 113.45
+        }
+      ],
+      "uncertainties": [
+        "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+      ]
+    },
+    "source_instructions": [
+      "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+      "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+    ],
+    "uncertainties": [
+      "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+    ]
+  },
+  "7": {
+    "completion": {
+      "details": {
+        "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Expand same drills into three independently completed variants for each listed interval.",
+      "Keep B–F in the fifths assignment; do not filter it out as a diminished fifth.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+      "Allow a right-pitch-classes/wrong-order hint and reordering before marking an error; harmonic answers still require bottom-up order (master-class-09 segments 3–8)."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Expand same drills into three independently completed variants for each listed interval.",
+        "Keep B–F in the fifths assignment; do not filter it out as a diminished fifth.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+        "Allow a right-pitch-classes/wrong-order hint and reordering before marking an error; harmonic answers still require bottom-up order (master-class-09 segments 3–8)."
+      ],
+      "purpose": "Identify the two pitches of a white-key interval. Repeat the same drills used for thirds and sixths, now for the listed interval.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "White fifths — strict harmonic — assignment context and practice guidance (source segments 10–11).",
+          "end": 93.81,
+          "start": 84.79
+        },
+        {
+          "description": "White fifths — strict harmonic — assignment context and practice guidance (source segments 13).",
+          "end": 105.61,
+          "start": 95.59
+        },
+        {
+          "description": "White fifths — strict harmonic — completion or progression guidance (source segments 15).",
+          "end": 111.07,
+          "start": 109.01
+        },
+        {
+          "description": "White fifths — strict harmonic — instructions and/or worked examples, correction or recall guidance (source segments 17–33).",
+          "end": 166.89,
+          "start": 113.45
+        }
+      ],
+      "uncertainties": [
+        "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+      ]
+    },
+    "source_instructions": [
+      "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+      "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+    ],
+    "uncertainties": [
+      "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+    ]
+  },
+  "8": {
+    "completion": {
+      "details": {
+        "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Expand same drills into three independently completed variants for each listed interval.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Expand same drills into three independently completed variants for each listed interval.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing."
+      ],
+      "purpose": "Identify the two pitches of a white-key interval. Repeat the same drills used for thirds and sixths, now for the listed interval.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "White fourths — ascending melodic — assignment context and practice guidance (source segments 10–11).",
+          "end": 93.81,
+          "start": 84.79
+        },
+        {
+          "description": "White fourths — ascending melodic — assignment context and practice guidance (source segments 13).",
+          "end": 105.61,
+          "start": 95.59
+        },
+        {
+          "description": "White fourths — ascending melodic — completion or progression guidance (source segments 15).",
+          "end": 111.07,
+          "start": 109.01
+        },
+        {
+          "description": "White fourths — ascending melodic — instructions and/or worked examples (source segments 17–23).",
+          "end": 132.57,
+          "start": 113.45
+        },
+        {
+          "description": "White fourths — ascending melodic — instructions and/or worked examples (source segments 31–33).",
+          "end": 166.89,
+          "start": 159.51
+        }
+      ],
+      "uncertainties": [
+        "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+      ]
+    },
+    "source_instructions": [
+      "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+      "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+    ],
+    "uncertainties": [
+      "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+    ]
+  },
+  "9": {
+    "completion": {
+      "details": {
+        "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Expand same drills into three independently completed variants for each listed interval.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Expand same drills into three independently completed variants for each listed interval.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing."
+      ],
+      "purpose": "Identify the two pitches of a white-key interval. Repeat the same drills used for thirds and sixths, now for the listed interval.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "White fourths — descending melodic — assignment context and practice guidance (source segments 10–11).",
+          "end": 93.81,
+          "start": 84.79
+        },
+        {
+          "description": "White fourths — descending melodic — assignment context and practice guidance (source segments 13).",
+          "end": 105.61,
+          "start": 95.59
+        },
+        {
+          "description": "White fourths — descending melodic — completion or progression guidance (source segments 15).",
+          "end": 111.07,
+          "start": 109.01
+        },
+        {
+          "description": "White fourths — descending melodic — instructions and/or worked examples (source segments 17–23).",
+          "end": 132.57,
+          "start": 113.45
+        },
+        {
+          "description": "White fourths — descending melodic — instructions and/or worked examples (source segments 31–33).",
+          "end": 166.89,
+          "start": 159.51
+        }
+      ],
+      "uncertainties": [
+        "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+      ]
+    },
+    "source_instructions": [
+      "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+      "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+    ],
+    "uncertainties": [
+      "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+    ]
+  },
+  "10": {
+    "completion": {
+      "details": {
+        "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Expand same drills into three independently completed variants for each listed interval.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+      "Allow a right-pitch-classes/wrong-order hint and reordering before marking an error; harmonic answers still require bottom-up order (master-class-09 segments 3–8)."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Expand same drills into three independently completed variants for each listed interval.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+        "Allow a right-pitch-classes/wrong-order hint and reordering before marking an error; harmonic answers still require bottom-up order (master-class-09 segments 3–8)."
+      ],
+      "purpose": "Identify the two pitches of a white-key interval. Repeat the same drills used for thirds and sixths, now for the listed interval.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "White fourths — strict harmonic — assignment context and practice guidance (source segments 10–11).",
+          "end": 93.81,
+          "start": 84.79
+        },
+        {
+          "description": "White fourths — strict harmonic — assignment context and practice guidance (source segments 13).",
+          "end": 105.61,
+          "start": 95.59
+        },
+        {
+          "description": "White fourths — strict harmonic — completion or progression guidance (source segments 15).",
+          "end": 111.07,
+          "start": 109.01
+        },
+        {
+          "description": "White fourths — strict harmonic — instructions and/or worked examples (source segments 17–23).",
+          "end": 132.57,
+          "start": 113.45
+        },
+        {
+          "description": "White fourths — strict harmonic — instructions and/or worked examples (source segments 31–33).",
+          "end": 166.89,
+          "start": 159.51
+        }
+      ],
+      "uncertainties": [
+        "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+      ]
+    },
+    "source_instructions": [
+      "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+      "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+    ],
+    "uncertainties": [
+      "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+    ]
+  },
+  "11": {
+    "completion": {
+      "details": {
+        "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Expand same drills into three independently completed variants for each listed interval.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Expand same drills into three independently completed variants for each listed interval.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing."
+      ],
+      "purpose": "Identify the two pitches of a white-key interval. Repeat the same drills used for thirds and sixths, now for the listed interval.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "White sevenths — ascending melodic — assignment context and practice guidance (source segments 10–11).",
+          "end": 93.81,
+          "start": 84.79
+        },
+        {
+          "description": "White sevenths — ascending melodic — assignment context and practice guidance (source segments 13).",
+          "end": 105.61,
+          "start": 95.59
+        },
+        {
+          "description": "White sevenths — ascending melodic — completion or progression guidance (source segments 15).",
+          "end": 111.07,
+          "start": 109.01
+        },
+        {
+          "description": "White sevenths — ascending melodic — instructions and/or worked examples (source segments 17–23).",
+          "end": 132.57,
+          "start": 113.45
+        },
+        {
+          "description": "White sevenths — ascending melodic — instructions and/or worked examples (source segments 31–33).",
+          "end": 166.89,
+          "start": 159.51
+        }
+      ],
+      "uncertainties": [
+        "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+      ]
+    },
+    "source_instructions": [
+      "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+      "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+    ],
+    "uncertainties": [
+      "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+    ]
+  },
+  "12": {
+    "completion": {
+      "details": {
+        "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Expand same drills into three independently completed variants for each listed interval.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Expand same drills into three independently completed variants for each listed interval.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing."
+      ],
+      "purpose": "Identify the two pitches of a white-key interval. Repeat the same drills used for thirds and sixths, now for the listed interval.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "White sevenths — descending melodic — assignment context and practice guidance (source segments 10–11).",
+          "end": 93.81,
+          "start": 84.79
+        },
+        {
+          "description": "White sevenths — descending melodic — assignment context and practice guidance (source segments 13).",
+          "end": 105.61,
+          "start": 95.59
+        },
+        {
+          "description": "White sevenths — descending melodic — completion or progression guidance (source segments 15).",
+          "end": 111.07,
+          "start": 109.01
+        },
+        {
+          "description": "White sevenths — descending melodic — instructions and/or worked examples (source segments 17–23).",
+          "end": 132.57,
+          "start": 113.45
+        },
+        {
+          "description": "White sevenths — descending melodic — instructions and/or worked examples (source segments 31–33).",
+          "end": 166.89,
+          "start": 159.51
+        }
+      ],
+      "uncertainties": [
+        "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+      ]
+    },
+    "source_instructions": [
+      "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+      "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+    ],
+    "uncertainties": [
+      "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+    ]
+  },
+  "13": {
+    "completion": {
+      "details": {
+        "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Expand same drills into three independently completed variants for each listed interval.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+      "Allow a right-pitch-classes/wrong-order hint and reordering before marking an error; harmonic answers still require bottom-up order (master-class-09 segments 3–8)."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Expand same drills into three independently completed variants for each listed interval.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+        "Allow a right-pitch-classes/wrong-order hint and reordering before marking an error; harmonic answers still require bottom-up order (master-class-09 segments 3–8)."
+      ],
+      "purpose": "Identify the two pitches of a white-key interval. Repeat the same drills used for thirds and sixths, now for the listed interval.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "White sevenths — strict harmonic — assignment context and practice guidance (source segments 10–11).",
+          "end": 93.81,
+          "start": 84.79
+        },
+        {
+          "description": "White sevenths — strict harmonic — assignment context and practice guidance (source segments 13).",
+          "end": 105.61,
+          "start": 95.59
+        },
+        {
+          "description": "White sevenths — strict harmonic — completion or progression guidance (source segments 15).",
+          "end": 111.07,
+          "start": 109.01
+        },
+        {
+          "description": "White sevenths — strict harmonic — instructions and/or worked examples (source segments 17–23).",
+          "end": 132.57,
+          "start": 113.45
+        },
+        {
+          "description": "White sevenths — strict harmonic — instructions and/or worked examples (source segments 31–33).",
+          "end": 166.89,
+          "start": 159.51
+        }
+      ],
+      "uncertainties": [
+        "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+      ]
+    },
+    "source_instructions": [
+      "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+      "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+    ],
+    "uncertainties": [
+      "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+    ]
+  },
+  "14": {
+    "completion": {
+      "details": {
+        "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 2,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+      "App adaptation: synthesized B3/D#4/F#4 (MIDI 59/63/66) precedes each target; the source specifies no B-major voicing, so this is not a prescribed physical guitar shape.",
+      "Track two rounds of twenty consecutive correct examples separately; maxHits remains 20, not an uninterrupted forty-answer threshold."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 2,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+        "App adaptation: synthesized B3/D#4/F#4 (MIDI 59/63/66) precedes each target; the source specifies no B-major voicing, so this is not a prescribed physical guitar shape.",
+        "Track two rounds of twenty consecutive correct examples separately; maxHits remains 20, not an uninterrupted forty-answer threshold."
+      ],
+      "purpose": "Chromatic pitch identification against a new major-chord cue. Repeat the A-major drill with B major.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Repeat the A-major drill with B major.",
+        "Return to the cue chord for each new target and correct errors as before.",
+        "Take the time needed; use all chromatic tones."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "B-major chord then any random tone — instructions and/or worked examples, completion or progression guidance (source segments 34–43).",
+          "end": 220.79,
+          "start": 167.57
+        },
+        {
+          "description": "B-major chord then any random tone — assignment context and practice guidance (source segments 45–46).",
+          "end": 230.43,
+          "start": 226.85
+        },
+        {
+          "description": "B-major chord then any random tone — instructions and/or worked examples (source segments 49–52).",
+          "end": 247.75,
+          "start": 236.79
+        }
+      ],
+      "uncertainties": [
+        "No B-major voicing or target register is specified."
+      ]
+    },
+    "source_instructions": [
+      "Repeat the A-major drill with B major.",
+      "Return to the cue chord for each new target and correct errors as before.",
+      "Take the time needed; use all chromatic tones."
+    ],
+    "uncertainties": [
+      "No B-major voicing or target register is specified."
+    ]
+  },
+  "15": {
+    "completion": {
+      "details": {
+        "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Expanded tone collection only from the explicitly added tone and earlier collection; no register or pitch tolerance assigned.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: recall the named pitch before reference playback, then sing, check and self-report; no numeric vocal tolerance or octave-specific singing requirement is imposed. The inherited twenty-consecutive rule is retained, not newly restated in this lesson."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Expanded tone collection only from the explicitly added tone and earlier collection; no register or pitch tolerance assigned.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: recall the named pitch before reference playback, then sing, check and self-report; no numeric vocal tolerance or octave-specific singing requirement is imposed. The inherited twenty-consecutive rule is retained, not newly restated in this lesson."
+      ],
+      "purpose": "Aural recall and conscious singing. Choose a tone, imagine its sound first, sing it, then check it on the instrument.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Choose a tone, imagine its sound first, sing it, then check it on the instrument.",
+        "Attend to the tone rather than merely obtaining a correct answer; relative pitch is permitted."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "Ear-training meditation — non-guitar meditation participants — instructions and/or worked examples (source segments 60–61).",
+          "end": 306.24,
+          "start": 294.33
+        }
+      ],
+      "uncertainties": [
+        "Later lessons say continue/add a tone rather than restating the meditation round count."
+      ]
+    },
+    "source_instructions": [
+      "Choose a tone, imagine its sound first, sing it, then check it on the instrument.",
+      "Attend to the tone rather than merely obtaining a correct answer; relative pitch is permitted."
+    ],
+    "uncertainties": [
+      "Later lessons say continue/add a tone rather than restating the meditation round count."
+    ]
+  },
+  "16": {
+    "completion": {
+      "details": {
+        "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Expanded tone collection only from the explicitly added tone and earlier collection; no register or pitch tolerance assigned.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: recall the named pitch before reference playback, then sing, check and self-report; no numeric vocal tolerance or octave-specific singing requirement is imposed. The inherited twenty-consecutive rule is retained, not newly restated in this lesson."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Expanded tone collection only from the explicitly added tone and earlier collection; no register or pitch tolerance assigned.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: recall the named pitch before reference playback, then sing, check and self-report; no numeric vocal tolerance or octave-specific singing requirement is imposed. The inherited twenty-consecutive rule is retained, not newly restated in this lesson."
+      ],
+      "purpose": "Aural recall and conscious singing. Choose a tone, imagine its sound first, sing it, then check it on the instrument.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Choose a tone, imagine its sound first, sing it, then check it on the instrument.",
+        "Attend to the tone rather than merely obtaining a correct answer; relative pitch is permitted."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "Ear-training meditation — guitar meditation participants — instructions and/or worked examples (source segments 60–61).",
+          "end": 306.24,
+          "start": 294.33
+        }
+      ],
+      "uncertainties": [
+        "Later lessons say continue/add a tone rather than restating the meditation round count."
+      ]
+    },
+    "source_instructions": [
+      "Choose a tone, imagine its sound first, sing it, then check it on the instrument.",
+      "Attend to the tone rather than merely obtaining a correct answer; relative pitch is permitted."
+    ],
+    "uncertainties": [
+      "Later lessons say continue/add a tone rather than restating the meditation round count."
+    ]
+  },
+  "17": {
+    "completion": {
+      "details": {
+        "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+      "Examples in the talk are not an exhaustive stimulus sequence.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+      "App adaptation: sequential team examples use random presentation order and are answered in played order; simultaneous examples are answered from lower to higher pitch."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+        "App adaptation: sequential team examples use random presentation order and are answered in played order; simultaneous examples are answered from lower to higher pitch."
+      ],
+      "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "Melodic singles — team players — C-based collection — instructions and/or worked examples (source segments 61–72).",
+          "end": 399.11,
+          "start": 301.32
+        },
+        {
+          "description": "Melodic singles — team players — C-based collection — instructions and/or worked examples, completion or progression guidance (source segments 74–76).",
+          "end": 422.69,
+          "start": 404.61
+        }
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+      ]
+    },
+    "source_instructions": [
+      "Continue partner pitch naming using the expanded collection.",
+      "Tester checks accuracy and counts; listener focuses on listening.",
+      "Use the established correction procedure, not a bare wrong/next trial."
+    ],
+    "uncertainties": [
+      "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+    ]
+  },
+  "18": {
+    "completion": {
+      "details": {
+        "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+      "Examples in the talk are not an exhaustive stimulus sequence.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+      "App adaptation: distinct means different absolute MIDI notes; octave duplications of a pitch class are allowed. Exact repeated notes within an example are excluded; source repeat-note policy is unspecified.",
+      "App adaptation: sequential team examples use random presentation order and are answered in played order; simultaneous examples are answered from lower to higher pitch."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+        "App adaptation: distinct means different absolute MIDI notes; octave duplications of a pitch class are allowed. Exact repeated notes within an example are excluded; source repeat-note policy is unspecified.",
+        "App adaptation: sequential team examples use random presentation order and are answered in played order; simultaneous examples are answered from lower to higher pitch."
+      ],
+      "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "Melodic doubles — team players — C-based collection — instructions and/or worked examples (source segments 61–72).",
+          "end": 399.11,
+          "start": 301.32
+        },
+        {
+          "description": "Melodic doubles — team players — C-based collection — instructions and/or worked examples, completion or progression guidance (source segments 74–76).",
+          "end": 422.69,
+          "start": 404.61
+        }
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+      ]
+    },
+    "source_instructions": [
+      "Continue partner pitch naming using the expanded collection.",
+      "Tester checks accuracy and counts; listener focuses on listening.",
+      "Use the established correction procedure, not a bare wrong/next trial."
+    ],
+    "uncertainties": [
+      "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+    ]
+  },
+  "19": {
+    "completion": {
+      "details": {
+        "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171. For right notes in wrong harmonic order, say right notes, wrong order and allow reordering (master-class-09 segments 3–8).",
+    "implementation_decisions": [
+      "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+      "Examples in the talk are not an exhaustive stimulus sequence.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+      "App adaptation: distinct means different absolute MIDI notes; octave duplications of a pitch class are allowed. Exact repeated notes within an example are excluded; source repeat-note policy is unspecified.",
+      "App adaptation: sequential team examples use random presentation order and are answered in played order; simultaneous examples are answered from lower to higher pitch.",
+      "Allow a right-pitch-classes/wrong-order hint and reordering before marking an error; harmonic answers still require bottom-up order (master-class-09 segments 3–8)."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171. For right notes in wrong harmonic order, say right notes, wrong order and allow reordering (master-class-09 segments 3–8).",
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+        "App adaptation: distinct means different absolute MIDI notes; octave duplications of a pitch class are allowed. Exact repeated notes within an example are excluded; source repeat-note policy is unspecified.",
+        "App adaptation: sequential team examples use random presentation order and are answered in played order; simultaneous examples are answered from lower to higher pitch.",
+        "Allow a right-pitch-classes/wrong-order hint and reordering before marking an error; harmonic answers still require bottom-up order (master-class-09 segments 3–8)."
+      ],
+      "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "Harmonic doubles — team players — C-based collection — instructions and/or worked examples (source segments 61–72).",
+          "end": 399.11,
+          "start": 301.32
+        },
+        {
+          "description": "Harmonic doubles — team players — C-based collection — instructions and/or worked examples, completion or progression guidance (source segments 74–76).",
+          "end": 422.69,
+          "start": 404.61
+        }
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified.",
+        "Harmonic examples require an instrument capable of simultaneous tones; single-tone instrumentalists may omit these (master-class-10 segments 65–66)."
+      ]
+    },
+    "source_instructions": [
+      "Continue partner pitch naming using the expanded collection.",
+      "Tester checks accuracy and counts; listener focuses on listening.",
+      "Use the established correction procedure, not a bare wrong/next trial."
+    ],
+    "uncertainties": [
+      "Exact octave limits, randomization distribution, and repeat-note policy are unspecified.",
+      "Harmonic examples require an instrument capable of simultaneous tones; single-tone instrumentalists may omit these (master-class-10 segments 65–66)."
+    ]
+  },
+  "20": {
+    "completion": {
+      "details": {
+        "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+      "Examples in the talk are not an exhaustive stimulus sequence.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+      "App adaptation: distinct means different absolute MIDI notes; octave duplications of a pitch class are allowed. Exact repeated notes within an example are excluded; source repeat-note policy is unspecified.",
+      "App adaptation: sequential team examples use random presentation order and are answered in played order; simultaneous examples are answered from lower to higher pitch."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+        "App adaptation: distinct means different absolute MIDI notes; octave duplications of a pitch class are allowed. Exact repeated notes within an example are excluded; source repeat-note policy is unspecified.",
+        "App adaptation: sequential team examples use random presentation order and are answered in played order; simultaneous examples are answered from lower to higher pitch."
+      ],
+      "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "Melodic triples — team players — C-based collection — instructions and/or worked examples (source segments 61–72).",
+          "end": 399.11,
+          "start": 301.32
+        },
+        {
+          "description": "Melodic triples — team players — C-based collection — instructions and/or worked examples, completion or progression guidance (source segments 74–76).",
+          "end": 422.69,
+          "start": 404.61
+        }
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+      ]
+    },
+    "source_instructions": [
+      "Continue partner pitch naming using the expanded collection.",
+      "Tester checks accuracy and counts; listener focuses on listening.",
+      "Use the established correction procedure, not a bare wrong/next trial."
+    ],
+    "uncertainties": [
+      "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+    ]
+  },
+  "21": {
+    "completion": {
+      "details": {
+        "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171. For right notes in wrong harmonic order, say right notes, wrong order and allow reordering (master-class-09 segments 3–8).",
+    "implementation_decisions": [
+      "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+      "Examples in the talk are not an exhaustive stimulus sequence.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+      "App adaptation: distinct means different absolute MIDI notes; octave duplications of a pitch class are allowed. Exact repeated notes within an example are excluded; source repeat-note policy is unspecified.",
+      "App adaptation: sequential team examples use random presentation order and are answered in played order; simultaneous examples are answered from lower to higher pitch.",
+      "Allow a right-pitch-classes/wrong-order hint and reordering before marking an error; harmonic answers still require bottom-up order (master-class-09 segments 3–8)."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171. For right notes in wrong harmonic order, say right notes, wrong order and allow reordering (master-class-09 segments 3–8).",
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+        "App adaptation: distinct means different absolute MIDI notes; octave duplications of a pitch class are allowed. Exact repeated notes within an example are excluded; source repeat-note policy is unspecified.",
+        "App adaptation: sequential team examples use random presentation order and are answered in played order; simultaneous examples are answered from lower to higher pitch.",
+        "Allow a right-pitch-classes/wrong-order hint and reordering before marking an error; harmonic answers still require bottom-up order (master-class-09 segments 3–8)."
+      ],
+      "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "Harmonic triples — team players — C-based collection — instructions and/or worked examples (source segments 61–72).",
+          "end": 399.11,
+          "start": 301.32
+        },
+        {
+          "description": "Harmonic triples — team players — C-based collection — instructions and/or worked examples, completion or progression guidance (source segments 74–76).",
+          "end": 422.69,
+          "start": 404.61
+        }
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified.",
+        "Harmonic examples require an instrument capable of simultaneous tones; single-tone instrumentalists may omit these (master-class-10 segments 65–66)."
+      ]
+    },
+    "source_instructions": [
+      "Continue partner pitch naming using the expanded collection.",
+      "Tester checks accuracy and counts; listener focuses on listening.",
+      "Use the established correction procedure, not a bare wrong/next trial."
+    ],
+    "uncertainties": [
+      "Exact octave limits, randomization distribution, and repeat-note policy are unspecified.",
+      "Harmonic examples require an instrument capable of simultaneous tones; single-tone instrumentalists may omit these (master-class-10 segments 65–66)."
+    ]
+  },
+  "22": {
+    "completion": {
+      "details": {
+        "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+      "Examples in the talk are not an exhaustive stimulus sequence.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+      "App adaptation: sequential team examples use random presentation order and are answered in played order; simultaneous examples are answered from lower to higher pitch."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+        "App adaptation: sequential team examples use random presentation order and are answered in played order; simultaneous examples are answered from lower to higher pitch."
+      ],
+      "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "Melodic singles — team guitarists — A-based collection — instructions and/or worked examples (source segments 61–72).",
+          "end": 399.11,
+          "start": 301.32
+        },
+        {
+          "description": "Melodic singles — team guitarists — A-based collection — instructions and/or worked examples, completion or progression guidance (source segments 74–76).",
+          "end": 422.69,
+          "start": 404.61
+        }
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+      ]
+    },
+    "source_instructions": [
+      "Continue partner pitch naming using the expanded collection.",
+      "Tester checks accuracy and counts; listener focuses on listening.",
+      "Use the established correction procedure, not a bare wrong/next trial."
+    ],
+    "uncertainties": [
+      "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+    ]
+  },
+  "23": {
+    "completion": {
+      "details": {
+        "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+      "Examples in the talk are not an exhaustive stimulus sequence.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+      "App adaptation: distinct means different absolute MIDI notes; octave duplications of a pitch class are allowed. Exact repeated notes within an example are excluded; source repeat-note policy is unspecified.",
+      "App adaptation: sequential team examples use random presentation order and are answered in played order; simultaneous examples are answered from lower to higher pitch."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+        "App adaptation: distinct means different absolute MIDI notes; octave duplications of a pitch class are allowed. Exact repeated notes within an example are excluded; source repeat-note policy is unspecified.",
+        "App adaptation: sequential team examples use random presentation order and are answered in played order; simultaneous examples are answered from lower to higher pitch."
+      ],
+      "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "Melodic doubles — team guitarists — A-based collection — instructions and/or worked examples (source segments 61–72).",
+          "end": 399.11,
+          "start": 301.32
+        },
+        {
+          "description": "Melodic doubles — team guitarists — A-based collection — instructions and/or worked examples, completion or progression guidance (source segments 74–76).",
+          "end": 422.69,
+          "start": 404.61
+        }
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+      ]
+    },
+    "source_instructions": [
+      "Continue partner pitch naming using the expanded collection.",
+      "Tester checks accuracy and counts; listener focuses on listening.",
+      "Use the established correction procedure, not a bare wrong/next trial."
+    ],
+    "uncertainties": [
+      "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+    ]
+  },
+  "24": {
+    "completion": {
+      "details": {
+        "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171. For right notes in wrong harmonic order, say right notes, wrong order and allow reordering (master-class-09 segments 3–8).",
+    "implementation_decisions": [
+      "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+      "Examples in the talk are not an exhaustive stimulus sequence.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+      "App adaptation: distinct means different absolute MIDI notes; octave duplications of a pitch class are allowed. Exact repeated notes within an example are excluded; source repeat-note policy is unspecified.",
+      "App adaptation: sequential team examples use random presentation order and are answered in played order; simultaneous examples are answered from lower to higher pitch.",
+      "Allow a right-pitch-classes/wrong-order hint and reordering before marking an error; harmonic answers still require bottom-up order (master-class-09 segments 3–8)."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171. For right notes in wrong harmonic order, say right notes, wrong order and allow reordering (master-class-09 segments 3–8).",
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+        "App adaptation: distinct means different absolute MIDI notes; octave duplications of a pitch class are allowed. Exact repeated notes within an example are excluded; source repeat-note policy is unspecified.",
+        "App adaptation: sequential team examples use random presentation order and are answered in played order; simultaneous examples are answered from lower to higher pitch.",
+        "Allow a right-pitch-classes/wrong-order hint and reordering before marking an error; harmonic answers still require bottom-up order (master-class-09 segments 3–8)."
+      ],
+      "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "Harmonic doubles — team guitarists — A-based collection — instructions and/or worked examples (source segments 61–72).",
+          "end": 399.11,
+          "start": 301.32
+        },
+        {
+          "description": "Harmonic doubles — team guitarists — A-based collection — instructions and/or worked examples, completion or progression guidance (source segments 74–76).",
+          "end": 422.69,
+          "start": 404.61
+        }
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified.",
+        "Harmonic examples require an instrument capable of simultaneous tones; single-tone instrumentalists may omit these (master-class-10 segments 65–66)."
+      ]
+    },
+    "source_instructions": [
+      "Continue partner pitch naming using the expanded collection.",
+      "Tester checks accuracy and counts; listener focuses on listening.",
+      "Use the established correction procedure, not a bare wrong/next trial."
+    ],
+    "uncertainties": [
+      "Exact octave limits, randomization distribution, and repeat-note policy are unspecified.",
+      "Harmonic examples require an instrument capable of simultaneous tones; single-tone instrumentalists may omit these (master-class-10 segments 65–66)."
+    ]
+  },
+  "25": {
+    "completion": {
+      "details": {
+        "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+      "Examples in the talk are not an exhaustive stimulus sequence.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+      "App adaptation: distinct means different absolute MIDI notes; octave duplications of a pitch class are allowed. Exact repeated notes within an example are excluded; source repeat-note policy is unspecified.",
+      "App adaptation: sequential team examples use random presentation order and are answered in played order; simultaneous examples are answered from lower to higher pitch."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+        "App adaptation: distinct means different absolute MIDI notes; octave duplications of a pitch class are allowed. Exact repeated notes within an example are excluded; source repeat-note policy is unspecified.",
+        "App adaptation: sequential team examples use random presentation order and are answered in played order; simultaneous examples are answered from lower to higher pitch."
+      ],
+      "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "Melodic triples — team guitarists — A-based collection — instructions and/or worked examples (source segments 61–72).",
+          "end": 399.11,
+          "start": 301.32
+        },
+        {
+          "description": "Melodic triples — team guitarists — A-based collection — instructions and/or worked examples, completion or progression guidance (source segments 74–76).",
+          "end": 422.69,
+          "start": 404.61
+        }
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+      ]
+    },
+    "source_instructions": [
+      "Continue partner pitch naming using the expanded collection.",
+      "Tester checks accuracy and counts; listener focuses on listening.",
+      "Use the established correction procedure, not a bare wrong/next trial."
+    ],
+    "uncertainties": [
+      "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+    ]
+  },
+  "26": {
+    "completion": {
+      "details": {
+        "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171. For right notes in wrong harmonic order, say right notes, wrong order and allow reordering (master-class-09 segments 3–8).",
+    "implementation_decisions": [
+      "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+      "Examples in the talk are not an exhaustive stimulus sequence.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+      "App adaptation: distinct means different absolute MIDI notes; octave duplications of a pitch class are allowed. Exact repeated notes within an example are excluded; source repeat-note policy is unspecified.",
+      "App adaptation: sequential team examples use random presentation order and are answered in played order; simultaneous examples are answered from lower to higher pitch.",
+      "Allow a right-pitch-classes/wrong-order hint and reordering before marking an error; harmonic answers still require bottom-up order (master-class-09 segments 3–8)."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171. For right notes in wrong harmonic order, say right notes, wrong order and allow reordering (master-class-09 segments 3–8).",
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner; naming is not singing.",
+        "App adaptation: distinct means different absolute MIDI notes; octave duplications of a pitch class are allowed. Exact repeated notes within an example are excluded; source repeat-note policy is unspecified.",
+        "App adaptation: sequential team examples use random presentation order and are answered in played order; simultaneous examples are answered from lower to higher pitch.",
+        "Allow a right-pitch-classes/wrong-order hint and reordering before marking an error; harmonic answers still require bottom-up order (master-class-09 segments 3–8)."
+      ],
+      "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "source_lesson_id": "master-class-10",
+      "source_windows": [
+        {
+          "description": "Harmonic triples — team guitarists — A-based collection — instructions and/or worked examples (source segments 61–72).",
+          "end": 399.11,
+          "start": 301.32
+        },
+        {
+          "description": "Harmonic triples — team guitarists — A-based collection — instructions and/or worked examples, completion or progression guidance (source segments 74–76).",
+          "end": 422.69,
+          "start": 404.61
+        }
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified.",
+        "Harmonic examples require an instrument capable of simultaneous tones; single-tone instrumentalists may omit these (master-class-10 segments 65–66)."
+      ]
+    },
+    "source_instructions": [
+      "Continue partner pitch naming using the expanded collection.",
+      "Tester checks accuracy and counts; listener focuses on listening.",
+      "Use the established correction procedure, not a bare wrong/next trial."
+    ],
+    "uncertainties": [
+      "Exact octave limits, randomization distribution, and repeat-note policy are unspecified.",
+      "Harmonic examples require an instrument capable of simultaneous tones; single-tone instrumentalists may omit these (master-class-10 segments 65–66)."
+    ]
+  }
+}

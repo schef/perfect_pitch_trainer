@@ -44,6 +44,8 @@ func run():
 		assert(style.get_content_margin(SIDE_BOTTOM) >= 64)
 		assert(style.get_texture_margin(SIDE_BOTTOM) >= 64)
 	info_button.pressed.emit()
+	# Touch navigation intentionally keeps feedback visible before opening.
+	await create_timer(0.15).timeout
 	await settle()
 	var screen = scene.practice_info_screen
 	scene.show_practice_info()
@@ -76,6 +78,7 @@ func run():
 	scene.show_practice_info()
 	await settle()
 	scene.practice_info_screen.scroll_array.get_child(0).pressed.emit()
+	await create_timer(0.15).timeout
 	await settle()
 	assert(scene.practice_info_screen == null and scene.score == 3)
 	scene.queue_free()

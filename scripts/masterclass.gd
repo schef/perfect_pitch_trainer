@@ -32,5 +32,5 @@ func on_button_pressed(index: int):
 			get_tree().change_scene_to_file("res://scenes/root.tscn")
 		_:
 			Global.set_practice_index(index)
-			var scene_path = "res://scenes/practice_%s.tscn" % [Global.get_field("practiceType").to_lower()]
+			var scene_path = preload("res://scripts/practice_interaction.gd").scene_path(Global.get_practice())
 			get_tree().change_scene_to_file(scene_path)

@@ -1,0 +1,620 @@
+{
+  "description": "Final Phase 2 consolidation: self-directed remediation by audience, not a newly fixed drill sequence.",
+  "id": 23,
+  "title": "Masterclass 23",
+  "schema_version": 1,
+  "entries": [
+    {
+      "section": "listen",
+      "id": 0
+    },
+    {
+      "section": "comments",
+      "id": 1
+    },
+    {
+      "section": "practices",
+      "id": 2
+    },
+    {
+      "section": "practices",
+      "id": 3
+    },
+    {
+      "section": "practices",
+      "id": 4
+    },
+    {
+      "section": "practices",
+      "id": 5
+    },
+    {
+      "section": "practices",
+      "id": 6
+    },
+    {
+      "section": "practices",
+      "id": 7
+    },
+    {
+      "section": "practices",
+      "id": 8
+    },
+    {
+      "section": "practices",
+      "id": 9
+    },
+    {
+      "section": "practices",
+      "id": 10
+    },
+    {
+      "section": "practices",
+      "id": 11
+    },
+    {
+      "section": "practices",
+      "id": 12
+    }
+  ],
+  "practices": [
+    {
+      "description": "Rework any needed drills ad lib. Reach out and play one, two, or three tones and chords. If certain tones are confused, work those tones. Choose earlier keyboard drills and confused tones freely. Work with one, two or three tones/chords. Readiness is self-assessed; 100% accuracy is explicitly NOT required.",
+      "excluded_from_mastery": false,
+      "id": 2,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "optional": false,
+      "practice_uid": "master-class-23-p01",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-23-p01",
+      "title": "Self-directed keyboard consolidation",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "self_assessed",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_naming",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Play the example, then tap its note names: bottom-up for a chord, in played order for a melody. Check your answer before the next example.",
+          "interaction": "pitch_naming",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Extend the previous string work to B and E strings. Use two- and three-note chords. Go among A, D, G, B, E strings, adding more any tones between references and returning less often. Choose the drills according to your own judgment. On your guitar extend A/D/G work to B and E strings and two-/three-note chords. Gradually put more tones between references as needed. You choose when to return: there is no fixed reference cadence or automatically scheduled weaning sequence.",
+      "excluded_from_mastery": false,
+      "id": 3,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "optional": false,
+      "practice_uid": "master-class-23-p02",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-23-p02",
+      "title": "Self-directed guitar reference weaning",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "self_assessed",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_extraction",
+      "generation": {
+        "phone": {
+          "choose_reference": true,
+          "configurable": true,
+          "count": 2,
+          "high": 72,
+          "instructions": "Listen to the reference/unknown-tone pattern, then sing or imagine its tones bottom-up and check. A/D references repeat in the stated four-pair cycle; later string work lets you choose the reference and spacing.",
+          "interaction": "pitch_extraction",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "reference_cycle": {
+            "gap": 1,
+            "notes": [
+              45,
+              50
+            ]
+          }
+        }
+      }
+    },
+    {
+      "description": "Test one another in random rounds with all tones. Drill weaknesses, including difficult three-tone chords. Return to three diminished-seventh patterns or scales if helpful. Optionally redo comfortable lessons in a new key, for example E major. With a partner, identify random full-set tones and chords, remediate weaknesses and optionally revisit separate diminished patterns or scales in another key. Readiness is self-assessed; 100% accuracy is explicitly NOT required.",
+      "excluded_from_mastery": false,
+      "id": 4,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "optional": false,
+      "practice_uid": "master-class-23-p03",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-23-p03",
+      "title": "Team random rounds and targeted backtracking",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "self_assessed",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_naming",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Play the example, then tap its note names: bottom-up for a chord, in played order for a melody. Check your answer before the next example.",
+          "interaction": "pitch_naming",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Rework any needed drills ad lib. Reach out and play one, two, or three tones and chords. If certain tones are confused, work those tones.",
+      "excluded_from_mastery": true,
+      "id": 5,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-23-p01--single",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-23-p01",
+      "title": "Optional — keyboard consolidation — single",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Rework any needed drills ad lib. Reach out and play one, two, or three tones and chords. If certain tones are confused, work those tones.",
+      "excluded_from_mastery": true,
+      "id": 6,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-23-p01--double_harmonic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-23-p01",
+      "title": "Optional — keyboard consolidation — double harmonic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Rework any needed drills ad lib. Reach out and play one, two, or three tones and chords. If certain tones are confused, work those tones.",
+      "excluded_from_mastery": true,
+      "id": 7,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-23-p01--triple_harmonic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-23-p01",
+      "title": "Optional — keyboard consolidation — triple harmonic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Test one another in random rounds with all tones. Drill weaknesses, including difficult three-tone chords. Return to three diminished-seventh patterns or scales if helpful. Optionally redo comfortable lessons in a new key, for example E major.",
+      "excluded_from_mastery": true,
+      "id": 8,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-23-p03--single",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-23-p03",
+      "title": "Optional — team consolidation — single",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Test one another in random rounds with all tones. Drill weaknesses, including difficult three-tone chords. Return to three diminished-seventh patterns or scales if helpful. Optionally redo comfortable lessons in a new key, for example E major.",
+      "excluded_from_mastery": true,
+      "id": 9,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-23-p03--double_melodic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-23-p03",
+      "title": "Optional — team consolidation — double melodic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Test one another in random rounds with all tones. Drill weaknesses, including difficult three-tone chords. Return to three diminished-seventh patterns or scales if helpful. Optionally redo comfortable lessons in a new key, for example E major.",
+      "excluded_from_mastery": true,
+      "id": 10,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-23-p03--double_harmonic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-23-p03",
+      "title": "Optional — team consolidation — double harmonic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Test one another in random rounds with all tones. Drill weaknesses, including difficult three-tone chords. Return to three diminished-seventh patterns or scales if helpful. Optionally redo comfortable lessons in a new key, for example E major.",
+      "excluded_from_mastery": true,
+      "id": 11,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-23-p03--triple_melodic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-23-p03",
+      "title": "Optional — team consolidation — triple melodic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Test one another in random rounds with all tones. Drill weaknesses, including difficult three-tone chords. Return to three diminished-seventh patterns or scales if helpful. Optionally redo comfortable lessons in a new key, for example E major.",
+      "excluded_from_mastery": true,
+      "id": 12,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-23-p03--triple_harmonic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-23-p03",
+      "title": "Optional — team consolidation — triple harmonic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    }
+  ],
+  "listen": [
+    {
+      "description": "Original source recording.",
+      "id": 0,
+      "link": "https://www.youtube.com/watch?v=-UBt5aS1k2Q",
+      "maxHits": 1,
+      "practice_uid": "master-class-23--player",
+      "title": "Listen to masterclass",
+      "template": "PLAYER"
+    }
+  ],
+  "comments": [
+    {
+      "description": "Source and adaptation notes.",
+      "id": 1,
+      "maxHits": 1,
+      "practice_uid": "master-class-23--comments",
+      "text": "Source review: text_supported_audio_unverified. Source instructions and app adaptations are separated in Practice info / source. Optional practices are excluded from mastery. Manual logs do not establish correctness. See docs/CLASSES_22_24.md.",
+      "title": "Comments",
+      "template": "COMMENTS"
+    }
+  ],
+  "settings": [],
+  "source_notes": "res://curriculum/notes/class-23.json"
+}

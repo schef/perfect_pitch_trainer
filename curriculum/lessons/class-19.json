@@ -1,0 +1,1414 @@
+{
+  "description": "Shorten mixed keyboard patterns and guitar reference repetitions; practice two diminished-seventh sets separately, with within-set singing and optional backtracking.",
+  "id": 19,
+  "title": "Masterclass 19",
+  "schema_version": 1,
+  "entries": [
+    {
+      "section": "listen",
+      "id": 0
+    },
+    {
+      "section": "comments",
+      "id": 1
+    },
+    {
+      "section": "practices",
+      "id": 2
+    },
+    {
+      "section": "practices",
+      "id": 3
+    },
+    {
+      "section": "practices",
+      "id": 4
+    },
+    {
+      "section": "practices",
+      "id": 5
+    },
+    {
+      "section": "practices",
+      "id": 6
+    },
+    {
+      "section": "practices",
+      "id": 7
+    },
+    {
+      "section": "practices",
+      "id": 13
+    },
+    {
+      "section": "practices",
+      "id": 14
+    },
+    {
+      "section": "practices",
+      "id": 15
+    },
+    {
+      "section": "practices",
+      "id": 16
+    },
+    {
+      "section": "practices",
+      "id": 17
+    },
+    {
+      "section": "practices",
+      "id": 18
+    },
+    {
+      "section": "practices",
+      "id": 19
+    },
+    {
+      "section": "practices",
+      "id": 20
+    },
+    {
+      "section": "practices",
+      "id": 21
+    },
+    {
+      "section": "practices",
+      "id": 8
+    },
+    {
+      "section": "practices",
+      "id": 22
+    },
+    {
+      "section": "practices",
+      "id": 23
+    },
+    {
+      "section": "practices",
+      "id": 24
+    },
+    {
+      "section": "practices",
+      "id": 25
+    },
+    {
+      "section": "practices",
+      "id": 26
+    },
+    {
+      "section": "practices",
+      "id": 27
+    },
+    {
+      "section": "practices",
+      "id": 28
+    },
+    {
+      "section": "practices",
+      "id": 29
+    },
+    {
+      "section": "practices",
+      "id": 30
+    },
+    {
+      "section": "practices",
+      "id": 9
+    },
+    {
+      "section": "practices",
+      "id": 31
+    },
+    {
+      "section": "practices",
+      "id": 10
+    },
+    {
+      "section": "practices",
+      "id": 32
+    },
+    {
+      "section": "practices",
+      "id": 11
+    },
+    {
+      "section": "practices",
+      "id": 12
+    }
+  ],
+  "practices": [
+    {
+      "description": "Check the shorter two-white-double/black-single pattern and verification assignment. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. Count complete patterns, not individual tones. Discard only the current pattern on wrong pitches; retaining earlier pattern/round totals is an app error policy, not locally restated source policy.",
+      "id": 2,
+      "implementation_status": "implemented",
+      "maxHits": 30,
+      "practice_uid": "master-class-19-p01",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "error_policy": "discard_current_pattern",
+        "kind": "patterns",
+        "patterns_per_round": 10,
+        "rounds": 3,
+        "target": 10
+      },
+      "source_practice_id": "master-class-19-p01",
+      "title": "Two white harmonic doubles, then one black single",
+      "template": "MIXED_PATTERN",
+      "type": "pitch_naming",
+      "generation": {
+        "mixed_pattern": {
+          "black_note_count": 1,
+          "black_pitch_classes": [
+            1,
+            3,
+            6,
+            8,
+            10
+          ],
+          "midi_max": 84,
+          "midi_min": 36,
+          "white_count": 2,
+          "white_note_count": 2,
+          "white_pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ]
+        }
+      }
+    },
+    {
+      "description": "Check the shortened all-double mixed-color pattern and optional counting guidance. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. Count complete patterns, not individual tones. Discard only the current pattern on wrong pitches; retaining earlier pattern/round totals is an app error policy, not locally restated source policy.",
+      "id": 3,
+      "implementation_status": "implemented",
+      "maxHits": 30,
+      "practice_uid": "master-class-19-p02",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "error_policy": "discard_current_pattern",
+        "kind": "patterns",
+        "patterns_per_round": 10,
+        "rounds": 3,
+        "target": 10
+      },
+      "source_practice_id": "master-class-19-p02",
+      "title": "Two white harmonic doubles, then one black harmonic double",
+      "template": "MIXED_PATTERN",
+      "type": "pitch_naming",
+      "generation": {
+        "mixed_pattern": {
+          "black_note_count": 2,
+          "black_pitch_classes": [
+            1,
+            3,
+            6,
+            8,
+            10
+          ],
+          "midi_max": 84,
+          "midi_min": 36,
+          "white_count": 2,
+          "white_note_count": 2,
+          "white_pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ]
+        }
+      }
+    },
+    {
+      "description": "Check the shorter guitar A/D/G cycle and the explicit full-range target instruction. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 40–88 models a typical six-string guitar window including low E40 and pitches below A45/D50/G55. This finite upper limit and six-string tuning are app defaults, not a source-prescribed instrument or fret count. Exact cycle A,t,A,t,t,D,t,D,t,t,G,t,G,t,t: two anchored targets plus one uncued extra per block, nine targets per cycle. Open: source gives no new verification quota.",
+      "id": 4,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-19-p03",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-19-p03",
+      "title": "A/D/G reference cycle with one fewer anchored repetition",
+      "template": "REFERENCE_PATTERN",
+      "type": "pitch_naming",
+      "generation": {
+        "reference_pattern": {
+          "cue_blocks": [
+            {
+              "label": "A",
+              "midi": 45
+            },
+            {
+              "label": "D",
+              "midi": 50
+            },
+            {
+              "label": "G",
+              "midi": 55
+            }
+          ],
+          "midi_max": 88,
+          "midi_min": 40,
+          "mode": "extra_targets",
+          "targets_per_cue": 2
+        }
+      }
+    },
+    {
+      "description": "Locate the brief meditation continuation without inventing a fresh format or count. Continue your own established meditation; source pool, format, duration and count are unknown. No reconstructed collection is silently assigned. Manual acknowledgement logs review/participation only, not mastery, verified accuracy, or a passed verification round. No numeric readiness threshold, duration, microphone grading or invented pitch pool is imposed.",
+      "id": 5,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-19-p04",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-19-p04",
+      "title": "Meditation: continue on your own — keyboard/standard tones",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "ongoing",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Listen, imagine the tones silently, sing if comfortable, then Check and compare. Take your own time.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Locate the guitar meditation continuation and its intentionally unspecified details. Continue your own established meditation; source pool, format, duration and count are unknown. No reconstructed collection is silently assigned. Manual acknowledgement logs review/participation only, not mastery, verified accuracy, or a passed verification round. No numeric readiness threshold, duration, microphone grading or invented pitch pool is imposed.",
+      "id": 6,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-19-p05",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-19-p05",
+      "title": "Meditation: continue on your own — guitar",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "ongoing",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Listen, imagine the tones silently, sing if comfortable, then Check and compare. Take your own time.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Check the two standard diminished collections, separate practice, and per-form verification. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [2, 5, 8, 11]. The collection stays isolated: never draw targets from the other diminished set. One round per form is source-prescribed; 20 consecutive examples inherits the established earlier verification convention, not a locally supplied size. Consecutive-error reset is app policy.",
+      "id": 7,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-19-p06-set-1-single",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-19-p06",
+      "title": "Two diminished-seventh sets, practiced separately — keyboard/standard tones — set 1 — single",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the two standard diminished collections, separate practice, and per-form verification. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [2, 5, 8, 11]. The collection stays isolated: never draw targets from the other diminished set. One round per form is source-prescribed; 20 consecutive examples inherits the established earlier verification convention, not a locally supplied size. Consecutive-error reset is app policy.",
+      "id": 13,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-19-p06-set-1-melodic-double",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-19-p06",
+      "title": "Two diminished-seventh sets, practiced separately — keyboard/standard tones — set 1 — melodic-double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the two standard diminished collections, separate practice, and per-form verification. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [2, 5, 8, 11]. The collection stays isolated: never draw targets from the other diminished set. One round per form is source-prescribed; 20 consecutive examples inherits the established earlier verification convention, not a locally supplied size. Consecutive-error reset is app policy.",
+      "id": 14,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-19-p06-set-1-melodic-triple",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-19-p06",
+      "title": "Two diminished-seventh sets, practiced separately — keyboard/standard tones — set 1 — melodic-triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the two standard diminished collections, separate practice, and per-form verification. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [2, 5, 8, 11]. The collection stays isolated: never draw targets from the other diminished set. One round per form is source-prescribed; 20 consecutive examples inherits the established earlier verification convention, not a locally supplied size. Consecutive-error reset is app policy.",
+      "id": 15,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-19-p06-set-1-harmonic-double",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-19-p06",
+      "title": "Two diminished-seventh sets, practiced separately — keyboard/standard tones — set 1 — harmonic-double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the two standard diminished collections, separate practice, and per-form verification. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [2, 5, 8, 11]. The collection stays isolated: never draw targets from the other diminished set. One round per form is source-prescribed; 20 consecutive examples inherits the established earlier verification convention, not a locally supplied size. Consecutive-error reset is app policy.",
+      "id": 16,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-19-p06-set-1-harmonic-triple",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-19-p06",
+      "title": "Two diminished-seventh sets, practiced separately — keyboard/standard tones — set 1 — harmonic-triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the two standard diminished collections, separate practice, and per-form verification. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 3, 6, 9]. The collection stays isolated: never draw targets from the other diminished set. One round per form is source-prescribed; 20 consecutive examples inherits the established earlier verification convention, not a locally supplied size. Consecutive-error reset is app policy.",
+      "id": 17,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-19-p06-set-2-single",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-19-p06",
+      "title": "Two diminished-seventh sets, practiced separately — keyboard/standard tones — set 2 — single",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the two standard diminished collections, separate practice, and per-form verification. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 3, 6, 9]. The collection stays isolated: never draw targets from the other diminished set. One round per form is source-prescribed; 20 consecutive examples inherits the established earlier verification convention, not a locally supplied size. Consecutive-error reset is app policy.",
+      "id": 18,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-19-p06-set-2-melodic-double",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-19-p06",
+      "title": "Two diminished-seventh sets, practiced separately — keyboard/standard tones — set 2 — melodic-double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the two standard diminished collections, separate practice, and per-form verification. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 3, 6, 9]. The collection stays isolated: never draw targets from the other diminished set. One round per form is source-prescribed; 20 consecutive examples inherits the established earlier verification convention, not a locally supplied size. Consecutive-error reset is app policy.",
+      "id": 19,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-19-p06-set-2-melodic-triple",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-19-p06",
+      "title": "Two diminished-seventh sets, practiced separately — keyboard/standard tones — set 2 — melodic-triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the two standard diminished collections, separate practice, and per-form verification. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 3, 6, 9]. The collection stays isolated: never draw targets from the other diminished set. One round per form is source-prescribed; 20 consecutive examples inherits the established earlier verification convention, not a locally supplied size. Consecutive-error reset is app policy.",
+      "id": 20,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-19-p06-set-2-harmonic-double",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-19-p06",
+      "title": "Two diminished-seventh sets, practiced separately — keyboard/standard tones — set 2 — harmonic-double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the two standard diminished collections, separate practice, and per-form verification. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 3, 6, 9]. The collection stays isolated: never draw targets from the other diminished set. One round per form is source-prescribed; 20 consecutive examples inherits the established earlier verification convention, not a locally supplied size. Consecutive-error reset is app policy.",
+      "id": 21,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-19-p06-set-2-harmonic-triple",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-19-p06",
+      "title": "Two diminished-seventh sets, practiced separately — keyboard/standard tones — set 2 — harmonic-triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar diminished collections and separate-chord completion rules. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [2, 5, 8, 11]. The collection stays isolated: never draw targets from the other diminished set. One round per form is source-prescribed; 20 consecutive examples inherits the established earlier verification convention, not a locally supplied size. Consecutive-error reset is app policy.",
+      "id": 8,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-19-p07-set-1-single",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-19-p07",
+      "title": "Two diminished-seventh sets, practiced separately — guitar — set 1 — single",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar diminished collections and separate-chord completion rules. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [2, 5, 8, 11]. The collection stays isolated: never draw targets from the other diminished set. One round per form is source-prescribed; 20 consecutive examples inherits the established earlier verification convention, not a locally supplied size. Consecutive-error reset is app policy.",
+      "id": 22,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-19-p07-set-1-melodic-double",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-19-p07",
+      "title": "Two diminished-seventh sets, practiced separately — guitar — set 1 — melodic-double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar diminished collections and separate-chord completion rules. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [2, 5, 8, 11]. The collection stays isolated: never draw targets from the other diminished set. One round per form is source-prescribed; 20 consecutive examples inherits the established earlier verification convention, not a locally supplied size. Consecutive-error reset is app policy.",
+      "id": 23,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-19-p07-set-1-melodic-triple",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-19-p07",
+      "title": "Two diminished-seventh sets, practiced separately — guitar — set 1 — melodic-triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar diminished collections and separate-chord completion rules. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [2, 5, 8, 11]. The collection stays isolated: never draw targets from the other diminished set. One round per form is source-prescribed; 20 consecutive examples inherits the established earlier verification convention, not a locally supplied size. Consecutive-error reset is app policy.",
+      "id": 24,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-19-p07-set-1-harmonic-double",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-19-p07",
+      "title": "Two diminished-seventh sets, practiced separately — guitar — set 1 — harmonic-double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar diminished collections and separate-chord completion rules. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [2, 5, 8, 11]. The collection stays isolated: never draw targets from the other diminished set. One round per form is source-prescribed; 20 consecutive examples inherits the established earlier verification convention, not a locally supplied size. Consecutive-error reset is app policy.",
+      "id": 25,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-19-p07-set-1-harmonic-triple",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-19-p07",
+      "title": "Two diminished-seventh sets, practiced separately — guitar — set 1 — harmonic-triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar diminished collections and separate-chord completion rules. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 3, 6, 9]. The collection stays isolated: never draw targets from the other diminished set. One round per form is source-prescribed; 20 consecutive examples inherits the established earlier verification convention, not a locally supplied size. Consecutive-error reset is app policy.",
+      "id": 26,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-19-p07-set-2-single",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-19-p07",
+      "title": "Two diminished-seventh sets, practiced separately — guitar — set 2 — single",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar diminished collections and separate-chord completion rules. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 3, 6, 9]. The collection stays isolated: never draw targets from the other diminished set. One round per form is source-prescribed; 20 consecutive examples inherits the established earlier verification convention, not a locally supplied size. Consecutive-error reset is app policy.",
+      "id": 27,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-19-p07-set-2-melodic-double",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-19-p07",
+      "title": "Two diminished-seventh sets, practiced separately — guitar — set 2 — melodic-double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar diminished collections and separate-chord completion rules. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 3, 6, 9]. The collection stays isolated: never draw targets from the other diminished set. One round per form is source-prescribed; 20 consecutive examples inherits the established earlier verification convention, not a locally supplied size. Consecutive-error reset is app policy.",
+      "id": 28,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-19-p07-set-2-melodic-triple",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-19-p07",
+      "title": "Two diminished-seventh sets, practiced separately — guitar — set 2 — melodic-triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar diminished collections and separate-chord completion rules. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 3, 6, 9]. The collection stays isolated: never draw targets from the other diminished set. One round per form is source-prescribed; 20 consecutive examples inherits the established earlier verification convention, not a locally supplied size. Consecutive-error reset is app policy.",
+      "id": 29,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-19-p07-set-2-harmonic-double",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-19-p07",
+      "title": "Two diminished-seventh sets, practiced separately — guitar — set 2 — harmonic-double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar diminished collections and separate-chord completion rules. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 3, 6, 9]. The collection stays isolated: never draw targets from the other diminished set. One round per form is source-prescribed; 20 consecutive examples inherits the established earlier verification convention, not a locally supplied size. Consecutive-error reset is app policy.",
+      "id": 30,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-19-p07-set-2-harmonic-triple",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-19-p07",
+      "title": "Two diminished-seventh sets, practiced separately — guitar — set 2 — harmonic-triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Learn the ten-tone singing assignment within each separate diminished collection. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. Only this selected four-pitch-class set [2, 5, 8, 11] supplies targets; never mix the two collections. Source does not specify who chooses/prompts: app choice is a silently displayed random named target; imagine and sing before requesting an optional audible check. Ten is a sung-tone participation count, NOT ten correct consecutive answers. Explicit ‘I sang one’ confirmation advances the main count, after user checking if desired. No correctness gate and no reset on a wrong self-check; no microphone, cents tolerance or vocal mastery claim.",
+      "id": 9,
+      "implementation_status": "implemented",
+      "maxHits": 10,
+      "practice_uid": "master-class-19-p08-set-1",
+      "recall_check_mode": "sequential",
+      "recall_count": 1,
+      "session": {
+        "assessment": "self_report",
+        "kind": "count",
+        "target": 10
+      },
+      "source_practice_id": "master-class-19-p08",
+      "title": "Sing ten pitches from each diminished-seventh set — keyboard/standard tones — set 1",
+      "template": "MEDITATION",
+      "type": "meditation",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "recall",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Learn the ten-tone singing assignment within each separate diminished collection. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. Only this selected four-pitch-class set [0, 3, 6, 9] supplies targets; never mix the two collections. Source does not specify who chooses/prompts: app choice is a silently displayed random named target; imagine and sing before requesting an optional audible check. Ten is a sung-tone participation count, NOT ten correct consecutive answers. Explicit ‘I sang one’ confirmation advances the main count, after user checking if desired. No correctness gate and no reset on a wrong self-check; no microphone, cents tolerance or vocal mastery claim.",
+      "id": 31,
+      "implementation_status": "implemented",
+      "maxHits": 10,
+      "practice_uid": "master-class-19-p08-set-2",
+      "recall_check_mode": "sequential",
+      "recall_count": 1,
+      "session": {
+        "assessment": "self_report",
+        "kind": "count",
+        "target": 10
+      },
+      "source_practice_id": "master-class-19-p08",
+      "title": "Sing ten pitches from each diminished-seventh set — keyboard/standard tones — set 2",
+      "template": "MEDITATION",
+      "type": "meditation",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "presentation": "sequential",
+          "response": "recall",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar within-pattern singing task and ten-tones-per-collection requirement. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. Only this selected four-pitch-class set [2, 5, 8, 11] supplies targets; never mix the two collections. Source does not specify who chooses/prompts: app choice is a silently displayed random named target; imagine and sing before requesting an optional audible check. Ten is a sung-tone participation count, NOT ten correct consecutive answers. Explicit ‘I sang one’ confirmation advances the main count, after user checking if desired. No correctness gate and no reset on a wrong self-check; no microphone, cents tolerance or vocal mastery claim.",
+      "id": 10,
+      "implementation_status": "implemented",
+      "maxHits": 10,
+      "practice_uid": "master-class-19-p09-set-1",
+      "recall_check_mode": "sequential",
+      "recall_count": 1,
+      "session": {
+        "assessment": "self_report",
+        "kind": "count",
+        "target": 10
+      },
+      "source_practice_id": "master-class-19-p09",
+      "title": "Sing ten pitches from each diminished-seventh set — guitar — set 1",
+      "template": "MEDITATION",
+      "type": "meditation",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "recall",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar within-pattern singing task and ten-tones-per-collection requirement. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. Only this selected four-pitch-class set [0, 3, 6, 9] supplies targets; never mix the two collections. Source does not specify who chooses/prompts: app choice is a silently displayed random named target; imagine and sing before requesting an optional audible check. Ten is a sung-tone participation count, NOT ten correct consecutive answers. Explicit ‘I sang one’ confirmation advances the main count, after user checking if desired. No correctness gate and no reset on a wrong self-check; no microphone, cents tolerance or vocal mastery claim.",
+      "id": 32,
+      "implementation_status": "implemented",
+      "maxHits": 10,
+      "practice_uid": "master-class-19-p09-set-2",
+      "recall_check_mode": "sequential",
+      "recall_count": 1,
+      "session": {
+        "assessment": "self_report",
+        "kind": "count",
+        "target": 10
+      },
+      "source_practice_id": "master-class-19-p09",
+      "title": "Sing ten pitches from each diminished-seventh set — guitar — set 2",
+      "template": "MEDITATION",
+      "type": "meditation",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "presentation": "sequential",
+          "response": "recall",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check permission to backtrack for grounding, then return to restricted diminished work. Backtrack as needed to the familiar C-major or A-major scale with previously added tones, regain grounding, then return. Full added-tone inventory, form, duration and readiness threshold are not restated; keep this manual. Manual acknowledgement logs review/participation only, not mastery, verified accuracy, or a passed verification round. No numeric readiness threshold, duration, microphone grading or invented pitch pool is imposed.",
+      "id": 11,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-19-p10",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-19-p10",
+      "title": "Backtrack to the familiar scale when needed — keyboard/standard tones",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "as_needed",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Listen, imagine the tones silently, sing if comfortable, then Check and compare. Take your own time.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Check guitar scale backtracking for grounding before resuming diminished collections. Backtrack as needed to the familiar C-major or A-major scale with previously added tones, regain grounding, then return. Full added-tone inventory, form, duration and readiness threshold are not restated; keep this manual. Manual acknowledgement logs review/participation only, not mastery, verified accuracy, or a passed verification round. No numeric readiness threshold, duration, microphone grading or invented pitch pool is imposed.",
+      "id": 12,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-19-p11",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-19-p11",
+      "title": "Backtrack to the familiar scale when needed — guitar",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "as_needed",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Listen, imagine the tones silently, sing if comfortable, then Check and compare. Take your own time.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    }
+  ],
+  "listen": [
+    {
+      "description": "Listen to the source lesson.",
+      "id": 0,
+      "link": "https://youtu.be/Cpsnj4ggEEk",
+      "maxHits": 1,
+      "practice_uid": "master-class-19-player",
+      "title": "Listen to masterclass",
+      "template": "PLAYER"
+    }
+  ],
+  "comments": [
+    {
+      "description": "Source coverage and unresolved details.",
+      "id": 1,
+      "maxHits": 1,
+      "practice_uid": "master-class-19-comments",
+      "text": "11 source activities: two shortened mixed patterns; nine-target A/D/G cycle across the guitar range; two manual meditation continuations; ten naming variants per audience across two strictly separate diminished sets; two ten-sung-tone count variants per audience; two manual grounding activities. Singing counts participation, not a correct streak. Naming rounds inherit size 20 as an explicit app carry-forward, not a locally restated number. Source status: text_supported_audio_unverified. MIDI spelling uses pitch classes: h/B means B-natural (11), b/B-flat means 10; enharmonic names are not extra tones. Keyboard assessment, finite playback registers, ordering, assistance credit and sampling policies are explicit app adaptations; no physical-instrument or vocal-accuracy grading is claimed. Optional practice never gates class completion.",
+      "title": "Coverage, source status and app adaptations",
+      "template": "COMMENTS"
+    }
+  ],
+  "settings": [],
+  "source_notes": "res://curriculum/notes/class-19.json"
+}

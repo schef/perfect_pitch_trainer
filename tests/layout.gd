@@ -60,6 +60,9 @@ func check_layout(scene):
 func run():
 	var global = root.get_node("Global")
 	for window_size in [Vector2i(540, 960), Vector2i(540, 1206), Vector2i(720, 1600)]:
+		# Each size starts a fresh navigation session; scroll restoration has its
+		# own regression in menu_navigation.gd.
+		global.menu_scroll_positions.clear()
 		root.size = window_size
 		var menu = load("res://scenes/root.tscn").instantiate()
 		root.add_child(menu)

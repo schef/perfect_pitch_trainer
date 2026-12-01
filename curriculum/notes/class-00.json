@@ -1,0 +1,29 @@
+{
+  "2": {
+    "info": {
+      "purpose": "Example meditation. This practice will give you a tone to sing. Check if you got it right.",
+      "review_status": "app_test_example",
+      "source_audio": "Original app test example (not a course assignment)",
+      "source_instructions": [],
+      "source_windows": []
+    }
+  },
+  "3": {
+    "info": {
+      "purpose": "Example pitch identify drill. This practice will play 2 white tones separated by 1. You should sing the lower one.",
+      "review_status": "app_test_example",
+      "source_audio": "Original app test example (not a course assignment)",
+      "source_instructions": [],
+      "source_windows": []
+    }
+  },
+  "4": {
+    "info": {
+      "purpose": "Example pitch naming drill. This practice will play a C major chord and than a black tone. You should name the black tone.",
+      "review_status": "app_test_example",
+      "source_audio": "Original app test example (not a course assignment)",
+      "source_instructions": [],
+      "source_windows": []
+    }
+  }
+}

@@ -1,0 +1,2105 @@
+{
+  "carry_forward": [
+    {
+      "evidence": [
+        {
+          "end": 611.84,
+          "quote": " This may take you a little bit more listening to pass this drill. We don't",
+          "segment_id": 69,
+          "start": 605.78
+        },
+        {
+          "end": 618.68,
+          "quote": " want to do ear training all day. We just take our short sessions. It's better. And",
+          "segment_id": 70,
+          "start": 611.84
+        },
+        {
+          "end": 623.48,
+          "quote": " don't try to listen to everything outside of our ear training session. When",
+          "segment_id": 71,
+          "start": 618.68
+        },
+        {
+          "end": 628.62,
+          "quote": " you go out into your daily activities, don't try to listen for all the A-flats",
+          "segment_id": 72,
+          "start": 623.48
+        },
+        {
+          "end": 634.1,
+          "quote": " everywhere. Now sometimes we can listen, but if we can't hear it, we don't become",
+          "segment_id": 73,
+          "start": 628.62
+        },
+        {
+          "end": 688.54,
+          "quote": " is all he'd talk about so the point is we don't want to overdo our ear training there's a time",
+          "segment_id": 82,
+          "start": 681.52
+        },
+        {
+          "end": 695.38,
+          "quote": " and place for everything we take a small section of our day just a few minutes and we do these",
+          "segment_id": 83,
+          "start": 688.54
+        },
+        {
+          "end": 700.72,
+          "quote": " drills and then we move on with our practicing of our instrument this is the important thing",
+          "segment_id": 84,
+          "start": 695.38
+        },
+        {
+          "end": 775.46,
+          "quote": " And don't get yourself dizzy by trying to identify every tone and every piece you hear and all of this.",
+          "segment_id": 97,
+          "start": 767.32
+        }
+      ],
+      "instruction": "Keep sessions short rather than doing ear training all day; then move on to instrument practice. Do not compulsively seek every A flat or identify every tone outside sessions."
+    },
+    {
+      "evidence": [
+        {
+          "end": 779.22,
+          "quote": " Just keep doing your ear training. Just keep listening.",
+          "segment_id": 98,
+          "start": 775.78
+        },
+        {
+          "end": 785.1,
+          "quote": " And remember this rule. Hear what you can hear and be happy about it.",
+          "segment_id": 99,
+          "start": 779.56
+        },
+        {
+          "end": 794.42,
+          "quote": " And what you can't hear, don't mind. Just keep listening and keep improving in a very systematic, laid-back way.",
+          "segment_id": 100,
+          "start": 785.24
+        }
+      ],
+      "instruction": "Hear what you can hear and be happy; do not mind what is not yet heard. Continue systematically and without forcing."
+    }
+  ],
+  "description": "Expand chord/reference-string work; meditation doubles; introduce four-tone diminished-seventh team work and speed recognition.",
+  "id": 16,
+  "open_questions": [
+    "The white/black major-chord labels refer to chord roots, not chords containing only white or black notes.",
+    "Several large assignments say to pass verification rounds but do not restate numbers or sizes; preserve this instead of borrowing an invented target.",
+    "Speed-recognition segment 58 ambiguously calls the answering person the partner; the task roles are presenter and listener.",
+    "The “seed form of perfect pitch” explanation is an instructor claim, not an instruction to add extra pitches to the four-tone drill."
+  ],
+  "review_status": "text_supported_audio_unverified",
+  "source_audio": "David Lucas Burge - Master Class 16 - The Perfect Pitch Ear Training SuperCourse Unlisted [iLccgkEvaoE].mp3",
+  "source_lesson_id": "master-class-16",
+  "source_sha256": "87f394bcb038b9474140226fd7ce7dad62542a4de0ea98332ae4808c2904a145",
+  "title": "Masterclass 16",
+  "schema_version": 1,
+  "entries": [
+    {
+      "section": "listen",
+      "id": 0
+    },
+    {
+      "section": "comments",
+      "id": 1
+    },
+    {
+      "section": "practices",
+      "id": 2
+    },
+    {
+      "section": "practices",
+      "id": 15
+    },
+    {
+      "section": "practices",
+      "id": 16
+    },
+    {
+      "section": "practices",
+      "id": 17
+    },
+    {
+      "section": "practices",
+      "id": 18
+    },
+    {
+      "section": "practices",
+      "id": 19
+    },
+    {
+      "section": "practices",
+      "id": 3
+    },
+    {
+      "section": "practices",
+      "id": 20
+    },
+    {
+      "section": "practices",
+      "id": 21
+    },
+    {
+      "section": "practices",
+      "id": 22
+    },
+    {
+      "section": "practices",
+      "id": 23
+    },
+    {
+      "section": "practices",
+      "id": 4
+    },
+    {
+      "section": "practices",
+      "id": 24
+    },
+    {
+      "section": "practices",
+      "id": 25
+    },
+    {
+      "section": "practices",
+      "id": 26
+    },
+    {
+      "section": "practices",
+      "id": 27
+    },
+    {
+      "section": "practices",
+      "id": 28
+    },
+    {
+      "section": "practices",
+      "id": 29
+    },
+    {
+      "section": "practices",
+      "id": 30
+    },
+    {
+      "section": "practices",
+      "id": 31
+    },
+    {
+      "section": "practices",
+      "id": 32
+    },
+    {
+      "section": "practices",
+      "id": 33
+    },
+    {
+      "section": "practices",
+      "id": 34
+    },
+    {
+      "section": "practices",
+      "id": 5
+    },
+    {
+      "section": "practices",
+      "id": 6
+    },
+    {
+      "section": "practices",
+      "id": 7
+    },
+    {
+      "section": "practices",
+      "id": 8
+    },
+    {
+      "section": "practices",
+      "id": 9
+    },
+    {
+      "section": "practices",
+      "id": 10
+    },
+    {
+      "section": "practices",
+      "id": 35
+    },
+    {
+      "section": "practices",
+      "id": 36
+    },
+    {
+      "section": "practices",
+      "id": 37
+    },
+    {
+      "section": "practices",
+      "id": 38
+    },
+    {
+      "section": "practices",
+      "id": 11
+    },
+    {
+      "section": "practices",
+      "id": 39
+    },
+    {
+      "section": "practices",
+      "id": 40
+    },
+    {
+      "section": "practices",
+      "id": 41
+    },
+    {
+      "section": "practices",
+      "id": 42
+    },
+    {
+      "section": "practices",
+      "id": 12
+    },
+    {
+      "section": "practices",
+      "id": 13
+    },
+    {
+      "section": "practices",
+      "id": 14
+    }
+  ],
+  "practices": [
+    {
+      "description": "Check the remaining white-root chord assignment and its black-single targets. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: each major cue is a root-position triad at MIDI 48 + root pitch class, with intervals 0, 4, 7. White/black labels describe the root only. This fixed synthesized voicing/register is not specified by the source. cue_midi is a sounded reference, never part of the target answer. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: separately selectable root variants implement one source group, not new source practices; complete white-root assignments before black-root assignments. Source verification counts are unknown here; one round per chord is a local inherited class-14 convention, not a newly stated source count. Inherited app verification convention (class 14, ultimately master-class-06 segments 104, 108–113): twenty consecutive correct examples per round; an error resets only the current round. This lesson does not restate round size, consecutiveness or reset rules. No time limit is imposed.",
+      "id": 2,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-16-p01-d-major",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-16-p01",
+      "title": "D major cue → black single tones",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            50,
+            54,
+            57
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            1,
+            3,
+            6,
+            8,
+            10
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the remaining white-root chord assignment and its black-single targets. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: each major cue is a root-position triad at MIDI 48 + root pitch class, with intervals 0, 4, 7. White/black labels describe the root only. This fixed synthesized voicing/register is not specified by the source. cue_midi is a sounded reference, never part of the target answer. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: separately selectable root variants implement one source group, not new source practices; complete white-root assignments before black-root assignments. Source verification counts are unknown here; one round per chord is a local inherited class-14 convention, not a newly stated source count. Inherited app verification convention (class 14, ultimately master-class-06 segments 104, 108–113): twenty consecutive correct examples per round; an error resets only the current round. This lesson does not restate round size, consecutiveness or reset rules. No time limit is imposed.",
+      "id": 15,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-16-p01-e-major",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-16-p01",
+      "title": "E major cue → black single tones",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            52,
+            56,
+            59
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            1,
+            3,
+            6,
+            8,
+            10
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the remaining white-root chord assignment and its black-single targets. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: each major cue is a root-position triad at MIDI 48 + root pitch class, with intervals 0, 4, 7. White/black labels describe the root only. This fixed synthesized voicing/register is not specified by the source. cue_midi is a sounded reference, never part of the target answer. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: separately selectable root variants implement one source group, not new source practices; complete white-root assignments before black-root assignments. Source verification counts are unknown here; one round per chord is a local inherited class-14 convention, not a newly stated source count. Inherited app verification convention (class 14, ultimately master-class-06 segments 104, 108–113): twenty consecutive correct examples per round; an error resets only the current round. This lesson does not restate round size, consecutiveness or reset rules. No time limit is imposed.",
+      "id": 16,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-16-p01-f-major",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-16-p01",
+      "title": "F major cue → black single tones",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            53,
+            57,
+            60
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            1,
+            3,
+            6,
+            8,
+            10
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the remaining white-root chord assignment and its black-single targets. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: each major cue is a root-position triad at MIDI 48 + root pitch class, with intervals 0, 4, 7. White/black labels describe the root only. This fixed synthesized voicing/register is not specified by the source. cue_midi is a sounded reference, never part of the target answer. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: separately selectable root variants implement one source group, not new source practices; complete white-root assignments before black-root assignments. Source verification counts are unknown here; one round per chord is a local inherited class-14 convention, not a newly stated source count. Inherited app verification convention (class 14, ultimately master-class-06 segments 104, 108–113): twenty consecutive correct examples per round; an error resets only the current round. This lesson does not restate round size, consecutiveness or reset rules. No time limit is imposed.",
+      "id": 17,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-16-p01-g-major",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-16-p01",
+      "title": "G major cue → black single tones",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            55,
+            59,
+            62
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            1,
+            3,
+            6,
+            8,
+            10
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the remaining white-root chord assignment and its black-single targets. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: each major cue is a root-position triad at MIDI 48 + root pitch class, with intervals 0, 4, 7. White/black labels describe the root only. This fixed synthesized voicing/register is not specified by the source. cue_midi is a sounded reference, never part of the target answer. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: separately selectable root variants implement one source group, not new source practices; complete white-root assignments before black-root assignments. Source verification counts are unknown here; one round per chord is a local inherited class-14 convention, not a newly stated source count. Inherited app verification convention (class 14, ultimately master-class-06 segments 104, 108–113): twenty consecutive correct examples per round; an error resets only the current round. This lesson does not restate round size, consecutiveness or reset rules. No time limit is imposed.",
+      "id": 18,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-16-p01-a-major",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-16-p01",
+      "title": "A major cue → black single tones",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            57,
+            61,
+            64
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            1,
+            3,
+            6,
+            8,
+            10
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the remaining white-root chord assignment and its black-single targets. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: each major cue is a root-position triad at MIDI 48 + root pitch class, with intervals 0, 4, 7. White/black labels describe the root only. This fixed synthesized voicing/register is not specified by the source. cue_midi is a sounded reference, never part of the target answer. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: separately selectable root variants implement one source group, not new source practices; complete white-root assignments before black-root assignments. Source verification counts are unknown here; one round per chord is a local inherited class-14 convention, not a newly stated source count. Inherited app verification convention (class 14, ultimately master-class-06 segments 104, 108–113): twenty consecutive correct examples per round; an error resets only the current round. This lesson does not restate round size, consecutiveness or reset rules. No time limit is imposed.",
+      "id": 19,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-16-p01-b-major",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-16-p01",
+      "title": "B major cue → black single tones",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            59,
+            63,
+            66
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            1,
+            3,
+            6,
+            8,
+            10
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the black-root chord sequence, white targets, and verification instruction. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: each major cue is a root-position triad at MIDI 48 + root pitch class, with intervals 0, 4, 7. White/black labels describe the root only. This fixed synthesized voicing/register is not specified by the source. cue_midi is a sounded reference, never part of the target answer. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: separately selectable root variants implement one source group, not new source practices; complete white-root assignments before black-root assignments. Source verification counts are unknown here; one round per chord is a local inherited class-14 convention, not a newly stated source count. Inherited app verification convention (class 14, ultimately master-class-06 segments 104, 108–113): twenty consecutive correct examples per round; an error resets only the current round. This lesson does not restate round size, consecutiveness or reset rules. No time limit is imposed.",
+      "id": 3,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-16-p02-c-sharp-major",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-16-p02",
+      "title": "C-sharp major cue → white single tones",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            49,
+            53,
+            56
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the black-root chord sequence, white targets, and verification instruction. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: each major cue is a root-position triad at MIDI 48 + root pitch class, with intervals 0, 4, 7. White/black labels describe the root only. This fixed synthesized voicing/register is not specified by the source. cue_midi is a sounded reference, never part of the target answer. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: separately selectable root variants implement one source group, not new source practices; complete white-root assignments before black-root assignments. Source verification counts are unknown here; one round per chord is a local inherited class-14 convention, not a newly stated source count. Inherited app verification convention (class 14, ultimately master-class-06 segments 104, 108–113): twenty consecutive correct examples per round; an error resets only the current round. This lesson does not restate round size, consecutiveness or reset rules. No time limit is imposed.",
+      "id": 20,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-16-p02-e-flat-major",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-16-p02",
+      "title": "E-flat major cue → white single tones",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            51,
+            55,
+            58
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the black-root chord sequence, white targets, and verification instruction. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: each major cue is a root-position triad at MIDI 48 + root pitch class, with intervals 0, 4, 7. White/black labels describe the root only. This fixed synthesized voicing/register is not specified by the source. cue_midi is a sounded reference, never part of the target answer. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: separately selectable root variants implement one source group, not new source practices; complete white-root assignments before black-root assignments. Source verification counts are unknown here; one round per chord is a local inherited class-14 convention, not a newly stated source count. Inherited app verification convention (class 14, ultimately master-class-06 segments 104, 108–113): twenty consecutive correct examples per round; an error resets only the current round. This lesson does not restate round size, consecutiveness or reset rules. No time limit is imposed.",
+      "id": 21,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-16-p02-f-sharp-major",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-16-p02",
+      "title": "F-sharp major cue → white single tones",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            54,
+            58,
+            61
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the black-root chord sequence, white targets, and verification instruction. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: each major cue is a root-position triad at MIDI 48 + root pitch class, with intervals 0, 4, 7. White/black labels describe the root only. This fixed synthesized voicing/register is not specified by the source. cue_midi is a sounded reference, never part of the target answer. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: separately selectable root variants implement one source group, not new source practices; complete white-root assignments before black-root assignments. Source verification counts are unknown here; one round per chord is a local inherited class-14 convention, not a newly stated source count. Inherited app verification convention (class 14, ultimately master-class-06 segments 104, 108–113): twenty consecutive correct examples per round; an error resets only the current round. This lesson does not restate round size, consecutiveness or reset rules. No time limit is imposed.",
+      "id": 22,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-16-p02-a-flat-major",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-16-p02",
+      "title": "A-flat major cue → white single tones",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            56,
+            60,
+            63
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the black-root chord sequence, white targets, and verification instruction. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: each major cue is a root-position triad at MIDI 48 + root pitch class, with intervals 0, 4, 7. White/black labels describe the root only. This fixed synthesized voicing/register is not specified by the source. cue_midi is a sounded reference, never part of the target answer. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: separately selectable root variants implement one source group, not new source practices; complete white-root assignments before black-root assignments. Source verification counts are unknown here; one round per chord is a local inherited class-14 convention, not a newly stated source count. Inherited app verification convention (class 14, ultimately master-class-06 segments 104, 108–113): twenty consecutive correct examples per round; an error resets only the current round. This lesson does not restate round size, consecutiveness or reset rules. No time limit is imposed.",
+      "id": 23,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-16-p02-b-flat-major",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-16-p02",
+      "title": "B-flat major cue → white single tones",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            58,
+            62,
+            65
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar major-chord progression and two-target procedure. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: each major cue is a root-position triad at MIDI 48 + root pitch class, with intervals 0, 4, 7. White/black labels describe the root only. This fixed synthesized voicing/register is not specified by the source. cue_midi is a sounded reference, never part of the target answer. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: D, G, E, C are the source’s initial order. B, F, B-flat, C-sharp, E-flat, F-sharp, A-flat, A is only this app’s listing of the remaining eight; the source allows any order. Every chromatic root appears once. Two independently sampled targets are played sequentially after the cue and named in played order. No per-chord verification count is invented; source completion remains unspecified. App adaptation: open practice has no numeric quota or mastery gate. Finish records only completion of this app session, not historical verification or absolute-pitch mastery.",
+      "id": 4,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-16-p03-d-major",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-16-p03",
+      "title": "Guitar: D major cue → two sequential targets",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            50,
+            54,
+            57
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar major-chord progression and two-target procedure. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: each major cue is a root-position triad at MIDI 48 + root pitch class, with intervals 0, 4, 7. White/black labels describe the root only. This fixed synthesized voicing/register is not specified by the source. cue_midi is a sounded reference, never part of the target answer. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: D, G, E, C are the source’s initial order. B, F, B-flat, C-sharp, E-flat, F-sharp, A-flat, A is only this app’s listing of the remaining eight; the source allows any order. Every chromatic root appears once. Two independently sampled targets are played sequentially after the cue and named in played order. No per-chord verification count is invented; source completion remains unspecified. App adaptation: open practice has no numeric quota or mastery gate. Finish records only completion of this app session, not historical verification or absolute-pitch mastery.",
+      "id": 24,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-16-p03-g-major",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-16-p03",
+      "title": "Guitar: G major cue → two sequential targets",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            55,
+            59,
+            62
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar major-chord progression and two-target procedure. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: each major cue is a root-position triad at MIDI 48 + root pitch class, with intervals 0, 4, 7. White/black labels describe the root only. This fixed synthesized voicing/register is not specified by the source. cue_midi is a sounded reference, never part of the target answer. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: D, G, E, C are the source’s initial order. B, F, B-flat, C-sharp, E-flat, F-sharp, A-flat, A is only this app’s listing of the remaining eight; the source allows any order. Every chromatic root appears once. Two independently sampled targets are played sequentially after the cue and named in played order. No per-chord verification count is invented; source completion remains unspecified. App adaptation: open practice has no numeric quota or mastery gate. Finish records only completion of this app session, not historical verification or absolute-pitch mastery.",
+      "id": 25,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-16-p03-e-major",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-16-p03",
+      "title": "Guitar: E major cue → two sequential targets",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            52,
+            56,
+            59
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar major-chord progression and two-target procedure. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: each major cue is a root-position triad at MIDI 48 + root pitch class, with intervals 0, 4, 7. White/black labels describe the root only. This fixed synthesized voicing/register is not specified by the source. cue_midi is a sounded reference, never part of the target answer. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: D, G, E, C are the source’s initial order. B, F, B-flat, C-sharp, E-flat, F-sharp, A-flat, A is only this app’s listing of the remaining eight; the source allows any order. Every chromatic root appears once. Two independently sampled targets are played sequentially after the cue and named in played order. No per-chord verification count is invented; source completion remains unspecified. App adaptation: open practice has no numeric quota or mastery gate. Finish records only completion of this app session, not historical verification or absolute-pitch mastery.",
+      "id": 26,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-16-p03-c-major",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-16-p03",
+      "title": "Guitar: C major cue → two sequential targets",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            48,
+            52,
+            55
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar major-chord progression and two-target procedure. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: each major cue is a root-position triad at MIDI 48 + root pitch class, with intervals 0, 4, 7. White/black labels describe the root only. This fixed synthesized voicing/register is not specified by the source. cue_midi is a sounded reference, never part of the target answer. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: D, G, E, C are the source’s initial order. B, F, B-flat, C-sharp, E-flat, F-sharp, A-flat, A is only this app’s listing of the remaining eight; the source allows any order. Every chromatic root appears once. Two independently sampled targets are played sequentially after the cue and named in played order. No per-chord verification count is invented; source completion remains unspecified. App adaptation: open practice has no numeric quota or mastery gate. Finish records only completion of this app session, not historical verification or absolute-pitch mastery.",
+      "id": 27,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-16-p03-b-major",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-16-p03",
+      "title": "Guitar: B major cue → two sequential targets",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            59,
+            63,
+            66
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar major-chord progression and two-target procedure. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: each major cue is a root-position triad at MIDI 48 + root pitch class, with intervals 0, 4, 7. White/black labels describe the root only. This fixed synthesized voicing/register is not specified by the source. cue_midi is a sounded reference, never part of the target answer. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: D, G, E, C are the source’s initial order. B, F, B-flat, C-sharp, E-flat, F-sharp, A-flat, A is only this app’s listing of the remaining eight; the source allows any order. Every chromatic root appears once. Two independently sampled targets are played sequentially after the cue and named in played order. No per-chord verification count is invented; source completion remains unspecified. App adaptation: open practice has no numeric quota or mastery gate. Finish records only completion of this app session, not historical verification or absolute-pitch mastery.",
+      "id": 28,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-16-p03-f-major",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-16-p03",
+      "title": "Guitar: F major cue → two sequential targets",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            53,
+            57,
+            60
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar major-chord progression and two-target procedure. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: each major cue is a root-position triad at MIDI 48 + root pitch class, with intervals 0, 4, 7. White/black labels describe the root only. This fixed synthesized voicing/register is not specified by the source. cue_midi is a sounded reference, never part of the target answer. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: D, G, E, C are the source’s initial order. B, F, B-flat, C-sharp, E-flat, F-sharp, A-flat, A is only this app’s listing of the remaining eight; the source allows any order. Every chromatic root appears once. Two independently sampled targets are played sequentially after the cue and named in played order. No per-chord verification count is invented; source completion remains unspecified. App adaptation: open practice has no numeric quota or mastery gate. Finish records only completion of this app session, not historical verification or absolute-pitch mastery.",
+      "id": 29,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-16-p03-b-flat-major",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-16-p03",
+      "title": "Guitar: B-flat major cue → two sequential targets",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            58,
+            62,
+            65
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar major-chord progression and two-target procedure. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: each major cue is a root-position triad at MIDI 48 + root pitch class, with intervals 0, 4, 7. White/black labels describe the root only. This fixed synthesized voicing/register is not specified by the source. cue_midi is a sounded reference, never part of the target answer. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: D, G, E, C are the source’s initial order. B, F, B-flat, C-sharp, E-flat, F-sharp, A-flat, A is only this app’s listing of the remaining eight; the source allows any order. Every chromatic root appears once. Two independently sampled targets are played sequentially after the cue and named in played order. No per-chord verification count is invented; source completion remains unspecified. App adaptation: open practice has no numeric quota or mastery gate. Finish records only completion of this app session, not historical verification or absolute-pitch mastery.",
+      "id": 30,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-16-p03-c-sharp-major",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-16-p03",
+      "title": "Guitar: C-sharp major cue → two sequential targets",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            49,
+            53,
+            56
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar major-chord progression and two-target procedure. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: each major cue is a root-position triad at MIDI 48 + root pitch class, with intervals 0, 4, 7. White/black labels describe the root only. This fixed synthesized voicing/register is not specified by the source. cue_midi is a sounded reference, never part of the target answer. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: D, G, E, C are the source’s initial order. B, F, B-flat, C-sharp, E-flat, F-sharp, A-flat, A is only this app’s listing of the remaining eight; the source allows any order. Every chromatic root appears once. Two independently sampled targets are played sequentially after the cue and named in played order. No per-chord verification count is invented; source completion remains unspecified. App adaptation: open practice has no numeric quota or mastery gate. Finish records only completion of this app session, not historical verification or absolute-pitch mastery.",
+      "id": 31,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-16-p03-e-flat-major",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-16-p03",
+      "title": "Guitar: E-flat major cue → two sequential targets",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            51,
+            55,
+            58
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar major-chord progression and two-target procedure. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: each major cue is a root-position triad at MIDI 48 + root pitch class, with intervals 0, 4, 7. White/black labels describe the root only. This fixed synthesized voicing/register is not specified by the source. cue_midi is a sounded reference, never part of the target answer. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: D, G, E, C are the source’s initial order. B, F, B-flat, C-sharp, E-flat, F-sharp, A-flat, A is only this app’s listing of the remaining eight; the source allows any order. Every chromatic root appears once. Two independently sampled targets are played sequentially after the cue and named in played order. No per-chord verification count is invented; source completion remains unspecified. App adaptation: open practice has no numeric quota or mastery gate. Finish records only completion of this app session, not historical verification or absolute-pitch mastery.",
+      "id": 32,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-16-p03-f-sharp-major",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-16-p03",
+      "title": "Guitar: F-sharp major cue → two sequential targets",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            54,
+            58,
+            61
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar major-chord progression and two-target procedure. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: each major cue is a root-position triad at MIDI 48 + root pitch class, with intervals 0, 4, 7. White/black labels describe the root only. This fixed synthesized voicing/register is not specified by the source. cue_midi is a sounded reference, never part of the target answer. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: D, G, E, C are the source’s initial order. B, F, B-flat, C-sharp, E-flat, F-sharp, A-flat, A is only this app’s listing of the remaining eight; the source allows any order. Every chromatic root appears once. Two independently sampled targets are played sequentially after the cue and named in played order. No per-chord verification count is invented; source completion remains unspecified. App adaptation: open practice has no numeric quota or mastery gate. Finish records only completion of this app session, not historical verification or absolute-pitch mastery.",
+      "id": 33,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-16-p03-a-flat-major",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-16-p03",
+      "title": "Guitar: A-flat major cue → two sequential targets",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            56,
+            60,
+            63
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar major-chord progression and two-target procedure. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: each major cue is a root-position triad at MIDI 48 + root pitch class, with intervals 0, 4, 7. White/black labels describe the root only. This fixed synthesized voicing/register is not specified by the source. cue_midi is a sounded reference, never part of the target answer. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: D, G, E, C are the source’s initial order. B, F, B-flat, C-sharp, E-flat, F-sharp, A-flat, A is only this app’s listing of the remaining eight; the source allows any order. Every chromatic root appears once. Two independently sampled targets are played sequentially after the cue and named in played order. No per-chord verification count is invented; source completion remains unspecified. App adaptation: open practice has no numeric quota or mastery gate. Finish records only completion of this app session, not historical verification or absolute-pitch mastery.",
+      "id": 34,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-16-p03-a-major",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-16-p03",
+      "title": "Guitar: A major cue → two sequential targets",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            57,
+            61,
+            64
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Learn the separate G-string reference drill. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App adaptation: one fixed synthesized string reference precedes one randomly sampled chromatic target, which alone is answered. MIDI 55 (G3), 59 (B3), and 64 (E4) are chosen app registers. Complete the major-chord assignment, then the separate G, B, E drills in source order. App adaptation: open practice has no numeric quota or mastery gate. Finish records only completion of this app session, not historical verification or absolute-pitch mastery.",
+      "id": 5,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-16-p04",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-16-p04",
+      "title": "Guitar: G-string reference and any tone",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            55
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check where the separate B-string drill fits in the assignment. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App adaptation: one fixed synthesized string reference precedes one randomly sampled chromatic target, which alone is answered. MIDI 55 (G3), 59 (B3), and 64 (E4) are chosen app registers. Complete the major-chord assignment, then the separate G, B, E drills in source order. App adaptation: open practice has no numeric quota or mastery gate. Finish records only completion of this app session, not historical verification or absolute-pitch mastery.",
+      "id": 6,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-16-p05",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-16-p05",
+      "title": "Guitar: B-string reference and any tone",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            59
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the separate E-string reference drill after G and B. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App adaptation: one fixed synthesized string reference precedes one randomly sampled chromatic target, which alone is answered. MIDI 55 (G3), 59 (B3), and 64 (E4) are chosen app registers. Complete the major-chord assignment, then the separate G, B, E drills in source order. App adaptation: open practice has no numeric quota or mastery gate. Finish records only completion of this app session, not historical verification or absolute-pitch mastery. Which E string the source intends is uncertain. High E / MIDI 64 is this app’s chosen voicing, not a source claim; low E is not ruled out by the source.",
+      "id": 7,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-16-p06",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-16-p06",
+      "title": "Guitar: E-string reference and any tone",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            64
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Learn the imagine–sing–check procedure for meditation doubles. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App adaptation: named doubles are silent recall prompts: imagine, sing, then check with reference playback and self-report. No microphone grading, cents tolerance or pitch-mastery score is implied. Sequential checking is the app default; simultaneous checking is user-selectable because the source does not specify melodic, harmonic or both. Random prompt order and distinct absolute MIDI notes are app choices, not source requirements. The guitar pool retains the source’s qualified inheritance from the previous tones and later scale reminder. App adaptation: open practice has no numeric quota or mastery gate. Finish records only completion of this app session, not historical verification or absolute-pitch mastery.",
+      "id": 8,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-16-p07",
+      "recall_check_mode": "sequential",
+      "recall_check_modes": [
+        "sequential",
+        "simultaneous"
+      ],
+      "session": {
+        "assessment": "self_report",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-16-p07",
+      "title": "Meditation doubles — keyboard/standard tones",
+      "template": "MEDITATION",
+      "type": "meditation",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "recall",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the meditation doubles procedure while retaining the stated guitar-inheritance uncertainty. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App adaptation: named doubles are silent recall prompts: imagine, sing, then check with reference playback and self-report. No microphone grading, cents tolerance or pitch-mastery score is implied. Sequential checking is the app default; simultaneous checking is user-selectable because the source does not specify melodic, harmonic or both. Random prompt order and distinct absolute MIDI notes are app choices, not source requirements. The guitar pool retains the source’s qualified inheritance from the previous tones and later scale reminder. App adaptation: open practice has no numeric quota or mastery gate. Finish records only completion of this app session, not historical verification or absolute-pitch mastery.",
+      "id": 9,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-16-p08",
+      "recall_check_mode": "sequential",
+      "recall_check_modes": [
+        "sequential",
+        "simultaneous"
+      ],
+      "session": {
+        "assessment": "self_report",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-16-p08",
+      "title": "Meditation doubles — guitar",
+      "template": "MEDITATION",
+      "type": "meditation",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "recall",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the restricted diminished-seventh pool, forms, verification and pacing guidance. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: five separately selectable forms implement this one source group. Every form, including singles, is restricted to the four pitch classes D/F/A-flat (guitar G-sharp)/B, [2,5,8,11]; no other familiar scale tones enter. Melodic targets are sequential in random order and answered in played order; harmonic targets are simultaneous and named bottom-up. Random order and finite span are app choices. Explicit app policy, not a source requirement: use one runtime verification round per form, including harmonic doubles/triples. The source specifies one round for singles and melodic doubles/triples, but leaves harmonic round counts unresolved. An alternative interpretation of “all the same as before” would inherit the earlier class-14 two-round harmonic rule. Neither one nor two harmonic rounds is newly established here; the app chooses one without claiming to resolve that ambiguity. Inherited app verification convention (class 14, ultimately master-class-06 segments 104, 108–113): twenty consecutive correct examples per round; an error resets only the current round. This lesson does not restate round size, consecutiveness or reset rules. No time limit is imposed. App assistance: harmonic answers containing the correct pitch classes in the wrong order may receive a reordering hint before an error is marked; bottom-up naming is still required. Work gently, avoid prolonged diminished-pattern listening, and return to familiar-scale grounding.",
+      "id": 10,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-16-p09-single",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-16-p09",
+      "title": "Diminished-seventh restricted-pool recognition — keyboard/standard tones — single",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the restricted diminished-seventh pool, forms, verification and pacing guidance. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: five separately selectable forms implement this one source group. Every form, including singles, is restricted to the four pitch classes D/F/A-flat (guitar G-sharp)/B, [2,5,8,11]; no other familiar scale tones enter. Melodic targets are sequential in random order and answered in played order; harmonic targets are simultaneous and named bottom-up. Random order and finite span are app choices. Explicit app policy, not a source requirement: use one runtime verification round per form, including harmonic doubles/triples. The source specifies one round for singles and melodic doubles/triples, but leaves harmonic round counts unresolved. An alternative interpretation of “all the same as before” would inherit the earlier class-14 two-round harmonic rule. Neither one nor two harmonic rounds is newly established here; the app chooses one without claiming to resolve that ambiguity. Inherited app verification convention (class 14, ultimately master-class-06 segments 104, 108–113): twenty consecutive correct examples per round; an error resets only the current round. This lesson does not restate round size, consecutiveness or reset rules. No time limit is imposed. App assistance: harmonic answers containing the correct pitch classes in the wrong order may receive a reordering hint before an error is marked; bottom-up naming is still required. Work gently, avoid prolonged diminished-pattern listening, and return to familiar-scale grounding.",
+      "id": 35,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-16-p09-melodic-double",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-16-p09",
+      "title": "Diminished-seventh restricted-pool recognition — keyboard/standard tones — melodic-double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the restricted diminished-seventh pool, forms, verification and pacing guidance. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: five separately selectable forms implement this one source group. Every form, including singles, is restricted to the four pitch classes D/F/A-flat (guitar G-sharp)/B, [2,5,8,11]; no other familiar scale tones enter. Melodic targets are sequential in random order and answered in played order; harmonic targets are simultaneous and named bottom-up. Random order and finite span are app choices. Explicit app policy, not a source requirement: use one runtime verification round per form, including harmonic doubles/triples. The source specifies one round for singles and melodic doubles/triples, but leaves harmonic round counts unresolved. An alternative interpretation of “all the same as before” would inherit the earlier class-14 two-round harmonic rule. Neither one nor two harmonic rounds is newly established here; the app chooses one without claiming to resolve that ambiguity. Inherited app verification convention (class 14, ultimately master-class-06 segments 104, 108–113): twenty consecutive correct examples per round; an error resets only the current round. This lesson does not restate round size, consecutiveness or reset rules. No time limit is imposed. App assistance: harmonic answers containing the correct pitch classes in the wrong order may receive a reordering hint before an error is marked; bottom-up naming is still required. Work gently, avoid prolonged diminished-pattern listening, and return to familiar-scale grounding.",
+      "id": 36,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-16-p09-melodic-triple",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-16-p09",
+      "title": "Diminished-seventh restricted-pool recognition — keyboard/standard tones — melodic-triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the restricted diminished-seventh pool, forms, verification and pacing guidance. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: five separately selectable forms implement this one source group. Every form, including singles, is restricted to the four pitch classes D/F/A-flat (guitar G-sharp)/B, [2,5,8,11]; no other familiar scale tones enter. Melodic targets are sequential in random order and answered in played order; harmonic targets are simultaneous and named bottom-up. Random order and finite span are app choices. Explicit app policy, not a source requirement: use one runtime verification round per form, including harmonic doubles/triples. The source specifies one round for singles and melodic doubles/triples, but leaves harmonic round counts unresolved. An alternative interpretation of “all the same as before” would inherit the earlier class-14 two-round harmonic rule. Neither one nor two harmonic rounds is newly established here; the app chooses one without claiming to resolve that ambiguity. Inherited app verification convention (class 14, ultimately master-class-06 segments 104, 108–113): twenty consecutive correct examples per round; an error resets only the current round. This lesson does not restate round size, consecutiveness or reset rules. No time limit is imposed. App assistance: harmonic answers containing the correct pitch classes in the wrong order may receive a reordering hint before an error is marked; bottom-up naming is still required. Work gently, avoid prolonged diminished-pattern listening, and return to familiar-scale grounding.",
+      "id": 37,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-16-p09-harmonic-double",
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-16-p09",
+      "title": "Diminished-seventh restricted-pool recognition — keyboard/standard tones — harmonic-double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the restricted diminished-seventh pool, forms, verification and pacing guidance. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: five separately selectable forms implement this one source group. Every form, including singles, is restricted to the four pitch classes D/F/A-flat (guitar G-sharp)/B, [2,5,8,11]; no other familiar scale tones enter. Melodic targets are sequential in random order and answered in played order; harmonic targets are simultaneous and named bottom-up. Random order and finite span are app choices. Explicit app policy, not a source requirement: use one runtime verification round per form, including harmonic doubles/triples. The source specifies one round for singles and melodic doubles/triples, but leaves harmonic round counts unresolved. An alternative interpretation of “all the same as before” would inherit the earlier class-14 two-round harmonic rule. Neither one nor two harmonic rounds is newly established here; the app chooses one without claiming to resolve that ambiguity. Inherited app verification convention (class 14, ultimately master-class-06 segments 104, 108–113): twenty consecutive correct examples per round; an error resets only the current round. This lesson does not restate round size, consecutiveness or reset rules. No time limit is imposed. App assistance: harmonic answers containing the correct pitch classes in the wrong order may receive a reordering hint before an error is marked; bottom-up naming is still required. Work gently, avoid prolonged diminished-pattern listening, and return to familiar-scale grounding.",
+      "id": 38,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-16-p09-harmonic-triple",
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-16-p09",
+      "title": "Diminished-seventh restricted-pool recognition — keyboard/standard tones — harmonic-triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar diminished-seventh collection and restricted partner-drill rules. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: five separately selectable forms implement this one source group. Every form, including singles, is restricted to the four pitch classes D/F/A-flat (guitar G-sharp)/B, [2,5,8,11]; no other familiar scale tones enter. Melodic targets are sequential in random order and answered in played order; harmonic targets are simultaneous and named bottom-up. Random order and finite span are app choices. Explicit app policy, not a source requirement: use one runtime verification round per form, including harmonic doubles/triples. The source specifies one round for singles and melodic doubles/triples, but leaves harmonic round counts unresolved. An alternative interpretation of “all the same as before” would inherit the earlier class-14 two-round harmonic rule. Neither one nor two harmonic rounds is newly established here; the app chooses one without claiming to resolve that ambiguity. Inherited app verification convention (class 14, ultimately master-class-06 segments 104, 108–113): twenty consecutive correct examples per round; an error resets only the current round. This lesson does not restate round size, consecutiveness or reset rules. No time limit is imposed. App assistance: harmonic answers containing the correct pitch classes in the wrong order may receive a reordering hint before an error is marked; bottom-up naming is still required. Work gently, avoid prolonged diminished-pattern listening, and return to familiar-scale grounding.",
+      "id": 11,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-16-p10-single",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-16-p10",
+      "title": "Diminished-seventh restricted-pool recognition — guitar — single",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar diminished-seventh collection and restricted partner-drill rules. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: five separately selectable forms implement this one source group. Every form, including singles, is restricted to the four pitch classes D/F/A-flat (guitar G-sharp)/B, [2,5,8,11]; no other familiar scale tones enter. Melodic targets are sequential in random order and answered in played order; harmonic targets are simultaneous and named bottom-up. Random order and finite span are app choices. Explicit app policy, not a source requirement: use one runtime verification round per form, including harmonic doubles/triples. The source specifies one round for singles and melodic doubles/triples, but leaves harmonic round counts unresolved. An alternative interpretation of “all the same as before” would inherit the earlier class-14 two-round harmonic rule. Neither one nor two harmonic rounds is newly established here; the app chooses one without claiming to resolve that ambiguity. Inherited app verification convention (class 14, ultimately master-class-06 segments 104, 108–113): twenty consecutive correct examples per round; an error resets only the current round. This lesson does not restate round size, consecutiveness or reset rules. No time limit is imposed. App assistance: harmonic answers containing the correct pitch classes in the wrong order may receive a reordering hint before an error is marked; bottom-up naming is still required. Work gently, avoid prolonged diminished-pattern listening, and return to familiar-scale grounding.",
+      "id": 39,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-16-p10-melodic-double",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-16-p10",
+      "title": "Diminished-seventh restricted-pool recognition — guitar — melodic-double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar diminished-seventh collection and restricted partner-drill rules. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: five separately selectable forms implement this one source group. Every form, including singles, is restricted to the four pitch classes D/F/A-flat (guitar G-sharp)/B, [2,5,8,11]; no other familiar scale tones enter. Melodic targets are sequential in random order and answered in played order; harmonic targets are simultaneous and named bottom-up. Random order and finite span are app choices. Explicit app policy, not a source requirement: use one runtime verification round per form, including harmonic doubles/triples. The source specifies one round for singles and melodic doubles/triples, but leaves harmonic round counts unresolved. An alternative interpretation of “all the same as before” would inherit the earlier class-14 two-round harmonic rule. Neither one nor two harmonic rounds is newly established here; the app chooses one without claiming to resolve that ambiguity. Inherited app verification convention (class 14, ultimately master-class-06 segments 104, 108–113): twenty consecutive correct examples per round; an error resets only the current round. This lesson does not restate round size, consecutiveness or reset rules. No time limit is imposed. App assistance: harmonic answers containing the correct pitch classes in the wrong order may receive a reordering hint before an error is marked; bottom-up naming is still required. Work gently, avoid prolonged diminished-pattern listening, and return to familiar-scale grounding.",
+      "id": 40,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-16-p10-melodic-triple",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-16-p10",
+      "title": "Diminished-seventh restricted-pool recognition — guitar — melodic-triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar diminished-seventh collection and restricted partner-drill rules. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: five separately selectable forms implement this one source group. Every form, including singles, is restricted to the four pitch classes D/F/A-flat (guitar G-sharp)/B, [2,5,8,11]; no other familiar scale tones enter. Melodic targets are sequential in random order and answered in played order; harmonic targets are simultaneous and named bottom-up. Random order and finite span are app choices. Explicit app policy, not a source requirement: use one runtime verification round per form, including harmonic doubles/triples. The source specifies one round for singles and melodic doubles/triples, but leaves harmonic round counts unresolved. An alternative interpretation of “all the same as before” would inherit the earlier class-14 two-round harmonic rule. Neither one nor two harmonic rounds is newly established here; the app chooses one without claiming to resolve that ambiguity. Inherited app verification convention (class 14, ultimately master-class-06 segments 104, 108–113): twenty consecutive correct examples per round; an error resets only the current round. This lesson does not restate round size, consecutiveness or reset rules. No time limit is imposed. App assistance: harmonic answers containing the correct pitch classes in the wrong order may receive a reordering hint before an error is marked; bottom-up naming is still required. Work gently, avoid prolonged diminished-pattern listening, and return to familiar-scale grounding.",
+      "id": 41,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-16-p10-harmonic-double",
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-16-p10",
+      "title": "Diminished-seventh restricted-pool recognition — guitar — harmonic-double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar diminished-seventh collection and restricted partner-drill rules. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-prescribed register or vocal octave requirement. Synthesized cues replace instrument playback, not guitar technique or physical fingering. App adaptation: random sampling, finite span 0–48 and distinct absolute MIDI notes are app choices. Distinct excludes exact repeated MIDI notes within an example but permits the same pitch class in different octaves; the source does not prescribe a sampling distribution or repeat policy. App organization: five separately selectable forms implement this one source group. Every form, including singles, is restricted to the four pitch classes D/F/A-flat (guitar G-sharp)/B, [2,5,8,11]; no other familiar scale tones enter. Melodic targets are sequential in random order and answered in played order; harmonic targets are simultaneous and named bottom-up. Random order and finite span are app choices. Explicit app policy, not a source requirement: use one runtime verification round per form, including harmonic doubles/triples. The source specifies one round for singles and melodic doubles/triples, but leaves harmonic round counts unresolved. An alternative interpretation of “all the same as before” would inherit the earlier class-14 two-round harmonic rule. Neither one nor two harmonic rounds is newly established here; the app chooses one without claiming to resolve that ambiguity. Inherited app verification convention (class 14, ultimately master-class-06 segments 104, 108–113): twenty consecutive correct examples per round; an error resets only the current round. This lesson does not restate round size, consecutiveness or reset rules. No time limit is imposed. App assistance: harmonic answers containing the correct pitch classes in the wrong order may receive a reordering hint before an error is marked; bottom-up naming is still required. Work gently, avoid prolonged diminished-pattern listening, and return to familiar-scale grounding.",
+      "id": 42,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-16-p10-harmonic-triple",
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-16-p10",
+      "title": "Diminished-seventh restricted-pool recognition — guitar — harmonic-triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Learn even-paced speed recognition, including letting unknown tones pass. App adaptation: manual acknowledgement records only review/practice of this guidance, not a scored response, passed verification round, health assessment or proof of pitch mastery. Manual partner activity: use an actual partner and the source instructions; synthesized or scored automation is not substituted. Begin when restricted diminished-seventh identification is going quite well, initially using the same four tones. Presenter plays fairly fast at an even rate; listener names immediately if known, otherwise lets the tone pass and keeps going without stopping to correct it. Use occasional short faster practice while most practice remains unhurried. No BPM, response deadline, timed score or pass quota is invented; source presenter/listener role ambiguity is retained.",
+      "id": 12,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-16-p11",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-16-p11",
+      "title": "Partner speed recognition",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "ongoing",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_naming",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Start the steady stream. Tap the note name or Don't know. The next tone arrives without waiting; choose a comfortable pace before starting.",
+          "interaction": "pitch_naming",
+          "low": 48,
+          "pool": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "presentation": "simultaneous",
+          "timing": "continuous"
+        }
+      }
+    },
+    {
+      "description": "Check the familiar-scale singing recommended for grounding between diminished patterns. App adaptation: manual acknowledgement records only review/practice of this guidance, not a scored response, passed verification round, health assessment or proof of pitch mastery. Manual partner activity: use an actual partner and the source instructions; synthesized or scored automation is not substituted. With an actual partner, use the previously learned alternate pitch singing format to ground the ear between diminished patterns: C major plus A flat. This lesson does not re-teach turn order: no new turn allocation, duration, count or verification threshold is invented. Do not spend too long on the diminished-seventh pattern.",
+      "id": 13,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-16-p12",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-16-p12",
+      "title": "Grounding through alternate pitch singing — keyboard/standard tones",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "ongoing",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Before hearing a starting tone, imagine and sing the displayed note. Check plays it; compare by ear and report your attempt.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "silent_first": true
+        }
+      }
+    },
+    {
+      "description": "Check the guitar familiar-scale grounding task and its tone collection. App adaptation: manual acknowledgement records only review/practice of this guidance, not a scored response, passed verification round, health assessment or proof of pitch mastery. Manual partner activity: use an actual partner and the source instructions; synthesized or scored automation is not substituted. With an actual partner, use the previously learned alternate pitch singing format to ground the ear between diminished patterns: A major plus F natural. This lesson does not re-teach turn order: no new turn allocation, duration, count or verification threshold is invented. Do not spend too long on the diminished-seventh pattern.",
+      "id": 14,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-16-p13",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-16-p13",
+      "title": "Grounding through alternate pitch singing — guitar",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "ongoing",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Before hearing a starting tone, imagine and sing the displayed note. Check plays it; compare by ear and report your attempt.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "silent_first": true
+        }
+      }
+    }
+  ],
+  "listen": [
+    {
+      "description": "Source audio player; source text is supported but audio remains independently unverified.",
+      "id": 0,
+      "link": "https://www.youtube.com/watch?v=iLccgkEvaoE",
+      "maxHits": 1,
+      "title": "Listen to masterclass",
+      "template": "PLAYER"
+    }
+  ],
+  "comments": [
+    {
+      "description": "Source mapping and app adaptations.",
+      "id": 1,
+      "maxHits": 1,
+      "text": "Thirteen source groups become 41 activity entries plus player/comments (43 entries, numeric IDs 0–42): 38 formula entries and three manual partner guidance entries. Source p01–p13 retain base IDs 2–14, including p13 at 14. Extra IDs 15–19 are white-root E/F/G/A/B; 20–23 black-root E-flat/F-sharp/A-flat/B-flat; 24–34 guitar G/E/C/B/F/B-flat/C-sharp/E-flat/F-sharp/A-flat/A; 35–38 and 39–42 are the four extra team forms for standard/guitar. Source IDs group variants; practice_uid uniquely identifies each selectable activity. White/black describes chord roots, never chord-note content. Major triads are cue_midi only, not target answers. Keyboard chord verification uses the disclosed inherited one-round twenty-consecutive convention; its count/reset is not restated here. Guitar chord and G/B/E reference sessions remain open without invented per-chord quotas. Guitar starts D, G, E, C; the remaining eight roots are an app listing order, not a source-required sequence. High E at MIDI 64 is an app voicing; the source leaves which E string ambiguous. Meditation doubles are open recall with sequential checking by default and optional simultaneous checking; the source does not choose melodic versus harmonic. Restricted team forms use only D/F/A-flat-or-G-sharp/B, one app round each including harmonic forms, without silently inheriting the earlier two-round rule; harmonic scope remains qualified by source uncertainty. Round size and reset are inherited app conventions. Speed recognition and grounding require an actual partner and remain manual: no BPM, time/accuracy quota or new turn rules. Keep sessions short, avoid prolonged diminished-pattern listening, ground with the familiar scale, and do not compulsively identify every daily-life tone. Source review is text_supported_audio_unverified, not an audio-verification claim.",
+      "title": "Comment",
+      "template": "COMMENTS"
+    }
+  ],
+  "settings": [],
+  "source_notes": "res://curriculum/notes/class-16.json"
+}

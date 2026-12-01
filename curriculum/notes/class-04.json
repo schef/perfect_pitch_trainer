@@ -1,0 +1,237 @@
+{
+  "2": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "Create your own offline drawing with white paper and colored art materials while listening chromatically from C through the next C: 13 tone occurrences, including both Cs, not 13 distinct pitch classes. No image, chart or color answers are generated or graded by the app. This is an introductory personal analogy, not a universal or permanent tone-to-color code. Starting octave and written-versus-concert rule for this assignment remain unspecified; no mapping is guessed."
+    ],
+    "audience": [
+      "everyone, including learners tempted to skip it"
+    ],
+    "completion": {
+      "details": "Listen and draw the chart, with 13 colors for the C-to-C sequence, before continuing; no verification round.",
+      "kind": "artifact_created"
+    },
+    "correction": null,
+    "evidence": [
+      {
+        "end": 728.26,
+        "quote": "jumbo boxes of Crayola multicolored crayons. Or you could get colored pencils or paints",
+        "segment_id": 129,
+        "start": 720.36
+      },
+      {
+        "end": 735.74,
+        "quote": "watercolors, whatever you like, and have a sheet of white paper handy.",
+        "segment_id": 130,
+        "start": 728.26
+      },
+      {
+        "end": 758.32,
+        "quote": "Listen to all the chromatic tones on your instrument very slowly",
+        "segment_id": 133,
+        "start": 747.6
+      },
+      {
+        "end": 782.8,
+        "quote": "We'll go all the way up from C to C. And as you listen, see if you can find a color that",
+        "segment_id": 135,
+        "start": 769.79
+      },
+      {
+        "end": 806.62,
+        "quote": "then draw it. Any kind of a color chart that illustrates what tone goes with what color.",
+        "segment_id": 139,
+        "start": 798.12
+      },
+      {
+        "end": 828.24,
+        "quote": "This exercise is for everyone to do",
+        "segment_id": 142,
+        "start": 820.5
+      },
+      {
+        "end": 882.25,
+        "quote": "So we actually have 13 tones, so you can draw 13 colors in all, okay?",
+        "segment_id": 149,
+        "start": 872.72
+      },
+      {
+        "end": 891.87,
+        "quote": "done this, then we'll talk some more.",
+        "segment_id": 151,
+        "start": 889.43
+      }
+    ],
+    "implementation_decisions": [
+      "Preserve the noninteractive/offline art assignment; no pitch-naming engine or universal color matching rubric.",
+      "The later master-class-05 explanation confirms that these individual visual associations are introductory and not permanent."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "Create your own offline drawing with white paper and colored art materials while listening chromatically from C through the next C: 13 tone occurrences, including both Cs, not 13 distinct pitch classes. No image, chart or color answers are generated or graded by the app. This is an introductory personal analogy, not a universal or permanent tone-to-color code. Starting octave and written-versus-concert rule for this assignment remain unspecified; no mapping is guessed."
+      ],
+      "audience": [
+        "everyone, including learners tempted to skip it"
+      ],
+      "completion": {
+        "details": "Listen and draw the chart, with 13 colors for the C-to-C sequence, before continuing; no verification round.",
+        "kind": "artifact_created"
+      },
+      "correction": null,
+      "evidence": [
+        {
+          "end": 728.26,
+          "quote": "jumbo boxes of Crayola multicolored crayons. Or you could get colored pencils or paints",
+          "segment_id": 129,
+          "start": 720.36
+        },
+        {
+          "end": 735.74,
+          "quote": "watercolors, whatever you like, and have a sheet of white paper handy.",
+          "segment_id": 130,
+          "start": 728.26
+        },
+        {
+          "end": 758.32,
+          "quote": "Listen to all the chromatic tones on your instrument very slowly",
+          "segment_id": 133,
+          "start": 747.6
+        },
+        {
+          "end": 782.8,
+          "quote": "We'll go all the way up from C to C. And as you listen, see if you can find a color that",
+          "segment_id": 135,
+          "start": 769.79
+        },
+        {
+          "end": 806.62,
+          "quote": "then draw it. Any kind of a color chart that illustrates what tone goes with what color.",
+          "segment_id": 139,
+          "start": 798.12
+        },
+        {
+          "end": 828.24,
+          "quote": "This exercise is for everyone to do",
+          "segment_id": 142,
+          "start": 820.5
+        },
+        {
+          "end": 882.25,
+          "quote": "So we actually have 13 tones, so you can draw 13 colors in all, okay?",
+          "segment_id": 149,
+          "start": 872.72
+        },
+        {
+          "end": 891.87,
+          "quote": "done this, then we'll talk some more.",
+          "segment_id": 151,
+          "start": 889.43
+        }
+      ],
+      "id": "master-class-04-p01",
+      "implementation_decisions": [
+        "Preserve the noninteractive/offline art assignment; no pitch-naming engine or universal color matching rubric.",
+        "The later master-class-05 explanation confirms that these individual visual associations are introductory and not permanent."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "Set aside a few minutes with your instrument, white paper and multicolored crayons, colored pencils, paints or watercolors.\n\nListen slowly, thoroughly and deeply to all chromatic tones from C through the next C; keep your mind free and easy.\n\nChoose or mix a color that feels appropriate to each tone, then draw any original chart: colored notes, staff lines, rainbow or another form.\n\nInclude 13 tone occurrences/colors because C is repeated at the octave; everyone should do the assignment.\n\nSource presentation: Play individual chromatic tones slowly while exploring personal color choices.\n\nSource response: Draw your own chart in any layout; no correct universal color answers.\n\nSource completion (manual, not an app grade): {\"kind\": \"artifact_created\", \"details\": \"Listen and draw the chart, with 13 colors for the C-to-C sequence, before continuing; no verification round.\"}\n\nSource uncertainty: Starting octave is not specified.\n\nSource uncertainty: For this C-to-C assignment the transcript does not explicitly resolve written versus concert pitch on transposing instruments; do not silently import the earlier concert-pitch rule.\n\nSource uncertainty: A few minutes is guidance, not an exact timer or pass threshold.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nCreate your own offline drawing with white paper and colored art materials while listening chromatically from C through the next C: 13 tone occurrences, including both Cs, not 13 distinct pitch classes. No image, chart or color answers are generated or graded by the app. This is an introductory personal analogy, not a universal or permanent tone-to-color code. Starting octave and written-versus-concert rule for this assignment remain unspecified; no mapping is guessed.",
+      "materials": {
+        "art_supplies": [
+          "white paper",
+          "multicolored crayons, pencils or paints"
+        ],
+        "instrument": "own musical instrument",
+        "octave": null,
+        "tone_sequence": "chromatic C through C inclusive, 13 occurrences"
+      },
+      "name": "Draw a personal color chart while listening C to C",
+      "prerequisites": [],
+      "presentation": "Play individual chromatic tones slowly while exploring personal color choices.",
+      "purpose": "Free, childlike attention to subtle differences in individual tones; an introductory analogy, not a permanent visual-color code.",
+      "relationship": "introduced",
+      "response": "Draw your own chart in any layout; no correct universal color answers.",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Free, childlike attention to subtle differences in individual tones; an introductory analogy, not a permanent visual-color code.",
+      "source_audio": "David Lucas Burge - Master Class 04 - The Perfect Pitch Ear Training SuperCourse [ZJhC8WnwpKk].mp3",
+      "source_instructions": [
+        "Set aside a few minutes with your instrument, white paper and multicolored crayons, colored pencils, paints or watercolors.",
+        "Listen slowly, thoroughly and deeply to all chromatic tones from C through the next C; keep your mind free and easy.",
+        "Choose or mix a color that feels appropriate to each tone, then draw any original chart: colored notes, staff lines, rainbow or another form.",
+        "Include 13 tone occurrences/colors because C is repeated at the octave; everyone should do the assignment."
+      ],
+      "source_lesson_id": "master-class-04",
+      "source_order": 1,
+      "source_practice_group": "master-class-04-p01",
+      "source_practice_id": "master-class-04-p01",
+      "source_sha256": "d97eaa456b3cafe8e651aaf242c440f9146ec6e52f8f2be06447b6573373f380",
+      "source_windows": [
+        {
+          "description": "Gather art materials, listen chromatically and draw your personal chart.",
+          "end": 828.24,
+          "start": 704.66
+        },
+        {
+          "description": "Everyone completes C-to-C listening and thirteen color occurrences.",
+          "end": 891.87,
+          "start": 846.64
+        }
+      ],
+      "uncertainties": [
+        "Starting octave is not specified.",
+        "For this C-to-C assignment the transcript does not explicitly resolve written versus concert pitch on transposing instruments; do not silently import the earlier concert-pitch rule.",
+        "A few minutes is guidance, not an exact timer or pass threshold."
+      ]
+    },
+    "instructions": "Set aside a few minutes with your instrument, white paper and multicolored crayons, colored pencils, paints or watercolors.\n\nListen slowly, thoroughly and deeply to all chromatic tones from C through the next C; keep your mind free and easy.\n\nChoose or mix a color that feels appropriate to each tone, then draw any original chart: colored notes, staff lines, rainbow or another form.\n\nInclude 13 tone occurrences/colors because C is repeated at the octave; everyone should do the assignment.\n\nSource presentation: Play individual chromatic tones slowly while exploring personal color choices.\n\nSource response: Draw your own chart in any layout; no correct universal color answers.\n\nSource completion (manual, not an app grade): {\"kind\": \"artifact_created\", \"details\": \"Listen and draw the chart, with 13 colors for the C-to-C sequence, before continuing; no verification round.\"}\n\nSource uncertainty: Starting octave is not specified.\n\nSource uncertainty: For this C-to-C assignment the transcript does not explicitly resolve written versus concert pitch on transposing instruments; do not silently import the earlier concert-pitch rule.\n\nSource uncertainty: A few minutes is guidance, not an exact timer or pass threshold.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nCreate your own offline drawing with white paper and colored art materials while listening chromatically from C through the next C: 13 tone occurrences, including both Cs, not 13 distinct pitch classes. No image, chart or color answers are generated or graded by the app. This is an introductory personal analogy, not a universal or permanent tone-to-color code. Starting octave and written-versus-concert rule for this assignment remain unspecified; no mapping is guessed.",
+    "materials": {
+      "art_supplies": [
+        "white paper",
+        "multicolored crayons, pencils or paints"
+      ],
+      "instrument": "own musical instrument",
+      "octave": null,
+      "tone_sequence": "chromatic C through C inclusive, 13 occurrences"
+    },
+    "name": "Draw a personal color chart while listening C to C",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [],
+    "presentation": "Play individual chromatic tones slowly while exploring personal color choices.",
+    "relationship": "introduced",
+    "response": "Draw your own chart in any layout; no correct universal color answers.",
+    "skill": "Free, childlike attention to subtle differences in individual tones; an introductory analogy, not a permanent visual-color code.",
+    "sourceInfo": {
+      "purpose": "Free, childlike attention to subtle differences in individual tones; an introductory analogy, not a permanent visual-color code.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 04 - The Perfect Pitch Ear Training SuperCourse [ZJhC8WnwpKk].mp3",
+      "source_lesson_id": "master-class-04",
+      "source_windows": [
+        {
+          "description": "Gather art materials, listen chromatically and draw your personal chart.",
+          "end": 828.24,
+          "start": 704.66
+        },
+        {
+          "description": "Everyone completes C-to-C listening and thirteen color occurrences.",
+          "end": 891.87,
+          "start": 846.64
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "Set aside a few minutes with your instrument, white paper and multicolored crayons, colored pencils, paints or watercolors.",
+      "Listen slowly, thoroughly and deeply to all chromatic tones from C through the next C; keep your mind free and easy.",
+      "Choose or mix a color that feels appropriate to each tone, then draw any original chart: colored notes, staff lines, rainbow or another form.",
+      "Include 13 tone occurrences/colors because C is repeated at the octave; everyone should do the assignment."
+    ],
+    "source_order": 1,
+    "source_practice_group": "master-class-04-p01",
+    "source_sha256": "d97eaa456b3cafe8e651aaf242c440f9146ec6e52f8f2be06447b6573373f380",
+    "uncertainties": [
+      "Starting octave is not specified.",
+      "For this C-to-C assignment the transcript does not explicitly resolve written versus concert pitch on transposing instruments; do not silently import the earlier concert-pitch rule.",
+      "A few minutes is guidance, not an exact timer or pass threshold."
+    ]
+  }
+}

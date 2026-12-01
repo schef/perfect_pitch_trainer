@@ -1,0 +1,943 @@
+{
+  "description": "Phase 2 continuation: chord-color advice and shorter keyboard/guitar reference sequences; one more team tone.",
+  "id": 21,
+  "title": "Masterclass 21",
+  "schema_version": 1,
+  "entries": [
+    {
+      "section": "listen",
+      "id": 0
+    },
+    {
+      "section": "comments",
+      "id": 1
+    },
+    {
+      "section": "practices",
+      "id": 2
+    },
+    {
+      "section": "practices",
+      "id": 3
+    },
+    {
+      "section": "practices",
+      "id": 4
+    },
+    {
+      "section": "practices",
+      "id": 5
+    },
+    {
+      "section": "practices",
+      "id": 6
+    },
+    {
+      "section": "practices",
+      "id": 7
+    },
+    {
+      "section": "practices",
+      "id": 9
+    },
+    {
+      "section": "practices",
+      "id": 10
+    },
+    {
+      "section": "practices",
+      "id": 11
+    },
+    {
+      "section": "practices",
+      "id": 12
+    },
+    {
+      "section": "practices",
+      "id": 13
+    },
+    {
+      "section": "practices",
+      "id": 8
+    },
+    {
+      "section": "practices",
+      "id": 14
+    },
+    {
+      "section": "practices",
+      "id": 15
+    },
+    {
+      "section": "practices",
+      "id": 16
+    },
+    {
+      "section": "practices",
+      "id": 17
+    },
+    {
+      "section": "practices",
+      "id": 18
+    }
+  ],
+  "practices": [
+    {
+      "description": "Learn why ordinary major/minor chords belong alongside difficult partner chord analysis. Practice ordinary major/minor chord flavor with a partner alongside difficult examples. A major, G major, A minor and B minor are examples, not an exhaustive prescribed bank. Roots, voicings, inversions, register and quota are unspecified; do not replace chord-flavor identification with constituent-tone scoring. Whole days are permitted, not a mandatory schedule. Manual acknowledgement logs review/participation only, not mastery, verified accuracy, or a passed verification round. No numeric readiness threshold, duration, microphone grading or invented pitch pool is imposed.",
+      "id": 2,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-21-p01",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-21-p01",
+      "title": "Include ordinary major and minor chords",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": null,
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "chord_qualities": {
+            "Diminished seventh": [
+              0,
+              3,
+              6,
+              9
+            ],
+            "Dominant seventh": [
+              0,
+              4,
+              7,
+              10
+            ],
+            "Fourth": [
+              0,
+              5
+            ],
+            "Major": [
+              0,
+              4,
+              7
+            ],
+            "Minor": [
+              0,
+              3,
+              7
+            ]
+          },
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Choose a chord quality. Listen, imagine the chord and its individual tones, then Check to hear them separately.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Check the shortened keyboard alternation assignment. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. Open practice: quota is absent or ambiguous; no inferred numeric verification gate. Source quota wording and uncertainty remain visible above.",
+      "id": 3,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-21-p02",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-21-p02",
+      "title": "Alternate white and black singles",
+      "template": "MIXED_PATTERN",
+      "type": "pitch_naming",
+      "generation": {
+        "mixed_pattern": {
+          "midi_max": 84,
+          "midi_min": 36,
+          "pattern_steps": [
+            {
+              "label": "white",
+              "note_count": 1,
+              "pitch_classes": [
+                0,
+                2,
+                4,
+                5,
+                7,
+                9,
+                11
+              ]
+            },
+            {
+              "label": "black",
+              "note_count": 1,
+              "pitch_classes": [
+                1,
+                3,
+                6,
+                8,
+                10
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "description": "Check the spoken A/D reference formula while retaining its cycle-boundary ambiguity. Preserve the exact spoken A/D formula above. The return-to-A cycle boundary is ambiguous; no automatic looping formula or verification quota is invented. Later three-rounds-of-ten wording may cover this formula too. Manual acknowledgement logs review/participation only, not mastery, verified accuracy, or a passed verification round. No numeric readiness threshold, duration, microphone grading or invented pitch pool is imposed.",
+      "id": 4,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-21-p03",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-21-p03",
+      "title": "A- and D-string reference formula",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": null,
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_extraction",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 2,
+          "high": 72,
+          "instructions": "Listen to the reference/unknown-tone pattern, then sing or imagine its tones bottom-up and check. A/D references repeat in the stated four-pair cycle; later string work lets you choose the reference and spacing.",
+          "interaction": "pitch_extraction",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "reference_cycle": {
+            "gap": 1,
+            "notes": [
+              45,
+              50
+            ]
+          }
+        }
+      }
+    },
+    {
+      "description": "Check the melodic three-tone guitar extension and the verification wording shared with the harmonic version. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 40–88 models a typical six-string guitar window including low E40 and pitches below A45/D50/G55. This finite upper limit and six-string tuning are app defaults, not a source-prescribed instrument or fret count. A45 is an app realization of the A-string cue. Cue precedes a target group of 3 notes, sequentially; answer in presentation order. Source quota scope is unknown: Three verification rounds of ten for this A string drill; whether separate rounds for each mode is not explicit. Open app policy preserves this source assignment for manual interpretation rather than assigning separate per-mode quotas.",
+      "id": 5,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-21-p04",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-21-p04",
+      "title": "A-string reference then three tones melodically",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            45
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 88,
+          "midi_min": 40,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the harmonic three-tone guitar extension and the verification wording shared with the melodic version. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 40–88 models a typical six-string guitar window including low E40 and pitches below A45/D50/G55. This finite upper limit and six-string tuning are app defaults, not a source-prescribed instrument or fret count. A45 is an app realization of the A-string cue. Cue precedes a target group of 3 notes, simultaneously; name bottom-up. Source quota scope is unknown: Three verification rounds of ten for this A string drill; whether separate rounds for each mode is not explicit. Open app policy preserves this source assignment for manual interpretation rather than assigning separate per-mode quotas.",
+      "id": 6,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-21-p05",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-21-p05",
+      "title": "A-string reference then three tones harmonically",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "cue_midi": [
+            45
+          ],
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 88,
+          "midi_min": 40,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the next tone for non-guitar teams without assigning the guitar variant to them. Required team continuation: add C-sharp (pitch class 1), not guitar G-natural. Full inventory, trial format and completion quota are not freshly restated. Preserve manual participation without asserting mastery. Manual acknowledgement logs review/participation only, not mastery, verified accuracy, or a passed verification round. No numeric readiness threshold, duration, microphone grading or invented pitch pool is imposed.",
+      "id": 7,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-21-p06",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-21-p06",
+      "title": "Add C-sharp to team work",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": null,
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_naming",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Play the example, then tap its note names: bottom-up for a chord, in played order for a melody. Check your answer before the next example.",
+          "interaction": "pitch_naming",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Check the next tone for non-guitar teams without assigning the guitar variant to them. OPTIONAL app adaptation, excluded from class-completion gating. These five forms are convenient digital realizations, not newly source-prescribed forms; no verification quota is inferred. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11]. Cross-lesson reconstruction of the accumulated full team collection: ten previously studied pitch classes plus the audience-specific class-21 addition gives eleven, with only B-flat/A-sharp (10) still absent. Standard accumulated ten through class 18: C major plus A-flat, F-sharp and E-flat [0, 2, 3, 4, 5, 6, 7, 8, 9, 11]; add C-sharp (1). E (4) and G (7) remain learned tones, not discarded by the restricted diminished exercise. Source review: docs/FINAL_SOURCE_REVIEW.md, evidence chain and class-21 correction; raw transcript class 20 192.06–247.06 distinguishes the restricted eight-tone diminished exercise from the full scale with added tones. Class 21 395.18–401.00 adds C-sharp/G-natural; 401.08–410.20 says only one more tone remains. This cross-lesson textual reconstruction is not a freshly enumerated local inventory or audio verification; retain text_supported_audio_unverified. Five open naming forms remain OPTIONAL app choices, excluded from class-completion gating; no new verification quota, required ordering or chord-quality bank is inferred. The exact source uncertainty that the full inventory is not locally restated remains unchanged.",
+      "id": 9,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-21-p06-optional-single",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-21-p06",
+      "title": "OPTIONAL app naming — Add C-sharp to team work — single",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the next tone for non-guitar teams without assigning the guitar variant to them. OPTIONAL app adaptation, excluded from class-completion gating. These five forms are convenient digital realizations, not newly source-prescribed forms; no verification quota is inferred. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11]. Cross-lesson reconstruction of the accumulated full team collection: ten previously studied pitch classes plus the audience-specific class-21 addition gives eleven, with only B-flat/A-sharp (10) still absent. Standard accumulated ten through class 18: C major plus A-flat, F-sharp and E-flat [0, 2, 3, 4, 5, 6, 7, 8, 9, 11]; add C-sharp (1). E (4) and G (7) remain learned tones, not discarded by the restricted diminished exercise. Source review: docs/FINAL_SOURCE_REVIEW.md, evidence chain and class-21 correction; raw transcript class 20 192.06–247.06 distinguishes the restricted eight-tone diminished exercise from the full scale with added tones. Class 21 395.18–401.00 adds C-sharp/G-natural; 401.08–410.20 says only one more tone remains. This cross-lesson textual reconstruction is not a freshly enumerated local inventory or audio verification; retain text_supported_audio_unverified. Five open naming forms remain OPTIONAL app choices, excluded from class-completion gating; no new verification quota, required ordering or chord-quality bank is inferred. The exact source uncertainty that the full inventory is not locally restated remains unchanged.",
+      "id": 10,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-21-p06-optional-melodic-double",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-21-p06",
+      "title": "OPTIONAL app naming — Add C-sharp to team work — melodic-double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the next tone for non-guitar teams without assigning the guitar variant to them. OPTIONAL app adaptation, excluded from class-completion gating. These five forms are convenient digital realizations, not newly source-prescribed forms; no verification quota is inferred. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11]. Cross-lesson reconstruction of the accumulated full team collection: ten previously studied pitch classes plus the audience-specific class-21 addition gives eleven, with only B-flat/A-sharp (10) still absent. Standard accumulated ten through class 18: C major plus A-flat, F-sharp and E-flat [0, 2, 3, 4, 5, 6, 7, 8, 9, 11]; add C-sharp (1). E (4) and G (7) remain learned tones, not discarded by the restricted diminished exercise. Source review: docs/FINAL_SOURCE_REVIEW.md, evidence chain and class-21 correction; raw transcript class 20 192.06–247.06 distinguishes the restricted eight-tone diminished exercise from the full scale with added tones. Class 21 395.18–401.00 adds C-sharp/G-natural; 401.08–410.20 says only one more tone remains. This cross-lesson textual reconstruction is not a freshly enumerated local inventory or audio verification; retain text_supported_audio_unverified. Five open naming forms remain OPTIONAL app choices, excluded from class-completion gating; no new verification quota, required ordering or chord-quality bank is inferred. The exact source uncertainty that the full inventory is not locally restated remains unchanged.",
+      "id": 11,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-21-p06-optional-melodic-triple",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-21-p06",
+      "title": "OPTIONAL app naming — Add C-sharp to team work — melodic-triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the next tone for non-guitar teams without assigning the guitar variant to them. OPTIONAL app adaptation, excluded from class-completion gating. These five forms are convenient digital realizations, not newly source-prescribed forms; no verification quota is inferred. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11]. Cross-lesson reconstruction of the accumulated full team collection: ten previously studied pitch classes plus the audience-specific class-21 addition gives eleven, with only B-flat/A-sharp (10) still absent. Standard accumulated ten through class 18: C major plus A-flat, F-sharp and E-flat [0, 2, 3, 4, 5, 6, 7, 8, 9, 11]; add C-sharp (1). E (4) and G (7) remain learned tones, not discarded by the restricted diminished exercise. Source review: docs/FINAL_SOURCE_REVIEW.md, evidence chain and class-21 correction; raw transcript class 20 192.06–247.06 distinguishes the restricted eight-tone diminished exercise from the full scale with added tones. Class 21 395.18–401.00 adds C-sharp/G-natural; 401.08–410.20 says only one more tone remains. This cross-lesson textual reconstruction is not a freshly enumerated local inventory or audio verification; retain text_supported_audio_unverified. Five open naming forms remain OPTIONAL app choices, excluded from class-completion gating; no new verification quota, required ordering or chord-quality bank is inferred. The exact source uncertainty that the full inventory is not locally restated remains unchanged.",
+      "id": 12,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-21-p06-optional-harmonic-double",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-21-p06",
+      "title": "OPTIONAL app naming — Add C-sharp to team work — harmonic-double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the next tone for non-guitar teams without assigning the guitar variant to them. OPTIONAL app adaptation, excluded from class-completion gating. These five forms are convenient digital realizations, not newly source-prescribed forms; no verification quota is inferred. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11]. Cross-lesson reconstruction of the accumulated full team collection: ten previously studied pitch classes plus the audience-specific class-21 addition gives eleven, with only B-flat/A-sharp (10) still absent. Standard accumulated ten through class 18: C major plus A-flat, F-sharp and E-flat [0, 2, 3, 4, 5, 6, 7, 8, 9, 11]; add C-sharp (1). E (4) and G (7) remain learned tones, not discarded by the restricted diminished exercise. Source review: docs/FINAL_SOURCE_REVIEW.md, evidence chain and class-21 correction; raw transcript class 20 192.06–247.06 distinguishes the restricted eight-tone diminished exercise from the full scale with added tones. Class 21 395.18–401.00 adds C-sharp/G-natural; 401.08–410.20 says only one more tone remains. This cross-lesson textual reconstruction is not a freshly enumerated local inventory or audio verification; retain text_supported_audio_unverified. Five open naming forms remain OPTIONAL app choices, excluded from class-completion gating; no new verification quota, required ordering or chord-quality bank is inferred. The exact source uncertainty that the full inventory is not locally restated remains unchanged.",
+      "id": 13,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-21-p06-optional-harmonic-triple",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-21-p06",
+      "title": "OPTIONAL app naming — Add C-sharp to team work — harmonic-triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar-team tone addition as distinct from the non-guitar variant. Required team continuation: add G-natural (pitch class 7), not standard C-sharp. Full inventory, trial format and completion quota are not freshly restated. Preserve manual participation without asserting mastery. Manual acknowledgement logs review/participation only, not mastery, verified accuracy, or a passed verification round. No numeric readiness threshold, duration, microphone grading or invented pitch pool is imposed.",
+      "id": 8,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-21-p07",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-21-p07",
+      "title": "Add G-natural to team work",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": null,
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_naming",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Play the example, then tap its note names: bottom-up for a chord, in played order for a melody. Check your answer before the next example.",
+          "interaction": "pitch_naming",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar-team tone addition as distinct from the non-guitar variant. OPTIONAL app adaptation, excluded from class-completion gating. These five forms are convenient digital realizations, not newly source-prescribed forms; no verification quota is inferred. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11]. Cross-lesson reconstruction of the accumulated full team collection: ten previously studied pitch classes plus the audience-specific class-21 addition gives eleven, with only B-flat/A-sharp (10) still absent. Guitar accumulated ten through class 18: A major plus F-natural, C-natural and D-sharp [0, 1, 2, 3, 4, 5, 6, 8, 9, 11]; add G-natural (7). C-sharp (1) and E (4) remain learned tones, not discarded by the restricted diminished exercise. Source review: docs/FINAL_SOURCE_REVIEW.md, evidence chain and class-21 correction; raw transcript class 20 192.06–247.06 distinguishes the restricted eight-tone diminished exercise from the full scale with added tones. Class 21 395.18–401.00 adds C-sharp/G-natural; 401.08–410.20 says only one more tone remains. This cross-lesson textual reconstruction is not a freshly enumerated local inventory or audio verification; retain text_supported_audio_unverified. Five open naming forms remain OPTIONAL app choices, excluded from class-completion gating; no new verification quota, required ordering or chord-quality bank is inferred. The exact source uncertainty that the full inventory is not locally restated remains unchanged.",
+      "id": 14,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-21-p07-optional-single",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-21-p07",
+      "title": "OPTIONAL app naming — Add G-natural to team work — single",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar-team tone addition as distinct from the non-guitar variant. OPTIONAL app adaptation, excluded from class-completion gating. These five forms are convenient digital realizations, not newly source-prescribed forms; no verification quota is inferred. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11]. Cross-lesson reconstruction of the accumulated full team collection: ten previously studied pitch classes plus the audience-specific class-21 addition gives eleven, with only B-flat/A-sharp (10) still absent. Guitar accumulated ten through class 18: A major plus F-natural, C-natural and D-sharp [0, 1, 2, 3, 4, 5, 6, 8, 9, 11]; add G-natural (7). C-sharp (1) and E (4) remain learned tones, not discarded by the restricted diminished exercise. Source review: docs/FINAL_SOURCE_REVIEW.md, evidence chain and class-21 correction; raw transcript class 20 192.06–247.06 distinguishes the restricted eight-tone diminished exercise from the full scale with added tones. Class 21 395.18–401.00 adds C-sharp/G-natural; 401.08–410.20 says only one more tone remains. This cross-lesson textual reconstruction is not a freshly enumerated local inventory or audio verification; retain text_supported_audio_unverified. Five open naming forms remain OPTIONAL app choices, excluded from class-completion gating; no new verification quota, required ordering or chord-quality bank is inferred. The exact source uncertainty that the full inventory is not locally restated remains unchanged.",
+      "id": 15,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-21-p07-optional-melodic-double",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-21-p07",
+      "title": "OPTIONAL app naming — Add G-natural to team work — melodic-double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar-team tone addition as distinct from the non-guitar variant. OPTIONAL app adaptation, excluded from class-completion gating. These five forms are convenient digital realizations, not newly source-prescribed forms; no verification quota is inferred. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11]. Cross-lesson reconstruction of the accumulated full team collection: ten previously studied pitch classes plus the audience-specific class-21 addition gives eleven, with only B-flat/A-sharp (10) still absent. Guitar accumulated ten through class 18: A major plus F-natural, C-natural and D-sharp [0, 1, 2, 3, 4, 5, 6, 8, 9, 11]; add G-natural (7). C-sharp (1) and E (4) remain learned tones, not discarded by the restricted diminished exercise. Source review: docs/FINAL_SOURCE_REVIEW.md, evidence chain and class-21 correction; raw transcript class 20 192.06–247.06 distinguishes the restricted eight-tone diminished exercise from the full scale with added tones. Class 21 395.18–401.00 adds C-sharp/G-natural; 401.08–410.20 says only one more tone remains. This cross-lesson textual reconstruction is not a freshly enumerated local inventory or audio verification; retain text_supported_audio_unverified. Five open naming forms remain OPTIONAL app choices, excluded from class-completion gating; no new verification quota, required ordering or chord-quality bank is inferred. The exact source uncertainty that the full inventory is not locally restated remains unchanged.",
+      "id": 16,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-21-p07-optional-melodic-triple",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-21-p07",
+      "title": "OPTIONAL app naming — Add G-natural to team work — melodic-triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar-team tone addition as distinct from the non-guitar variant. OPTIONAL app adaptation, excluded from class-completion gating. These five forms are convenient digital realizations, not newly source-prescribed forms; no verification quota is inferred. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11]. Cross-lesson reconstruction of the accumulated full team collection: ten previously studied pitch classes plus the audience-specific class-21 addition gives eleven, with only B-flat/A-sharp (10) still absent. Guitar accumulated ten through class 18: A major plus F-natural, C-natural and D-sharp [0, 1, 2, 3, 4, 5, 6, 8, 9, 11]; add G-natural (7). C-sharp (1) and E (4) remain learned tones, not discarded by the restricted diminished exercise. Source review: docs/FINAL_SOURCE_REVIEW.md, evidence chain and class-21 correction; raw transcript class 20 192.06–247.06 distinguishes the restricted eight-tone diminished exercise from the full scale with added tones. Class 21 395.18–401.00 adds C-sharp/G-natural; 401.08–410.20 says only one more tone remains. This cross-lesson textual reconstruction is not a freshly enumerated local inventory or audio verification; retain text_supported_audio_unverified. Five open naming forms remain OPTIONAL app choices, excluded from class-completion gating; no new verification quota, required ordering or chord-quality bank is inferred. The exact source uncertainty that the full inventory is not locally restated remains unchanged.",
+      "id": 17,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-21-p07-optional-harmonic-double",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-21-p07",
+      "title": "OPTIONAL app naming — Add G-natural to team work — harmonic-double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar-team tone addition as distinct from the non-guitar variant. OPTIONAL app adaptation, excluded from class-completion gating. These five forms are convenient digital realizations, not newly source-prescribed forms; no verification quota is inferred. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11]. Cross-lesson reconstruction of the accumulated full team collection: ten previously studied pitch classes plus the audience-specific class-21 addition gives eleven, with only B-flat/A-sharp (10) still absent. Guitar accumulated ten through class 18: A major plus F-natural, C-natural and D-sharp [0, 1, 2, 3, 4, 5, 6, 8, 9, 11]; add G-natural (7). C-sharp (1) and E (4) remain learned tones, not discarded by the restricted diminished exercise. Source review: docs/FINAL_SOURCE_REVIEW.md, evidence chain and class-21 correction; raw transcript class 20 192.06–247.06 distinguishes the restricted eight-tone diminished exercise from the full scale with added tones. Class 21 395.18–401.00 adds C-sharp/G-natural; 401.08–410.20 says only one more tone remains. This cross-lesson textual reconstruction is not a freshly enumerated local inventory or audio verification; retain text_supported_audio_unverified. Five open naming forms remain OPTIONAL app choices, excluded from class-completion gating; no new verification quota, required ordering or chord-quality bank is inferred. The exact source uncertainty that the full inventory is not locally restated remains unchanged.",
+      "id": 18,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-21-p07-optional-harmonic-triple",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-21-p07",
+      "title": "OPTIONAL app naming — Add G-natural to team work — harmonic-triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    }
+  ],
+  "listen": [
+    {
+      "description": "Listen to the source lesson.",
+      "id": 0,
+      "link": "https://youtu.be/oWv7whaGHjQ",
+      "maxHits": 1,
+      "practice_uid": "master-class-21-player",
+      "title": "Listen to masterclass",
+      "template": "PLAYER"
+    }
+  ],
+  "comments": [
+    {
+      "description": "Source coverage and unresolved details.",
+      "id": 1,
+      "maxHits": 1,
+      "practice_uid": "master-class-21-comments",
+      "text": "7 source activities. Major/minor chord flavor is manual, with no invented exhaustive bank. White/black singles are open; no twenty-item quota is invented. The A/D formula remains manual because its cycle boundary is ambiguous. A-string three-target melodic/harmonic versions retain the stated three-rounds-of-ten quota in Info/instructions but remain open because scope is unclear. Required team continuations add C-sharp for standard teams and G-natural for guitar teams; ten OPTIONAL open naming variants use the accumulated full team inventory reconstructed across lessons: ten previously studied tones plus standard C-sharp or guitar G-natural gives eleven pitch classes [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11] for both audiences, with only B-flat/A-sharp remaining. The class-20 eight-tone diminished drill is a restricted exercise, not a replacement for the accumulated ten. Source review: docs/FINAL_SOURCE_REVIEW.md, evidence chain and class-21 correction; raw transcript class 20 192.06–247.06 distinguishes the restricted eight-tone diminished exercise from the full scale with added tones. Class 21 395.18–401.00 adds C-sharp/G-natural; 401.08–410.20 says only one more tone remains. This cross-lesson textual reconstruction is not a freshly enumerated local inventory or audio verification; retain text_supported_audio_unverified. Source status: text_supported_audio_unverified. MIDI spelling uses pitch classes: h/B means B-natural (11), b/B-flat means 10; enharmonic names are not extra tones. Keyboard assessment, finite playback registers, ordering, assistance credit and sampling policies are explicit app adaptations; no physical-instrument or vocal-accuracy grading is claimed. Optional practice never gates class completion.",
+      "title": "Coverage, source status and app adaptations",
+      "template": "COMMENTS"
+    }
+  ],
+  "settings": [],
+  "source_notes": "res://curriculum/notes/class-21.json"
+}

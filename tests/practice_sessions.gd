@@ -21,6 +21,8 @@ func run():
 	var formula_count = 0
 	for lesson in global.root.masterclasses:
 		for practice in lesson.practices:
+			if practice.get("test_fixture", false):
+				continue
 			if not practice.has("formula"):
 				continue
 			formula_count += 1

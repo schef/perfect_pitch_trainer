@@ -1,0 +1,2235 @@
+{
+  "description": "Phase 2 assignments: mixed white/black keyboard triples, guitar reference cycle, final team tone and separate diminished-seventh patterns.",
+  "id": 22,
+  "title": "Masterclass 22",
+  "schema_version": 1,
+  "entries": [
+    {
+      "section": "listen",
+      "id": 0
+    },
+    {
+      "section": "comments",
+      "id": 1
+    },
+    {
+      "section": "practices",
+      "id": 2
+    },
+    {
+      "section": "practices",
+      "id": 3
+    },
+    {
+      "section": "practices",
+      "id": 4
+    },
+    {
+      "section": "practices",
+      "id": 5
+    },
+    {
+      "section": "practices",
+      "id": 6
+    },
+    {
+      "section": "practices",
+      "id": 7
+    },
+    {
+      "section": "practices",
+      "id": 8
+    },
+    {
+      "section": "practices",
+      "id": 9
+    },
+    {
+      "section": "practices",
+      "id": 10
+    },
+    {
+      "section": "practices",
+      "id": 11
+    },
+    {
+      "section": "practices",
+      "id": 12
+    },
+    {
+      "section": "practices",
+      "id": 13
+    },
+    {
+      "section": "practices",
+      "id": 14
+    },
+    {
+      "section": "practices",
+      "id": 15
+    },
+    {
+      "section": "practices",
+      "id": 16
+    },
+    {
+      "section": "practices",
+      "id": 17
+    },
+    {
+      "section": "practices",
+      "id": 18
+    },
+    {
+      "section": "practices",
+      "id": 19
+    },
+    {
+      "section": "practices",
+      "id": 20
+    },
+    {
+      "section": "practices",
+      "id": 21
+    },
+    {
+      "section": "practices",
+      "id": 22
+    },
+    {
+      "section": "practices",
+      "id": 23
+    },
+    {
+      "section": "practices",
+      "id": 24
+    },
+    {
+      "section": "practices",
+      "id": 25
+    },
+    {
+      "section": "practices",
+      "id": 26
+    },
+    {
+      "section": "practices",
+      "id": 27
+    },
+    {
+      "section": "practices",
+      "id": 28
+    },
+    {
+      "section": "practices",
+      "id": 29
+    },
+    {
+      "section": "practices",
+      "id": 30
+    },
+    {
+      "section": "practices",
+      "id": 31
+    },
+    {
+      "section": "practices",
+      "id": 32
+    },
+    {
+      "section": "practices",
+      "id": 33
+    },
+    {
+      "section": "practices",
+      "id": 34
+    },
+    {
+      "section": "practices",
+      "id": 35
+    },
+    {
+      "section": "practices",
+      "id": 36
+    },
+    {
+      "section": "practices",
+      "id": 37
+    },
+    {
+      "section": "practices",
+      "id": 38
+    },
+    {
+      "section": "practices",
+      "id": 39
+    },
+    {
+      "section": "practices",
+      "id": 40
+    },
+    {
+      "section": "practices",
+      "id": 41
+    },
+    {
+      "section": "practices",
+      "id": 42
+    },
+    {
+      "section": "practices",
+      "id": 43
+    },
+    {
+      "section": "practices",
+      "id": 44
+    },
+    {
+      "section": "practices",
+      "id": 45
+    },
+    {
+      "section": "practices",
+      "id": 46
+    },
+    {
+      "section": "practices",
+      "id": 47
+    },
+    {
+      "section": "practices",
+      "id": 48
+    }
+  ],
+  "practices": [
+    {
+      "description": "Play 2 white tones and 1 black tones together. Use any keyboard location; reach out blindly rather than choosing only familiar consonances.",
+      "excluded_from_mastery": false,
+      "id": 2,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": false,
+      "practice_uid": "master-class-22-p01",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p01",
+      "title": "Two white tones with one black tone",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "black_count": 1,
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "color_mix",
+          "white_count": 2
+        }
+      }
+    },
+    {
+      "description": "Play 1 white tones and 2 black tones together. Use any keyboard location; reach out blindly rather than choosing only familiar consonances.",
+      "excluded_from_mastery": false,
+      "id": 3,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": false,
+      "practice_uid": "master-class-22-p02",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p02",
+      "title": "Two black tones with one white tone",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "black_count": 2,
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "color_mix",
+          "white_count": 1
+        }
+      }
+    },
+    {
+      "description": "A string, any tone, any tone; D string, any tone, any tone; G string, any tone, any tone; return to A string and repeat.",
+      "excluded_from_mastery": false,
+      "id": 4,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": false,
+      "practice_uid": "master-class-22-p03",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p03",
+      "title": "A-, D-, G-string reference cycle",
+      "template": "REFERENCE_PATTERN",
+      "type": "pitch_naming",
+      "generation": {
+        "reference_pattern": {
+          "cue_blocks": [
+            {
+              "label": "A",
+              "midi": 45
+            },
+            {
+              "label": "D",
+              "midi": 50
+            },
+            {
+              "label": "G",
+              "midi": 55
+            }
+          ],
+          "cue_once_per_block": true,
+          "extra_target": false,
+          "midi_max": 84,
+          "midi_min": 36,
+          "mode": "extra_targets",
+          "targets_per_cue": 2
+        }
+      }
+    },
+    {
+      "description": "Add B-flat. Practice single tones, double tones, and triple tones. With your partner, add B-flat (other teams) or A-sharp (guitar teams) to the inherited team inventory; practice singles, doubles and triples with all twelve pitch classes. The final addition completes the union of the three diminished-seventh sets, not a four-note-only bank.",
+      "excluded_from_mastery": false,
+      "id": 5,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "optional": false,
+      "practice_uid": "master-class-22-p04",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-22-p04",
+      "title": "Add final team tone B-flat",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": null,
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_naming",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Play the example, then tap its note names: bottom-up for a chord, in played order for a melody. Check your answer before the next example.",
+          "interaction": "pitch_naming",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Add A-sharp. Practice single tones, double tones, and triple tones. With your partner, add B-flat (other teams) or A-sharp (guitar teams) to the inherited team inventory; practice singles, doubles and triples with all twelve pitch classes. The final addition completes the union of the three diminished-seventh sets, not a four-note-only bank.",
+      "excluded_from_mastery": false,
+      "id": 6,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "optional": false,
+      "practice_uid": "master-class-22-p05",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-22-p05",
+      "title": "Add final team tone A-sharp",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": null,
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_naming",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Play the example, then tap its note names: bottom-up for a chord, in played order for a melody. Check your answer before the next example.",
+          "interaction": "pitch_naming",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two. Work on all three diminished-seventh collections separately, never as a combined pool: D/F/A-flat/B [2,5,8,11]; C/E-flat/F-sharp/A [0,3,6,9]; C-sharp/E/G/B-flat [1,4,7,10]. Guitar wording uses G-sharp, D-sharp and A-sharp where applicable, with the same MIDI pools. Self-assess readiness; no fixed rounds or success quota.",
+      "excluded_from_mastery": false,
+      "id": 7,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "optional": false,
+      "practice_uid": "master-class-22-p06",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-22-p06",
+      "title": "New diminished-seventh set and separate review",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "self_assessed",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_naming",
+      "generation": {
+        "phone": {
+          "collections": [
+            [
+              0,
+              3,
+              6,
+              9
+            ],
+            [
+              2,
+              5,
+              8,
+              11
+            ],
+            [
+              1,
+              4,
+              7,
+              10
+            ]
+          ],
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Play the example, then tap its note names: bottom-up for a chord, in played order for a melody. Check your answer before the next example.",
+          "interaction": "pitch_naming",
+          "low": 48,
+          "pool": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two. Work on all three diminished-seventh collections separately, never as a combined pool: D/F/A-flat/B [2,5,8,11]; C/E-flat/F-sharp/A [0,3,6,9]; C-sharp/E/G/B-flat [1,4,7,10]. Guitar wording uses G-sharp, D-sharp and A-sharp where applicable, with the same MIDI pools. Self-assess readiness; no fixed rounds or success quota.",
+      "excluded_from_mastery": false,
+      "id": 8,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "optional": false,
+      "practice_uid": "master-class-22-p07",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-22-p07",
+      "title": "New diminished-seventh set and separate review",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "self_assessed",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_naming",
+      "generation": {
+        "phone": {
+          "collections": [
+            [
+              0,
+              3,
+              6,
+              9
+            ],
+            [
+              2,
+              5,
+              8,
+              11
+            ],
+            [
+              1,
+              4,
+              7,
+              10
+            ]
+          ],
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Play the example, then tap its note names: bottom-up for a chord, in played order for a melody. Check your answer before the next example.",
+          "interaction": "pitch_naming",
+          "low": 48,
+          "pool": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add B-flat. Practice single tones, double tones, and triple tones.",
+      "excluded_from_mastery": true,
+      "id": 9,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p04--single",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p04",
+      "title": "Optional — other teams / B-flat — full chromatic single",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add B-flat. Practice single tones, double tones, and triple tones.",
+      "excluded_from_mastery": true,
+      "id": 10,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p04--double_melodic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p04",
+      "title": "Optional — other teams / B-flat — full chromatic double melodic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add B-flat. Practice single tones, double tones, and triple tones.",
+      "excluded_from_mastery": true,
+      "id": 11,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p04--double_harmonic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p04",
+      "title": "Optional — other teams / B-flat — full chromatic double harmonic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add B-flat. Practice single tones, double tones, and triple tones.",
+      "excluded_from_mastery": true,
+      "id": 12,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p04--triple_melodic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p04",
+      "title": "Optional — other teams / B-flat — full chromatic triple melodic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add B-flat. Practice single tones, double tones, and triple tones.",
+      "excluded_from_mastery": true,
+      "id": 13,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p04--triple_harmonic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p04",
+      "title": "Optional — other teams / B-flat — full chromatic triple harmonic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add A-sharp. Practice single tones, double tones, and triple tones.",
+      "excluded_from_mastery": true,
+      "id": 14,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p05--single",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p05",
+      "title": "Optional — guitar teams / A-sharp — full chromatic single",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add A-sharp. Practice single tones, double tones, and triple tones.",
+      "excluded_from_mastery": true,
+      "id": 15,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p05--double_melodic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p05",
+      "title": "Optional — guitar teams / A-sharp — full chromatic double melodic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add A-sharp. Practice single tones, double tones, and triple tones.",
+      "excluded_from_mastery": true,
+      "id": 16,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p05--double_harmonic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p05",
+      "title": "Optional — guitar teams / A-sharp — full chromatic double harmonic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add A-sharp. Practice single tones, double tones, and triple tones.",
+      "excluded_from_mastery": true,
+      "id": 17,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p05--triple_melodic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p05",
+      "title": "Optional — guitar teams / A-sharp — full chromatic triple melodic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add A-sharp. Practice single tones, double tones, and triple tones.",
+      "excluded_from_mastery": true,
+      "id": 18,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p05--triple_harmonic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p05",
+      "title": "Optional — guitar teams / A-sharp — full chromatic triple harmonic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 19,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p06--set1_single",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p06",
+      "title": "Optional — other teams — separate diminished set 1 — single",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 20,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p06--set1_double_melodic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p06",
+      "title": "Optional — other teams — separate diminished set 1 — double melodic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 21,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p06--set1_double_harmonic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p06",
+      "title": "Optional — other teams — separate diminished set 1 — double harmonic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 22,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p06--set1_triple_melodic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p06",
+      "title": "Optional — other teams — separate diminished set 1 — triple melodic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 23,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p06--set1_triple_harmonic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p06",
+      "title": "Optional — other teams — separate diminished set 1 — triple harmonic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 24,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p06--set2_single",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p06",
+      "title": "Optional — other teams — separate diminished set 2 — single",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 25,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p06--set2_double_melodic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p06",
+      "title": "Optional — other teams — separate diminished set 2 — double melodic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 26,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p06--set2_double_harmonic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p06",
+      "title": "Optional — other teams — separate diminished set 2 — double harmonic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 27,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p06--set2_triple_melodic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p06",
+      "title": "Optional — other teams — separate diminished set 2 — triple melodic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 28,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p06--set2_triple_harmonic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p06",
+      "title": "Optional — other teams — separate diminished set 2 — triple harmonic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 29,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p06--set3_single",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p06",
+      "title": "Optional — other teams — separate diminished set 3 — single",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 30,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p06--set3_double_melodic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p06",
+      "title": "Optional — other teams — separate diminished set 3 — double melodic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 31,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p06--set3_double_harmonic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p06",
+      "title": "Optional — other teams — separate diminished set 3 — double harmonic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 32,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p06--set3_triple_melodic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p06",
+      "title": "Optional — other teams — separate diminished set 3 — triple melodic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 33,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p06--set3_triple_harmonic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p06",
+      "title": "Optional — other teams — separate diminished set 3 — triple harmonic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 34,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p07--set1_single",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p07",
+      "title": "Optional — guitar teams — separate diminished set 1 — single",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 35,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p07--set1_double_melodic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p07",
+      "title": "Optional — guitar teams — separate diminished set 1 — double melodic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 36,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p07--set1_double_harmonic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p07",
+      "title": "Optional — guitar teams — separate diminished set 1 — double harmonic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 37,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p07--set1_triple_melodic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p07",
+      "title": "Optional — guitar teams — separate diminished set 1 — triple melodic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 38,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p07--set1_triple_harmonic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p07",
+      "title": "Optional — guitar teams — separate diminished set 1 — triple harmonic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            2,
+            5,
+            8,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 39,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p07--set2_single",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p07",
+      "title": "Optional — guitar teams — separate diminished set 2 — single",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 40,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p07--set2_double_melodic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p07",
+      "title": "Optional — guitar teams — separate diminished set 2 — double melodic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 41,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p07--set2_double_harmonic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p07",
+      "title": "Optional — guitar teams — separate diminished set 2 — double harmonic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 42,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p07--set2_triple_melodic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p07",
+      "title": "Optional — guitar teams — separate diminished set 2 — triple melodic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 43,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p07--set2_triple_harmonic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p07",
+      "title": "Optional — guitar teams — separate diminished set 2 — triple harmonic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 44,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p07--set3_single",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p07",
+      "title": "Optional — guitar teams — separate diminished set 3 — single",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 45,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p07--set3_double_melodic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p07",
+      "title": "Optional — guitar teams — separate diminished set 3 — double melodic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 46,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p07--set3_double_harmonic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p07",
+      "title": "Optional — guitar teams — separate diminished set 3 — double harmonic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 47,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p07--set3_triple_melodic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p07",
+      "title": "Optional — guitar teams — separate diminished set 3 — triple melodic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Optional app naming adaptation; excluded from mastery. Add the new diminished-seventh chord. Practice each of the three diminished-seventh drills separately again, including the earlier two.",
+      "excluded_from_mastery": true,
+      "id": 48,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-22-p07--set3_triple_harmonic",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-22-p07",
+      "title": "Optional — guitar teams — separate diminished set 3 — triple harmonic",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    }
+  ],
+  "listen": [
+    {
+      "description": "Original source recording.",
+      "id": 0,
+      "link": "https://www.youtube.com/watch?v=lZs7kFm74sA",
+      "maxHits": 1,
+      "practice_uid": "master-class-22--player",
+      "title": "Listen to masterclass",
+      "template": "PLAYER"
+    }
+  ],
+  "comments": [
+    {
+      "description": "Source and adaptation notes.",
+      "id": 1,
+      "maxHits": 1,
+      "practice_uid": "master-class-22--comments",
+      "text": "Source review: text_supported_audio_unverified. Source instructions and app adaptations are separated in Practice info / source. Optional practices are excluded from mastery. Manual logs do not establish correctness. See docs/CLASSES_22_24.md.",
+      "title": "Comments",
+      "template": "COMMENTS"
+    }
+  ],
+  "settings": [],
+  "source_notes": "res://curriculum/notes/class-22.json"
+}

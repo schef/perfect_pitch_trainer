@@ -1,0 +1,134 @@
+{
+  "carry_forward": [
+    {
+      "evidence": [
+        {
+          "end": 366.22,
+          "quote": " find. Now, at first, you may find when you're first starting your color hearing technique",
+          "segment_id": 69,
+          "start": 360.1
+        },
+        {
+          "end": 373.9,
+          "quote": " exercises that you can hear the initial colors, the twang and the mellow, you hear them. But",
+          "segment_id": 70,
+          "start": 366.22
+        },
+        {
+          "end": 381.04,
+          "quote": " what we have to do is we have to get deeper and be able to sort out these colors. In the",
+          "segment_id": 71,
+          "start": 373.9
+        },
+        {
+          "end": 389.42,
+          "quote": " beginning days, the ear just hears them superficially, and then gradually we do more and more practicing",
+          "segment_id": 72,
+          "start": 381.04
+        },
+        {
+          "end": 396.68,
+          "quote": " of the color hearing technique exercises and what was a very abstract perception the ear starts to sort out.",
+          "segment_id": 73,
+          "start": 389.42
+        },
+        {
+          "end": 409.16,
+          "quote": " But gradually when we just do the exercises the ear starts to be more and more familiar with what these colors are.",
+          "segment_id": 75,
+          "start": 401.12
+        }
+      ],
+      "instruction": "Color-hearing familiarity is described as developing gradually through the exercises; this is general encouragement, not a new assigned drill sequence."
+    }
+  ],
+  "description": "Commentary on awareness and the whole musician; no new color-hearing drill, tone collection, or verification assignment.",
+  "id": 15,
+  "open_questions": [
+    "The lecture makes broad claims about recreational drugs, brain/circuit damage, recovery and perfect-pitch eligibility. These are attributed instructor claims, not established medical facts or practice instructions.",
+    "No specific drug, dose, recovery interval, lifestyle schedule or scored awareness measure is established. Do not create abstinence/recovery trainer drills.",
+    "No new keyboard, guitar, team or meditation assignment is given; earlier drill sets are not automatically reissued."
+  ],
+  "review_status": "text_supported_audio_unverified",
+  "source_audio": "David Lucas Burge - Master Class 15 - The Perfect Pitch Ear Training SuperCourse Unlisted [sxJDC_P1TQE].mp3",
+  "source_lesson_id": "master-class-15",
+  "source_sha256": "871edce1a80858b31abaf8462969991aa1d1717b74ba9227a1b2558c11c63610",
+  "title": "Masterclass 15",
+  "schema_version": 1,
+  "entries": [
+    {
+      "section": "listen",
+      "id": 0
+    },
+    {
+      "section": "comments",
+      "id": 1
+    },
+    {
+      "section": "practices",
+      "id": 2
+    }
+  ],
+  "practices": [
+    {
+      "description": "Find the practical readiness guidance, separately from the lecture's medical and drug-related claims. App adaptation: manual acknowledgement records only review/practice of this guidance, not a scored response, passed verification round, health assessment or proof of pitch mastery. Readiness guidance only: be rested and alert for ordinary practice. No medical test, drug mechanism, recovery interval, lifestyle schedule or eligibility criterion is inferred, and no earlier drill set is automatically reissued.",
+      "id": 2,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-15-p01",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-15-p01",
+      "title": "Be rested and alert for practice",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "ongoing",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Check that you feel rested and alert. Try a gentle listen–imagine–check warm-up, or stop and return later. No health regimen or accuracy quota is imposed.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            0,
+            2
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    }
+  ],
+  "listen": [
+    {
+      "description": "Source audio player; source text is supported but audio remains independently unverified.",
+      "id": 0,
+      "link": "https://www.youtube.com/watch?v=sxJDC_P1TQE",
+      "maxHits": 1,
+      "title": "Listen to masterclass",
+      "template": "PLAYER"
+    }
+  ],
+  "comments": [
+    {
+      "description": "Source mapping and app adaptations.",
+      "id": 1,
+      "maxHits": 1,
+      "text": "One source guidance activity plus player/comments (3 entries). This class introduces no new drill, tone collection or verification assignment, and does not automatically reissue earlier drills. Readiness is manual guidance, not a health or alertness test. General whole-musician advice is not a prescribed lifestyle regimen. The lecture’s medical/drug/recovery/eligibility statements are attributed instructor claims, not established medical facts; no abstinence, recovery timer, health score or perfect-pitch eligibility gate is implemented. Source review remains text_supported_audio_unverified.",
+      "title": "Comment",
+      "template": "COMMENTS"
+    }
+  ],
+  "settings": [],
+  "source_notes": "res://curriculum/notes/class-15.json"
+}

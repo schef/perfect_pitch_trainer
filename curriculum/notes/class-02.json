@@ -1,0 +1,217 @@
+{
+  "2": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "Use your own familiar live instrument for concert F-sharp/E-flat listening. The source explicitly gives B-flat trumpet written G-sharp/F as an example; this entry preserves that example but does not derive a transposition table or guess any other instrument mapping or register. Descriptive qualities are instructor listening hints, not graded universal sensations."
+    ],
+    "audience": [
+      "all musicians"
+    ],
+    "completion": {
+      "details": "Have a listen, then continue the master class. The closing reminder suggests a break and continuing fresh tomorrow; no count or accuracy threshold.",
+      "kind": "exploratory_assignment"
+    },
+    "correction": null,
+    "evidence": [
+      {
+        "end": 1269.32,
+        "quote": "this top tone, this F sharp, has a kind of a twangy feeling to it.",
+        "segment_id": 260,
+        "start": 1261.02
+      },
+      {
+        "end": 1279.12,
+        "quote": "this E flat, this bottom tone, has a softer, more mellow sound to it.",
+        "segment_id": 261,
+        "start": 1271.46
+      },
+      {
+        "end": 1455.92,
+        "quote": "What I'd like you to do is go to your own instrument right now and have a listen.",
+        "segment_id": 305,
+        "start": 1450.42
+      },
+      {
+        "end": 1464.28,
+        "quote": "we have to use concert pitches of these tones.",
+        "segment_id": 307,
+        "start": 1458.82
+      },
+      {
+        "end": 1472.6,
+        "quote": "the tones you're going to be listening for are G-sharp and F on your trumpet.",
+        "segment_id": 309,
+        "start": 1467.64
+      },
+      {
+        "end": 1484.18,
+        "quote": "So we'll break now, and when you've had a listen, we'll continue with our master class.",
+        "segment_id": 313,
+        "start": 1480.5
+      },
+      {
+        "end": 1495.91,
+        "quote": "take a break and continue fresh tomorrow.",
+        "segment_id": 314,
+        "start": 1484.18
+      }
+    ],
+    "implementation_decisions": [
+      "Keep this non-scored and live-instrument-oriented; a synthesized comparison would be an explicit digital adaptation, not verified source audio."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "Use your own familiar live instrument for concert F-sharp/E-flat listening. The source explicitly gives B-flat trumpet written G-sharp/F as an example; this entry preserves that example but does not derive a transposition table or guess any other instrument mapping or register. Descriptive qualities are instructor listening hints, not graded universal sensations."
+      ],
+      "audience": [
+        "all musicians"
+      ],
+      "completion": {
+        "details": "Have a listen, then continue the master class. The closing reminder suggests a break and continuing fresh tomorrow; no count or accuracy threshold.",
+        "kind": "exploratory_assignment"
+      },
+      "correction": null,
+      "evidence": [
+        {
+          "end": 1269.32,
+          "quote": "this top tone, this F sharp, has a kind of a twangy feeling to it.",
+          "segment_id": 260,
+          "start": 1261.02
+        },
+        {
+          "end": 1279.12,
+          "quote": "this E flat, this bottom tone, has a softer, more mellow sound to it.",
+          "segment_id": 261,
+          "start": 1271.46
+        },
+        {
+          "end": 1455.92,
+          "quote": "What I'd like you to do is go to your own instrument right now and have a listen.",
+          "segment_id": 305,
+          "start": 1450.42
+        },
+        {
+          "end": 1464.28,
+          "quote": "we have to use concert pitches of these tones.",
+          "segment_id": 307,
+          "start": 1458.82
+        },
+        {
+          "end": 1472.6,
+          "quote": "the tones you're going to be listening for are G-sharp and F on your trumpet.",
+          "segment_id": 309,
+          "start": 1467.64
+        },
+        {
+          "end": 1484.18,
+          "quote": "So we'll break now, and when you've had a listen, we'll continue with our master class.",
+          "segment_id": 313,
+          "start": 1480.5
+        },
+        {
+          "end": 1495.91,
+          "quote": "take a break and continue fresh tomorrow.",
+          "segment_id": 314,
+          "start": 1484.18
+        }
+      ],
+      "id": "master-class-02-p01",
+      "implementation_decisions": [
+        "Keep this non-scored and live-instrument-oriented; a synthesized comparison would be an explicit digital adaptation, not verified source audio."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "Go to your own live instrument and listen to concert F-sharp and E-flat; the speaker describes F-sharp as vibrant/twangy and E-flat as softer/mellow.\n\nUse these adjectives as hints, not visual-color associations or a demand for a concrete sensation.\n\nTransposing instrumentalists use the written notes producing those concert pitches; a B-flat trumpet uses written G-sharp and F.\n\nSource presentation: Self-play and listen; the recorded examples illustrate the comparison but are not a required recognition test.\n\nSource response: Attend to each tone's subtle quality; no named or sung answer is required.\n\nSource completion (manual, not an app grade): {\"kind\": \"exploratory_assignment\", \"details\": \"Have a listen, then continue the master class. The closing reminder suggests a break and continuing fresh tomorrow; no count or accuracy threshold.\"}\n\nSource uncertainty: Exact registers, duration, repetitions, ordering and pass criterion are not specified.\n\nSource uncertainty: The text identifies intended notes; their actual recorded performance has not been checked.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nUse your own familiar live instrument for concert F-sharp/E-flat listening. The source explicitly gives B-flat trumpet written G-sharp/F as an example; this entry preserves that example but does not derive a transposition table or guess any other instrument mapping or register. Descriptive qualities are instructor listening hints, not graded universal sensations.",
+      "materials": {
+        "instrument": "own familiar live instrument",
+        "octave": null,
+        "pitch_targets": [
+          "concert F-sharp",
+          "concert E-flat"
+        ]
+      },
+      "name": "Listen for F-sharp and E-flat pitch qualities on your own instrument",
+      "prerequisites": [],
+      "presentation": "Self-play and listen; the recorded examples illustrate the comparison but are not a required recognition test.",
+      "purpose": "Explore intrinsic pitch qualities rather than merely higher/lower relationships or instrumental timbre.",
+      "relationship": "introduced",
+      "response": "Attend to each tone's subtle quality; no named or sung answer is required.",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Explore intrinsic pitch qualities rather than merely higher/lower relationships or instrumental timbre.",
+      "source_audio": "David Lucas Burge - Master Class 02 - The Perfect Pitch Ear Training SuperCourse [l4CBhHD2kOM].mp3",
+      "source_instructions": [
+        "Go to your own live instrument and listen to concert F-sharp and E-flat; the speaker describes F-sharp as vibrant/twangy and E-flat as softer/mellow.",
+        "Use these adjectives as hints, not visual-color associations or a demand for a concrete sensation.",
+        "Transposing instrumentalists use the written notes producing those concert pitches; a B-flat trumpet uses written G-sharp and F."
+      ],
+      "source_lesson_id": "master-class-02",
+      "source_order": 1,
+      "source_practice_group": "master-class-02-p01",
+      "source_practice_id": "master-class-02-p01",
+      "source_sha256": "5da170ff73e0bf880d0b58f7c8e0f62b6c3480ed5a8e3460f99420340ccd2f48",
+      "source_windows": [
+        {
+          "description": "Listen for F-sharp/E-flat qualities and use your familiar live instrument.",
+          "end": 1361.56,
+          "start": 1222.78
+        },
+        {
+          "description": "Live listening assignment, concert-pitch transposition and break guidance.",
+          "end": 1495.91,
+          "start": 1450.42
+        }
+      ],
+      "uncertainties": [
+        "Exact registers, duration, repetitions, ordering and pass criterion are not specified.",
+        "The text identifies intended notes; their actual recorded performance has not been checked."
+      ]
+    },
+    "instructions": "Go to your own live instrument and listen to concert F-sharp and E-flat; the speaker describes F-sharp as vibrant/twangy and E-flat as softer/mellow.\n\nUse these adjectives as hints, not visual-color associations or a demand for a concrete sensation.\n\nTransposing instrumentalists use the written notes producing those concert pitches; a B-flat trumpet uses written G-sharp and F.\n\nSource presentation: Self-play and listen; the recorded examples illustrate the comparison but are not a required recognition test.\n\nSource response: Attend to each tone's subtle quality; no named or sung answer is required.\n\nSource completion (manual, not an app grade): {\"kind\": \"exploratory_assignment\", \"details\": \"Have a listen, then continue the master class. The closing reminder suggests a break and continuing fresh tomorrow; no count or accuracy threshold.\"}\n\nSource uncertainty: Exact registers, duration, repetitions, ordering and pass criterion are not specified.\n\nSource uncertainty: The text identifies intended notes; their actual recorded performance has not been checked.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nUse your own familiar live instrument for concert F-sharp/E-flat listening. The source explicitly gives B-flat trumpet written G-sharp/F as an example; this entry preserves that example but does not derive a transposition table or guess any other instrument mapping or register. Descriptive qualities are instructor listening hints, not graded universal sensations.",
+    "materials": {
+      "instrument": "own familiar live instrument",
+      "octave": null,
+      "pitch_targets": [
+        "concert F-sharp",
+        "concert E-flat"
+      ]
+    },
+    "name": "Listen for F-sharp and E-flat pitch qualities on your own instrument",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [],
+    "presentation": "Self-play and listen; the recorded examples illustrate the comparison but are not a required recognition test.",
+    "relationship": "introduced",
+    "response": "Attend to each tone's subtle quality; no named or sung answer is required.",
+    "skill": "Explore intrinsic pitch qualities rather than merely higher/lower relationships or instrumental timbre.",
+    "sourceInfo": {
+      "purpose": "Explore intrinsic pitch qualities rather than merely higher/lower relationships or instrumental timbre.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 02 - The Perfect Pitch Ear Training SuperCourse [l4CBhHD2kOM].mp3",
+      "source_lesson_id": "master-class-02",
+      "source_windows": [
+        {
+          "description": "Listen for F-sharp/E-flat qualities and use your familiar live instrument.",
+          "end": 1361.56,
+          "start": 1222.78
+        },
+        {
+          "description": "Live listening assignment, concert-pitch transposition and break guidance.",
+          "end": 1495.91,
+          "start": 1450.42
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "Go to your own live instrument and listen to concert F-sharp and E-flat; the speaker describes F-sharp as vibrant/twangy and E-flat as softer/mellow.",
+      "Use these adjectives as hints, not visual-color associations or a demand for a concrete sensation.",
+      "Transposing instrumentalists use the written notes producing those concert pitches; a B-flat trumpet uses written G-sharp and F."
+    ],
+    "source_order": 1,
+    "source_practice_group": "master-class-02-p01",
+    "source_sha256": "5da170ff73e0bf880d0b58f7c8e0f62b6c3480ed5a8e3460f99420340ccd2f48",
+    "uncertainties": [
+      "Exact registers, duration, repetitions, ordering and pass criterion are not specified.",
+      "The text identifies intended notes; their actual recorded performance has not been checked."
+    ]
+  }
+}

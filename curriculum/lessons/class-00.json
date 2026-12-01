@@ -1,0 +1,139 @@
+{
+  "description": "This masterclass is for testing only. It does not exists in DLB colection.",
+  "id": 0,
+  "title": "Tests",
+  "schema_version": 1,
+  "entries": [
+    {
+      "section": "listen",
+      "id": 0
+    },
+    {
+      "section": "comments",
+      "id": 1
+    },
+    {
+      "section": "practices",
+      "id": 2
+    },
+    {
+      "section": "practices",
+      "id": 3
+    },
+    {
+      "section": "practices",
+      "id": 4
+    }
+  ],
+  "practices": [
+    {
+      "description": "Example meditation. This practice will give you a tone to sing. Check if you got it right.",
+      "id": 2,
+      "maxHits": 20,
+      "title": "Meditation",
+      "template": "MEDITATION",
+      "type": "meditation",
+      "generation": {
+        "example_rule": {
+          "formula": {
+            "midi_max": 64,
+            "midi_min": 60,
+            "note_count": 1,
+            "pitch_classes": [
+              0,
+              2,
+              4
+            ],
+            "presentation": "simultaneous",
+            "response": "recall",
+            "selection": "single"
+          }
+        }
+      }
+    },
+    {
+      "description": "Example pitch identify drill. This practice will play 2 white tones separated by 1. You should sing the lower one.",
+      "id": 3,
+      "maxHits": 20,
+      "title": "Pitch identify drill",
+      "template": "PITCH_IDENTIFY_DRILL",
+      "type": "pitch_extraction",
+      "generation": {
+        "example_rule": {
+          "answer_limit": 1,
+          "formula": {
+            "midi_max": 76,
+            "midi_min": 60,
+            "note_count": 2,
+            "pitch_classes": [
+              0,
+              2,
+              4,
+              5,
+              7,
+              9,
+              11
+            ],
+            "presentation": "simultaneous",
+            "response": "sing",
+            "selection": "white_third"
+          }
+        }
+      }
+    },
+    {
+      "description": "Example pitch naming drill. This practice will play a C major chord and than a black tone. You should name the black tone.",
+      "id": 4,
+      "maxHits": 20,
+      "title": "Pitch naming drill",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "example_rule": {
+          "formula": {
+            "cue_midi": [
+              60,
+              64,
+              67
+            ],
+            "midi_max": 70,
+            "midi_min": 60,
+            "note_count": 1,
+            "pitch_classes": [
+              1,
+              3,
+              6,
+              8,
+              10
+            ],
+            "presentation": "simultaneous",
+            "response": "name",
+            "selection": "single"
+          }
+        }
+      }
+    }
+  ],
+  "listen": [
+    {
+      "description": "Audio book player. Here you will listen to David Lucas Burge audio book.",
+      "id": 0,
+      "link": "https://youtu.be/l4CBhHD2kOM",
+      "maxHits": 1,
+      "title": "Listen to masterclass",
+      "template": "PLAYER"
+    }
+  ],
+  "comments": [
+    {
+      "description": "Comments on the masterclass.",
+      "id": 1,
+      "maxHits": 1,
+      "text": "In this section i will put my comments on the audio masterclass. I hope this will help you grasp everything together and better organize yourself. More comments to come.\n[b]bold[i]bold italic[/i][/b][i]italic[/i]\n[u]Underline[/u]\n[s]Strike[/s]\n[code]print(\"test\")[/code]",
+      "title": "Comment",
+      "template": "COMMENTS"
+    }
+  ],
+  "settings": [],
+  "source_notes": "res://curriculum/notes/class-00.json"
+}

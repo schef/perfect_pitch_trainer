@@ -1,0 +1,1196 @@
+{
+  "2": {
+    "completion": {
+      "details": "One round of 20 consecutive correct, error resets count.",
+      "kind": "verification_round"
+    },
+    "correction": "Pause, play/listen to the actual and wrongly named tones, optionally compare to C; restart consecutive count on error under class-06 convention.",
+    "implementation_decisions": [
+      "Do not use all twelve pitch classes or require absolute recognition without relative pitch.",
+      "The local 'anywhere' wording should not be silently replaced by an exact register inherited from earlier approximate advice."
+    ],
+    "info": {
+      "completion": {
+        "details": "One round of 20 consecutive correct, error resets count.",
+        "kind": "verification_round"
+      },
+      "correction": "Pause, play/listen to the actual and wrongly named tones, optionally compare to C; restart consecutive count on error under class-06 convention.",
+      "implementation_decisions": [
+        "Do not use all twelve pitch classes or require absolute recognition without relative pitch.",
+        "The local 'anywhere' wording should not be silently replaced by an exact register inherited from earlier approximate advice."
+      ],
+      "purpose": "Name heard white-key pitches while attending to their sound; relative pitch is allowed.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 07 - The Perfect Pitch Ear Training SuperCourse [ndN0EsreAqw].mp3",
+      "source_instructions": [
+        "Without looking, reach out and play any white tone anywhere on the keyboard, then name it.",
+        "C-major relative-pitch identification is explicitly acceptable; even if you know instantly, listen slowly with interest before naming.",
+        "On a wrong name, compare the actual tone with the tone you thought it was; C can be used as a reference.",
+        "Pass one verification round of 20 correct in a row."
+      ],
+      "source_lesson_id": "master-class-07",
+      "source_windows": [
+        {
+          "description": "Solo keyboard white-key naming without looking; relative pitch allowed, listen slowly.",
+          "end": 649.98,
+          "start": 508.74
+        },
+        {
+          "description": "Compare wrong/right tones and pass twenty-consecutive verification.",
+          "end": 742.82,
+          "start": 670.06
+        }
+      ],
+      "uncertainties": [
+        "No random distribution, response deadline or exact octave bounds are prescribed; relation to earlier middle-range advice remains flexible."
+      ]
+    },
+    "source_instructions": [
+      "Without looking, reach out and play any white tone anywhere on the keyboard, then name it.",
+      "C-major relative-pitch identification is explicitly acceptable; even if you know instantly, listen slowly with interest before naming.",
+      "On a wrong name, compare the actual tone with the tone you thought it was; C can be used as a reference.",
+      "Pass one verification round of 20 correct in a row."
+    ],
+    "uncertainties": [
+      "No random distribution, response deadline or exact octave bounds are prescribed; relation to earlier middle-range advice remains flexible."
+    ]
+  },
+  "3": {
+    "completion": {
+      "details": "Work until comfortable with the three tones; explicitly no verification round.",
+      "kind": "comfort_no_verification_round"
+    },
+    "correction": "As the continued meditation, listen to wrong and right tones and compare before moving on.",
+    "implementation_decisions": [
+      "Keep optional guitar pool explicit rather than require both pools.",
+      "Do not score a twenty-item octave-specific random meditation round."
+    ],
+    "info": {
+      "completion": {
+        "details": "Work until comfortable with the three tones; explicitly no verification round.",
+        "kind": "comfort_no_verification_round"
+      },
+      "correction": "As the continued meditation, listen to wrong and right tones and compare before moving on.",
+      "implementation_decisions": [
+        "Keep optional guitar pool explicit rather than require both pools.",
+        "Do not score a twenty-item octave-specific random meditation round."
+      ],
+      "purpose": "Conscious pitch recall, singing and comparison across three tones.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 07 - The Perfect Pitch Ear Training SuperCourse [ndN0EsreAqw].mp3",
+      "source_instructions": [
+        "Continue the recall-first meditation with C, D and E; guitarists may use A, B and C-sharp.",
+        "Apply the previously taught think, sing, check and correct procedure.",
+        "Work until comfortable; there is no particular verification round."
+      ],
+      "source_lesson_id": "master-class-07",
+      "source_windows": [
+        {
+          "description": "Continue meditation with C/D/E or guitar A/B/C-sharp; no verification round.",
+          "end": 835.42,
+          "start": 804.64
+        }
+      ],
+      "uncertainties": [
+        "No prescribed order, repetition count, octave or tolerance; details of think/sing/check are carried from the explicitly continued meditation."
+      ]
+    },
+    "source_instructions": [
+      "Continue the recall-first meditation with C, D and E; guitarists may use A, B and C-sharp.",
+      "Apply the previously taught think, sing, check and correct procedure.",
+      "Work until comfortable; there is no particular verification round."
+    ],
+    "uncertainties": [
+      "No prescribed order, repetition count, octave or tolerance; details of think/sing/check are carried from the explicitly continued meditation."
+    ]
+  },
+  "4": {
+    "completion": {
+      "details": "One round: 20 consecutive correct without clues; errors reset count under the shared rule.",
+      "kind": "verification_round"
+    },
+    "correction": "Compare guessed and actual tones/sequence; repeat melodic tones slowly as needed for learning. Clue-assisted examples cannot count toward verification.",
+    "implementation_decisions": [
+      "Simultaneous question playback is not a melodic double even if the answer/check is played melodically."
+    ],
+    "info": {
+      "completion": {
+        "details": "One round: 20 consecutive correct without clues; errors reset count under the shared rule.",
+        "kind": "verification_round"
+      },
+      "correction": "Compare guessed and actual tones/sequence; repeat melodic tones slowly as needed for learning. Clue-assisted examples cannot count toward verification.",
+      "implementation_decisions": [
+        "Simultaneous question playback is not a melodic double even if the answer/check is played melodically."
+      ],
+      "purpose": "Identify two successive tones in played order.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 07 - The Perfect Pitch Ear Training SuperCourse [ndN0EsreAqw].mp3",
+      "source_instructions": [
+        "After single naming, play two tones one after the other, from C/D/E or guitar A/B/C-sharp.",
+        "Identify in presentation order, following the melodic convention from class 06. Close or wide is allowed.",
+        "Pass one verification round, with no clues counted; correct mistakes before moving on."
+      ],
+      "source_lesson_id": "master-class-07",
+      "source_windows": [
+        {
+          "description": "Team pools, sequential melodic doubles, one round and close/wide freedom.",
+          "end": 1022.53,
+          "start": 931.6
+        },
+        {
+          "description": "Repeat slowly for learning; clues cannot count in verification.",
+          "end": 1194.74,
+          "start": 1109.97
+        }
+      ],
+      "uncertainties": [
+        "Exact inter-note delay, register and repeated-pitch policy are unspecified; no-clue assisted-attempt streak handling needs an explicit product decision."
+      ]
+    },
+    "source_instructions": [
+      "After single naming, play two tones one after the other, from C/D/E or guitar A/B/C-sharp.",
+      "Identify in presentation order, following the melodic convention from class 06. Close or wide is allowed.",
+      "Pass one verification round, with no clues counted; correct mistakes before moving on."
+    ],
+    "uncertainties": [
+      "Exact inter-note delay, register and repeated-pitch policy are unspecified; no-clue assisted-attempt streak handling needs an explicit product decision."
+    ]
+  },
+  "5": {
+    "completion": {
+      "details": "One round of 20 consecutive correct, no clues; errors reset count.",
+      "kind": "verification_round"
+    },
+    "correction": "Compare the wrong named pair with the actual pair; hold harmonic tones longer or isolate the bottom tone if needed for learning. Assisted examples cannot count in verification.",
+    "implementation_decisions": [
+      "Sequential playback is not harmonic, regardless of the drill title.",
+      "Partner replacement and sung/melodic checking are adaptations rather than the prescribed named response."
+    ],
+    "info": {
+      "completion": {
+        "details": "One round of 20 consecutive correct, no clues; errors reset count.",
+        "kind": "verification_round"
+      },
+      "correction": "Compare the wrong named pair with the actual pair; hold harmonic tones longer or isolate the bottom tone if needed for learning. Assisted examples cannot count in verification.",
+      "implementation_decisions": [
+        "Sequential playback is not harmonic, regardless of the drill title.",
+        "Partner replacement and sung/melodic checking are adaptations rather than the prescribed named response."
+      ],
+      "purpose": "Identify two simultaneous tones bottom-up.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 07 - The Perfect Pitch Ear Training SuperCourse [ndN0EsreAqw].mp3",
+      "source_instructions": [
+        "After melodic doubles, play harmonic doubles using only C/D/E, or guitar A/B/C-sharp.",
+        "Name the tones bottom-up; close or wide spacing is allowed.",
+        "Pass one verification round; correct errors by hearing guessed and actual sounds. Give help in training but not in counted verification."
+      ],
+      "source_lesson_id": "master-class-07",
+      "source_windows": [
+        {
+          "description": "Harmonic doubles, bottom-up naming, one round, and guessed-versus-actual comparison.",
+          "end": 1076.99,
+          "start": 990.57
+        },
+        {
+          "description": "Sustain or isolate tones for learning; clues cannot count in verification.",
+          "end": 1194.74,
+          "start": 1109.97
+        }
+      ],
+      "uncertainties": [
+        "Exact durations/register, octave duplications and assisted non-error streak handling are not specified."
+      ]
+    },
+    "source_instructions": [
+      "After melodic doubles, play harmonic doubles using only C/D/E, or guitar A/B/C-sharp.",
+      "Name the tones bottom-up; close or wide spacing is allowed.",
+      "Pass one verification round; correct errors by hearing guessed and actual sounds. Give help in training but not in counted verification."
+    ],
+    "uncertainties": [
+      "Exact durations/register, octave duplications and assisted non-error streak handling are not specified."
+    ]
+  },
+  "6": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "Use actual open guitar strings: sing/unlock a simultaneous pair before the separate naming exercise. No tuning, fixed pair list or twenty-correct sung gate is invented; preserve the source distinction between singing and string identification."
+    ],
+    "audience": [
+      "solo guitarists"
+    ],
+    "completion": {
+      "details": "Do the unlocking/singing before open-string naming; the paragraph supplies no separate verification-round requirement.",
+      "kind": "practice_before_next_drill"
+    },
+    "correction": "Apply the previously taught gentle unlocking/self-check method if needed; not locally restated here.",
+    "evidence": [
+      {
+        "end": 742.82,
+        "quote": "Now for our solo guitarists, I'd like you to play two open strings",
+        "segment_id": 120,
+        "start": 735.54
+      },
+      {
+        "end": 754.82,
+        "quote": "at one time and unlock them by ear la la sing them from the bottom up then do",
+        "segment_id": 121,
+        "start": 742.82
+      }
+    ],
+    "implementation_decisions": [
+      "Keep singing and string naming as distinct source practices; do not invent a 20-correct sung gate here."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "Use actual open guitar strings: sing/unlock a simultaneous pair before the separate naming exercise. No tuning, fixed pair list or twenty-correct sung gate is invented; preserve the source distinction between singing and string identification."
+      ],
+      "audience": [
+        "solo guitarists"
+      ],
+      "completion": {
+        "details": "Do the unlocking/singing before open-string naming; the paragraph supplies no separate verification-round requirement.",
+        "kind": "practice_before_next_drill"
+      },
+      "correction": "Apply the previously taught gentle unlocking/self-check method if needed; not locally restated here.",
+      "evidence": [
+        {
+          "end": 742.82,
+          "quote": "Now for our solo guitarists, I'd like you to play two open strings",
+          "segment_id": 120,
+          "start": 735.54
+        },
+        {
+          "end": 754.82,
+          "quote": "at one time and unlock them by ear la la sing them from the bottom up then do",
+          "segment_id": 121,
+          "start": 742.82
+        }
+      ],
+      "id": "master-class-07-p02",
+      "implementation_decisions": [
+        "Keep singing and string naming as distinct source practices; do not invent a 20-correct sung gate here."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "Play two open strings at once, unlock them by ear and sing bottom-up; then proceed to the identification exercise.\n\nSource presentation: Two open strings together.\n\nSource response: Sing the lower component then the upper.\n\nSource correction: Apply the previously taught gentle unlocking/self-check method if needed; not locally restated here.\n\nSource completion (manual, not an app grade): {\"kind\": \"practice_before_next_drill\", \"details\": \"Do the unlocking/singing before open-string naming; the paragraph supplies no separate verification-round requirement.\"}\n\nSource uncertainty: No separate correction protocol, exact pairs, numerical completion or tuning is prescribed in this passage.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nUse actual open guitar strings: sing/unlock a simultaneous pair before the separate naming exercise. No tuning, fixed pair list or twenty-correct sung gate is invented; preserve the source distinction between singing and string identification.",
+      "materials": {
+        "instrument": "guitar",
+        "note_pool": "two of the open strings",
+        "tuning": null
+      },
+      "name": "Solo guitar: unlock two open strings by singing",
+      "prerequisites": [
+        "familiarity with open strings and bottom-up unlocking"
+      ],
+      "presentation": "Two open strings together.",
+      "purpose": "Hear the components of a two-open-string sound.",
+      "relationship": "modified",
+      "response": "Sing the lower component then the upper.",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Hear the components of a two-open-string sound.",
+      "source_audio": "David Lucas Burge - Master Class 07 - The Perfect Pitch Ear Training SuperCourse [ndN0EsreAqw].mp3",
+      "source_instructions": [
+        "Play two open strings at once, unlock them by ear and sing bottom-up; then proceed to the identification exercise."
+      ],
+      "source_lesson_id": "master-class-07",
+      "source_order": 2,
+      "source_practice_group": "master-class-07-p02",
+      "source_practice_id": "master-class-07-p02",
+      "source_sha256": "16b833d503d6ac276ccbf4ffd6fbd48be9c568f4497fafadb081ca28a35e904a",
+      "source_windows": [
+        {
+          "description": "Guitar two-open-string simultaneous unlocking and bottom-up singing.",
+          "end": 754.82,
+          "start": 735.54
+        }
+      ],
+      "uncertainties": [
+        "No separate correction protocol, exact pairs, numerical completion or tuning is prescribed in this passage."
+      ]
+    },
+    "instructions": "Play two open strings at once, unlock them by ear and sing bottom-up; then proceed to the identification exercise.\n\nSource presentation: Two open strings together.\n\nSource response: Sing the lower component then the upper.\n\nSource correction: Apply the previously taught gentle unlocking/self-check method if needed; not locally restated here.\n\nSource completion (manual, not an app grade): {\"kind\": \"practice_before_next_drill\", \"details\": \"Do the unlocking/singing before open-string naming; the paragraph supplies no separate verification-round requirement.\"}\n\nSource uncertainty: No separate correction protocol, exact pairs, numerical completion or tuning is prescribed in this passage.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nUse actual open guitar strings: sing/unlock a simultaneous pair before the separate naming exercise. No tuning, fixed pair list or twenty-correct sung gate is invented; preserve the source distinction between singing and string identification.",
+    "materials": {
+      "instrument": "guitar",
+      "note_pool": "two of the open strings",
+      "tuning": null
+    },
+    "name": "Solo guitar: unlock two open strings by singing",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [
+      "familiarity with open strings and bottom-up unlocking"
+    ],
+    "presentation": "Two open strings together.",
+    "relationship": "modified",
+    "response": "Sing the lower component then the upper.",
+    "skill": "Hear the components of a two-open-string sound.",
+    "sourceInfo": {
+      "purpose": "Hear the components of a two-open-string sound.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 07 - The Perfect Pitch Ear Training SuperCourse [ndN0EsreAqw].mp3",
+      "source_lesson_id": "master-class-07",
+      "source_windows": [
+        {
+          "description": "Guitar two-open-string simultaneous unlocking and bottom-up singing.",
+          "end": 754.82,
+          "start": 735.54
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "Play two open strings at once, unlock them by ear and sing bottom-up; then proceed to the identification exercise."
+    ],
+    "source_order": 2,
+    "source_practice_group": "master-class-07-p02",
+    "source_sha256": "16b833d503d6ac276ccbf4ffd6fbd48be9c568f4497fafadb081ca28a35e904a",
+    "uncertainties": [
+      "No separate correction protocol, exact pairs, numerical completion or tuning is prescribed in this passage."
+    ]
+  },
+  "7": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "Identify actual open-string pairs with minimal looking; incidental finger clues are allowed and a buddy is optional, not a prerequisite. Preserve string identity rather than generic pitch-class scoring. Tuning and local order rule are not supplied; do not invent a fixed inventory, strict no-touch test or twenty-correct gate. Work toward source subjective comfort."
+    ],
+    "audience": [
+      "solo guitarists"
+    ],
+    "completion": {
+      "details": "Work until you feel you know the pairs and feel comfortable; no verification round is prescribed here.",
+      "kind": "comfort_and_knowledge"
+    },
+    "correction": null,
+    "evidence": [
+      {
+        "end": 760.98,
+        "quote": "this next drill without looking too much reach out and play any two open strings",
+        "segment_id": 122,
+        "start": 754.82
+      },
+      {
+        "end": 768.96,
+        "quote": "and identify them it's the G string and the E string",
+        "segment_id": 123,
+        "start": 760.98
+      },
+      {
+        "end": 788.24,
+        "quote": "just carelessly reach out and play any two open strings and identify them",
+        "segment_id": 126,
+        "start": 779.2
+      },
+      {
+        "end": 794.06,
+        "quote": "if you can find a buddy to test you to make sure you know your two open strings great",
+        "segment_id": 127,
+        "start": 788.24
+      },
+      {
+        "end": 804.64,
+        "quote": "Work until you feel comfortable, then you can progress to the next",
+        "segment_id": 129,
+        "start": 799.92
+      }
+    ],
+    "implementation_decisions": [
+      "Do not make partner availability, no-touch performance, or 20 correct a new gate.",
+      "Open-string identity is distinct from generic pitch-class naming, especially if two strings share a pitch class."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "Identify actual open-string pairs with minimal looking; incidental finger clues are allowed and a buddy is optional, not a prerequisite. Preserve string identity rather than generic pitch-class scoring. Tuning and local order rule are not supplied; do not invent a fixed inventory, strict no-touch test or twenty-correct gate. Work toward source subjective comfort."
+      ],
+      "audience": [
+        "solo guitarists"
+      ],
+      "completion": {
+        "details": "Work until you feel you know the pairs and feel comfortable; no verification round is prescribed here.",
+        "kind": "comfort_and_knowledge"
+      },
+      "correction": null,
+      "evidence": [
+        {
+          "end": 760.98,
+          "quote": "this next drill without looking too much reach out and play any two open strings",
+          "segment_id": 122,
+          "start": 754.82
+        },
+        {
+          "end": 768.96,
+          "quote": "and identify them it's the G string and the E string",
+          "segment_id": 123,
+          "start": 760.98
+        },
+        {
+          "end": 788.24,
+          "quote": "just carelessly reach out and play any two open strings and identify them",
+          "segment_id": 126,
+          "start": 779.2
+        },
+        {
+          "end": 794.06,
+          "quote": "if you can find a buddy to test you to make sure you know your two open strings great",
+          "segment_id": 127,
+          "start": 788.24
+        },
+        {
+          "end": 804.64,
+          "quote": "Work until you feel comfortable, then you can progress to the next",
+          "segment_id": 129,
+          "start": 799.92
+        }
+      ],
+      "id": "master-class-07-p03",
+      "implementation_decisions": [
+        "Do not make partner availability, no-touch performance, or 20 correct a new gate.",
+        "Open-string identity is distinct from generic pitch-class naming, especially if two strings share a pitch class."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "Without looking too much, carelessly reach out, sound any two open strings together and identify them.\n\nDo not worry if fingers provide clues. If a buddy can test your knowledge, good; a buddy is not required.\n\nWork until you feel you know them and are comfortable, then progress.\n\nSource presentation: Two open strings together, self-played with minimal looking; optional buddy testing.\n\nSource response: Identify both strings. General harmonic naming convention is bottom-up, though this paragraph does not repeat an ordering rule.\n\nSource completion (manual, not an app grade): {\"kind\": \"comfort_and_knowledge\", \"details\": \"Work until you feel you know the pairs and feel comfortable; no verification round is prescribed here.\"}\n\nSource uncertainty: Tuning and local response-order criterion are not explicitly restated; no fixed pair list or correction protocol is given.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nIdentify actual open-string pairs with minimal looking; incidental finger clues are allowed and a buddy is optional, not a prerequisite. Preserve string identity rather than generic pitch-class scoring. Tuning and local order rule are not supplied; do not invent a fixed inventory, strict no-touch test or twenty-correct gate. Work toward source subjective comfort.",
+      "materials": {
+        "instrument": "guitar",
+        "note_pool": "pairs of open strings",
+        "optional_helper": "buddy",
+        "tuning": null
+      },
+      "name": "Solo guitar: identify two open strings",
+      "prerequisites": [
+        "master-class-07-p02"
+      ],
+      "presentation": "Two open strings together, self-played with minimal looking; optional buddy testing.",
+      "purpose": "Recognize two open strings while tolerating incidental finger knowledge.",
+      "relationship": "modified",
+      "response": "Identify both strings. General harmonic naming convention is bottom-up, though this paragraph does not repeat an ordering rule.",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Recognize two open strings while tolerating incidental finger knowledge.",
+      "source_audio": "David Lucas Burge - Master Class 07 - The Perfect Pitch Ear Training SuperCourse [ndN0EsreAqw].mp3",
+      "source_instructions": [
+        "Without looking too much, carelessly reach out, sound any two open strings together and identify them.",
+        "Do not worry if fingers provide clues. If a buddy can test your knowledge, good; a buddy is not required.",
+        "Work until you feel you know them and are comfortable, then progress."
+      ],
+      "source_lesson_id": "master-class-07",
+      "source_order": 3,
+      "source_practice_group": "master-class-07-p03",
+      "source_practice_id": "master-class-07-p03",
+      "source_sha256": "16b833d503d6ac276ccbf4ffd6fbd48be9c568f4497fafadb081ca28a35e904a",
+      "source_windows": [
+        {
+          "description": "Open-string pair naming; finger knowledge allowed, buddy optional, comfort completion.",
+          "end": 814.86,
+          "start": 754.82
+        }
+      ],
+      "uncertainties": [
+        "Tuning and local response-order criterion are not explicitly restated; no fixed pair list or correction protocol is given."
+      ]
+    },
+    "instructions": "Without looking too much, carelessly reach out, sound any two open strings together and identify them.\n\nDo not worry if fingers provide clues. If a buddy can test your knowledge, good; a buddy is not required.\n\nWork until you feel you know them and are comfortable, then progress.\n\nSource presentation: Two open strings together, self-played with minimal looking; optional buddy testing.\n\nSource response: Identify both strings. General harmonic naming convention is bottom-up, though this paragraph does not repeat an ordering rule.\n\nSource completion (manual, not an app grade): {\"kind\": \"comfort_and_knowledge\", \"details\": \"Work until you feel you know the pairs and feel comfortable; no verification round is prescribed here.\"}\n\nSource uncertainty: Tuning and local response-order criterion are not explicitly restated; no fixed pair list or correction protocol is given.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nIdentify actual open-string pairs with minimal looking; incidental finger clues are allowed and a buddy is optional, not a prerequisite. Preserve string identity rather than generic pitch-class scoring. Tuning and local order rule are not supplied; do not invent a fixed inventory, strict no-touch test or twenty-correct gate. Work toward source subjective comfort.",
+    "materials": {
+      "instrument": "guitar",
+      "note_pool": "pairs of open strings",
+      "optional_helper": "buddy",
+      "tuning": null
+    },
+    "name": "Solo guitar: identify two open strings",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [
+      "master-class-07-p02"
+    ],
+    "presentation": "Two open strings together, self-played with minimal looking; optional buddy testing.",
+    "relationship": "modified",
+    "response": "Identify both strings. General harmonic naming convention is bottom-up, though this paragraph does not repeat an ordering rule.",
+    "skill": "Recognize two open strings while tolerating incidental finger knowledge.",
+    "sourceInfo": {
+      "purpose": "Recognize two open strings while tolerating incidental finger knowledge.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 07 - The Perfect Pitch Ear Training SuperCourse [ndN0EsreAqw].mp3",
+      "source_lesson_id": "master-class-07",
+      "source_windows": [
+        {
+          "description": "Open-string pair naming; finger knowledge allowed, buddy optional, comfort completion.",
+          "end": 814.86,
+          "start": 754.82
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "Without looking too much, carelessly reach out, sound any two open strings together and identify them.",
+      "Do not worry if fingers provide clues. If a buddy can test your knowledge, good; a buddy is not required.",
+      "Work until you feel you know them and are comfortable, then progress."
+    ],
+    "source_order": 3,
+    "source_practice_group": "master-class-07-p03",
+    "source_sha256": "16b833d503d6ac276ccbf4ffd6fbd48be9c568f4497fafadb081ca28a35e904a",
+    "uncertainties": [
+      "Tuning and local response-order criterion are not explicitly restated; no fixed pair list or correction protocol is given."
+    ]
+  },
+  "8": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "At the very start of the physical practice session, before any sounded reference, attempt C (A for guitar), sing, then check/correct. This guidance does not automatically enforce app-wide session timing or play a starting pitch. Initial mistakes are expected, not a mastery prerequisite. The actual-team estimate/agree/disagree variant stays a variant, with no invented cents-based closest score."
+    ],
+    "audience": [
+      "solo practitioners",
+      "team players"
+    ],
+    "completion": {
+      "details": "Attempt and check/correct at each session start, then proceed. No verification round or initial-accuracy prerequisite.",
+      "kind": "session_start_ritual_no_round"
+    },
+    "correction": "Check on instrument; listen carefully to the wrong and right tones. Do not demand consistent initial recall now.",
+    "evidence": [
+      {
+        "end": 846.92,
+        "quote": "The very first thing we should do whenever we sit to do our ear training is this.",
+        "segment_id": 137,
+        "start": 842.2
+      },
+      {
+        "end": 851.72,
+        "quote": "Think of a C and then sing it.",
+        "segment_id": 138,
+        "start": 848.68
+      },
+      {
+        "end": 853.9,
+        "quote": "Guitarists, you can think of an A and sing it.",
+        "segment_id": 139,
+        "start": 851.94
+      },
+      {
+        "end": 856.56,
+        "quote": "Now this is before we play any tones at all.",
+        "segment_id": 140,
+        "start": 854.06
+      },
+      {
+        "end": 919.44,
+        "quote": "compare the right tone with the wrong tone",
+        "segment_id": 151,
+        "start": 914.64
+      },
+      {
+        "end": 1253.76,
+        "quote": "One of you sings and the other listens and either agrees or disagrees with the C or the A.",
+        "segment_id": 200,
+        "start": 1246.82
+      },
+      {
+        "end": 1259.44,
+        "quote": "If you disagree with the C or the A, then you sing the C or A and see who's right.",
+        "segment_id": 201,
+        "start": 1253.96
+      },
+      {
+        "end": 1269.64,
+        "quote": "correct the error if you make a mistake by listening carefully to the wrong tone and the right tone.",
+        "segment_id": 202,
+        "start": 1260.1
+      }
+    ],
+    "implementation_decisions": [
+      "Distinct from the ongoing three-tone meditation: opening C/A comes before every sounded reference and before other drills.",
+      "A Play C reference first would invalidate the unreferenced opening attempt, though it can serve the later check.",
+      "Team procedure is a variant of this same opening ritual, not an extra scored challenge."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "At the very start of the physical practice session, before any sounded reference, attempt C (A for guitar), sing, then check/correct. This guidance does not automatically enforce app-wide session timing or play a starting pitch. Initial mistakes are expected, not a mastery prerequisite. The actual-team estimate/agree/disagree variant stays a variant, with no invented cents-based closest score."
+      ],
+      "audience": [
+        "solo practitioners",
+        "team players"
+      ],
+      "completion": {
+        "details": "Attempt and check/correct at each session start, then proceed. No verification round or initial-accuracy prerequisite.",
+        "kind": "session_start_ritual_no_round"
+      },
+      "correction": "Check on instrument; listen carefully to the wrong and right tones. Do not demand consistent initial recall now.",
+      "evidence": [
+        {
+          "end": 846.92,
+          "quote": "The very first thing we should do whenever we sit to do our ear training is this.",
+          "segment_id": 137,
+          "start": 842.2
+        },
+        {
+          "end": 851.72,
+          "quote": "Think of a C and then sing it.",
+          "segment_id": 138,
+          "start": 848.68
+        },
+        {
+          "end": 853.9,
+          "quote": "Guitarists, you can think of an A and sing it.",
+          "segment_id": 139,
+          "start": 851.94
+        },
+        {
+          "end": 856.56,
+          "quote": "Now this is before we play any tones at all.",
+          "segment_id": 140,
+          "start": 854.06
+        },
+        {
+          "end": 919.44,
+          "quote": "compare the right tone with the wrong tone",
+          "segment_id": 151,
+          "start": 914.64
+        },
+        {
+          "end": 1253.76,
+          "quote": "One of you sings and the other listens and either agrees or disagrees with the C or the A.",
+          "segment_id": 200,
+          "start": 1246.82
+        },
+        {
+          "end": 1259.44,
+          "quote": "If you disagree with the C or the A, then you sing the C or A and see who's right.",
+          "segment_id": 201,
+          "start": 1253.96
+        },
+        {
+          "end": 1269.64,
+          "quote": "correct the error if you make a mistake by listening carefully to the wrong tone and the right tone.",
+          "segment_id": 202,
+          "start": 1260.1
+        }
+      ],
+      "id": "master-class-07-p05",
+      "implementation_decisions": [
+        "Distinct from the ongoing three-tone meditation: opening C/A comes before every sounded reference and before other drills.",
+        "A Play C reference first would invalidate the unreferenced opening attempt, though it can serve the later check.",
+        "Team procedure is a variant of this same opening ritual, not an extra scored challenge."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "At the very start of each ear-training session, before playing any tone, think C (guitar A), sing, then check.\n\nCorrect by comparing the wrong sung pitch and the right pitch; initial mistakes are expected.\n\nFor teams, one sings while the other agrees or disagrees; if disagreeing, the other sings their estimate, then check who was closest and correct.\n\nSource presentation: No sounded reference before the opening recall; think named C/A.\n\nSource response: Sing the recalled target; team partner may give a second estimate before checking.\n\nSource correction: Check on instrument; listen carefully to the wrong and right tones. Do not demand consistent initial recall now.\n\nSource completion (manual, not an app grade): {\"kind\": \"session_start_ritual_no_round\", \"details\": \"Attempt and check/correct at each session start, then proceed. No verification round or initial-accuracy prerequisite.\"}\n\nSource uncertainty: No exact cents criterion for 'closest', octave assignment or microphone protocol is supplied.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nAt the very start of the physical practice session, before any sounded reference, attempt C (A for guitar), sing, then check/correct. This guidance does not automatically enforce app-wide session timing or play a starting pitch. Initial mistakes are expected, not a mastery prerequisite. The actual-team estimate/agree/disagree variant stays a variant, with no invented cents-based closest score.",
+      "materials": {
+        "instrument": "practice instrument for checking only after recall",
+        "optional_team_variant": "two listeners compare their own estimates before checking",
+        "target": "C, or A for guitarists"
+      },
+      "name": "Session-opening recall before any tones",
+      "prerequisites": [],
+      "presentation": "No sounded reference before the opening recall; think named C/A.",
+      "purpose": "Attempt unreferenced initial recall without expecting mastery.",
+      "relationship": "modified",
+      "response": "Sing the recalled target; team partner may give a second estimate before checking.",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Attempt unreferenced initial recall without expecting mastery.",
+      "source_audio": "David Lucas Burge - Master Class 07 - The Perfect Pitch Ear Training SuperCourse [ndN0EsreAqw].mp3",
+      "source_instructions": [
+        "At the very start of each ear-training session, before playing any tone, think C (guitar A), sing, then check.",
+        "Correct by comparing the wrong sung pitch and the right pitch; initial mistakes are expected.",
+        "For teams, one sings while the other agrees or disagrees; if disagreeing, the other sings their estimate, then check who was closest and correct."
+      ],
+      "source_lesson_id": "master-class-07",
+      "source_order": 5,
+      "source_practice_group": "master-class-07-p05",
+      "source_practice_id": "master-class-07-p05",
+      "source_sha256": "16b833d503d6ac276ccbf4ffd6fbd48be9c568f4497fafadb081ca28a35e904a",
+      "source_windows": [
+        {
+          "description": "Opening recall of C or guitar A before any tones; check and compare errors.",
+          "end": 931.6,
+          "start": 842.2
+        },
+        {
+          "description": "Team opening variant: compare partner estimates, then check and correct.",
+          "end": 1269.64,
+          "start": 1236.08
+        }
+      ],
+      "uncertainties": [
+        "No exact cents criterion for 'closest', octave assignment or microphone protocol is supplied."
+      ]
+    },
+    "instructions": "At the very start of each ear-training session, before playing any tone, think C (guitar A), sing, then check.\n\nCorrect by comparing the wrong sung pitch and the right pitch; initial mistakes are expected.\n\nFor teams, one sings while the other agrees or disagrees; if disagreeing, the other sings their estimate, then check who was closest and correct.\n\nSource presentation: No sounded reference before the opening recall; think named C/A.\n\nSource response: Sing the recalled target; team partner may give a second estimate before checking.\n\nSource correction: Check on instrument; listen carefully to the wrong and right tones. Do not demand consistent initial recall now.\n\nSource completion (manual, not an app grade): {\"kind\": \"session_start_ritual_no_round\", \"details\": \"Attempt and check/correct at each session start, then proceed. No verification round or initial-accuracy prerequisite.\"}\n\nSource uncertainty: No exact cents criterion for 'closest', octave assignment or microphone protocol is supplied.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nAt the very start of the physical practice session, before any sounded reference, attempt C (A for guitar), sing, then check/correct. This guidance does not automatically enforce app-wide session timing or play a starting pitch. Initial mistakes are expected, not a mastery prerequisite. The actual-team estimate/agree/disagree variant stays a variant, with no invented cents-based closest score.",
+    "materials": {
+      "instrument": "practice instrument for checking only after recall",
+      "optional_team_variant": "two listeners compare their own estimates before checking",
+      "target": "C, or A for guitarists"
+    },
+    "name": "Session-opening recall before any tones",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [],
+    "presentation": "No sounded reference before the opening recall; think named C/A.",
+    "relationship": "modified",
+    "response": "Sing the recalled target; team partner may give a second estimate before checking.",
+    "skill": "Attempt unreferenced initial recall without expecting mastery.",
+    "sourceInfo": {
+      "purpose": "Attempt unreferenced initial recall without expecting mastery.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 07 - The Perfect Pitch Ear Training SuperCourse [ndN0EsreAqw].mp3",
+      "source_lesson_id": "master-class-07",
+      "source_windows": [
+        {
+          "description": "Opening recall of C or guitar A before any tones; check and compare errors.",
+          "end": 931.6,
+          "start": 842.2
+        },
+        {
+          "description": "Team opening variant: compare partner estimates, then check and correct.",
+          "end": 1269.64,
+          "start": 1236.08
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "At the very start of each ear-training session, before playing any tone, think C (guitar A), sing, then check.",
+      "Correct by comparing the wrong sung pitch and the right pitch; initial mistakes are expected.",
+      "For teams, one sings while the other agrees or disagrees; if disagreeing, the other sings their estimate, then check who was closest and correct."
+    ],
+    "source_order": 5,
+    "source_practice_group": "master-class-07-p05",
+    "source_sha256": "16b833d503d6ac276ccbf4ffd6fbd48be9c568f4497fafadb081ca28a35e904a",
+    "uncertainties": [
+      "No exact cents criterion for 'closest', octave assignment or microphone protocol is supplied."
+    ]
+  },
+  "9": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "Use an actual partner for single-tone naming from instrument C/D/E or the explicit guitar A/B/C-sharp pool. Correct by comparing mistaken and actual tones. Preserve twenty consecutive correct without clues as source manual verification; clue-assisted learning cannot earn source verification credit. Do not invent a pause-versus-reset policy for a non-error assisted attempt, register or timeout."
+    ],
+    "audience": [
+      "keyboard/instrument teams",
+      "guitar teams"
+    ],
+    "completion": {
+      "details": "One round of 20 consecutive correct, without clues; errors reset under the class-06 rule. Assisted work is training, not credited verification.",
+      "kind": "verification_round"
+    },
+    "correction": "Pause and compare what was guessed to what actually sounded; work with help if needed, then attempt unaided verification.",
+    "evidence": [
+      {
+        "end": 946.9,
+        "quote": "We're going to use C, D, and E this time, or A, B, and C sharp",
+        "segment_id": 155,
+        "start": 938.42
+      },
+      {
+        "end": 955,
+        "quote": "for our guitar teams. First, we'll do the single tone pitch naming.",
+        "segment_id": 156,
+        "start": 948.1
+      },
+      {
+        "end": 968.22,
+        "quote": "Your teammate identifies the tone, and he or she needs to pass one verification round",
+        "segment_id": 157,
+        "start": 955
+      },
+      {
+        "end": 974.6,
+        "quote": "20 in a row correctly.",
+        "segment_id": 158,
+        "start": 968.22
+      },
+      {
+        "end": 1176.7,
+        "quote": "towards our 20 in a row if we have to give out any clues. No clues are allowed",
+        "segment_id": 184,
+        "start": 1170.94
+      }
+    ],
+    "implementation_decisions": [
+      "Digital partner replacement and answer-entry interface must be separately labeled adaptations."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "Use an actual partner for single-tone naming from instrument C/D/E or the explicit guitar A/B/C-sharp pool. Correct by comparing mistaken and actual tones. Preserve twenty consecutive correct without clues as source manual verification; clue-assisted learning cannot earn source verification credit. Do not invent a pause-versus-reset policy for a non-error assisted attempt, register or timeout."
+      ],
+      "audience": [
+        "keyboard/instrument teams",
+        "guitar teams"
+      ],
+      "completion": {
+        "details": "One round of 20 consecutive correct, without clues; errors reset under the class-06 rule. Assisted work is training, not credited verification.",
+        "kind": "verification_round"
+      },
+      "correction": "Pause and compare what was guessed to what actually sounded; work with help if needed, then attempt unaided verification.",
+      "evidence": [
+        {
+          "end": 946.9,
+          "quote": "We're going to use C, D, and E this time, or A, B, and C sharp",
+          "segment_id": 155,
+          "start": 938.42
+        },
+        {
+          "end": 955,
+          "quote": "for our guitar teams. First, we'll do the single tone pitch naming.",
+          "segment_id": 156,
+          "start": 948.1
+        },
+        {
+          "end": 968.22,
+          "quote": "Your teammate identifies the tone, and he or she needs to pass one verification round",
+          "segment_id": 157,
+          "start": 955
+        },
+        {
+          "end": 974.6,
+          "quote": "20 in a row correctly.",
+          "segment_id": 158,
+          "start": 968.22
+        },
+        {
+          "end": 1176.7,
+          "quote": "towards our 20 in a row if we have to give out any clues. No clues are allowed",
+          "segment_id": 184,
+          "start": 1170.94
+        }
+      ],
+      "id": "master-class-07-p06",
+      "implementation_decisions": [
+        "Digital partner replacement and answer-entry interface must be separately labeled adaptations."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "Continue team pitch identification using only C/D/E, or A/B/C-sharp for guitar teams.\n\nFirst play any one of the three tones; teammate identifies it and passes one verification round.\n\nCorrect errors by hearing the actual and mistaken answers; training clues are allowed but no clue-assisted example counts in verification.\n\nSource presentation: One partner plays a single permitted tone.\n\nSource response: Other partner names it; do not substitute a sung response.\n\nSource correction: Pause and compare what was guessed to what actually sounded; work with help if needed, then attempt unaided verification.\n\nSource completion (manual, not an app grade): {\"kind\": \"verification_round\", \"details\": \"One round of 20 consecutive correct, without clues; errors reset under the class-06 rule. Assisted work is training, not credited verification.\"}\n\nSource uncertainty: Exact register, note distribution, timeout and whether a non-error assisted attempt resets versus pauses a streak are not explicitly resolved; it cannot count.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nUse an actual partner for single-tone naming from instrument C/D/E or the explicit guitar A/B/C-sharp pool. Correct by comparing mistaken and actual tones. Preserve twenty consecutive correct without clues as source manual verification; clue-assisted learning cannot earn source verification credit. Do not invent a pause-versus-reset policy for a non-error assisted attempt, register or timeout.",
+      "materials": {
+        "guitar_pool": [
+          "A",
+          "B",
+          "C-sharp"
+        ],
+        "non_guitar_pool": [
+          "instrument C",
+          "instrument D",
+          "instrument E"
+        ],
+        "partners": 2
+      },
+      "name": "Team: single-tone naming with three tones",
+      "prerequisites": [
+        "master-class-06-p12",
+        "partner available"
+      ],
+      "presentation": "One partner plays a single permitted tone.",
+      "purpose": "Name one of three heard pitches.",
+      "relationship": "modified",
+      "response": "Other partner names it; do not substitute a sung response.",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Name one of three heard pitches.",
+      "source_audio": "David Lucas Burge - Master Class 07 - The Perfect Pitch Ear Training SuperCourse [ndN0EsreAqw].mp3",
+      "source_instructions": [
+        "Continue team pitch identification using only C/D/E, or A/B/C-sharp for guitar teams.",
+        "First play any one of the three tones; teammate identifies it and passes one verification round.",
+        "Correct errors by hearing the actual and mistaken answers; training clues are allowed but no clue-assisted example counts in verification."
+      ],
+      "source_lesson_id": "master-class-07",
+      "source_order": 6,
+      "source_practice_group": "master-class-07-p06",
+      "source_practice_id": "master-class-07-p06",
+      "source_sha256": "16b833d503d6ac276ccbf4ffd6fbd48be9c568f4497fafadb081ca28a35e904a",
+      "source_windows": [
+        {
+          "description": "Three-tone team pools, single naming and twenty-consecutive round.",
+          "end": 974.6,
+          "start": 931.6
+        },
+        {
+          "description": "Learning help is welcome, but clues cannot count in verification.",
+          "end": 1194.74,
+          "start": 1109.97
+        }
+      ],
+      "uncertainties": [
+        "Exact register, note distribution, timeout and whether a non-error assisted attempt resets versus pauses a streak are not explicitly resolved; it cannot count."
+      ]
+    },
+    "instructions": "Continue team pitch identification using only C/D/E, or A/B/C-sharp for guitar teams.\n\nFirst play any one of the three tones; teammate identifies it and passes one verification round.\n\nCorrect errors by hearing the actual and mistaken answers; training clues are allowed but no clue-assisted example counts in verification.\n\nSource presentation: One partner plays a single permitted tone.\n\nSource response: Other partner names it; do not substitute a sung response.\n\nSource correction: Pause and compare what was guessed to what actually sounded; work with help if needed, then attempt unaided verification.\n\nSource completion (manual, not an app grade): {\"kind\": \"verification_round\", \"details\": \"One round of 20 consecutive correct, without clues; errors reset under the class-06 rule. Assisted work is training, not credited verification.\"}\n\nSource uncertainty: Exact register, note distribution, timeout and whether a non-error assisted attempt resets versus pauses a streak are not explicitly resolved; it cannot count.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nUse an actual partner for single-tone naming from instrument C/D/E or the explicit guitar A/B/C-sharp pool. Correct by comparing mistaken and actual tones. Preserve twenty consecutive correct without clues as source manual verification; clue-assisted learning cannot earn source verification credit. Do not invent a pause-versus-reset policy for a non-error assisted attempt, register or timeout.",
+    "materials": {
+      "guitar_pool": [
+        "A",
+        "B",
+        "C-sharp"
+      ],
+      "non_guitar_pool": [
+        "instrument C",
+        "instrument D",
+        "instrument E"
+      ],
+      "partners": 2
+    },
+    "name": "Team: single-tone naming with three tones",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [
+      "master-class-06-p12",
+      "partner available"
+    ],
+    "presentation": "One partner plays a single permitted tone.",
+    "relationship": "modified",
+    "response": "Other partner names it; do not substitute a sung response.",
+    "skill": "Name one of three heard pitches.",
+    "sourceInfo": {
+      "purpose": "Name one of three heard pitches.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 07 - The Perfect Pitch Ear Training SuperCourse [ndN0EsreAqw].mp3",
+      "source_lesson_id": "master-class-07",
+      "source_windows": [
+        {
+          "description": "Three-tone team pools, single naming and twenty-consecutive round.",
+          "end": 974.6,
+          "start": 931.6
+        },
+        {
+          "description": "Learning help is welcome, but clues cannot count in verification.",
+          "end": 1194.74,
+          "start": 1109.97
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "Continue team pitch identification using only C/D/E, or A/B/C-sharp for guitar teams.",
+      "First play any one of the three tones; teammate identifies it and passes one verification round.",
+      "Correct errors by hearing the actual and mistaken answers; training clues are allowed but no clue-assisted example counts in verification."
+    ],
+    "source_order": 6,
+    "source_practice_group": "master-class-07-p06",
+    "source_sha256": "16b833d503d6ac276ccbf4ffd6fbd48be9c568f4497fafadb081ca28a35e904a",
+    "uncertainties": [
+      "Exact register, note distribution, timeout and whether a non-error assisted attempt resets versus pauses a streak are not explicitly resolved; it cannot count."
+    ]
+  },
+  "10": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "Actual partner names a target after some identification work; the other sings and checks, then switch. Use instrument C/D/E or guitar A/B/C-sharp, allowing relative pitch. This is not the session-opening unreferenced recall or scored team naming. Source explicitly prescribes no verification round, order, exact repetitions, octave target or singing tolerance."
+    ],
+    "audience": [
+      "keyboard/instrument teams",
+      "guitar teams"
+    ],
+    "completion": {
+      "details": "Switch back and forth for a while until comfortable with the current three tones; explicitly no verification round.",
+      "kind": "comfort_no_verification_round"
+    },
+    "correction": "Check on the instrument and apply the session's wrong-versus-right tone comparison on error.",
+    "evidence": [
+      {
+        "end": 1278.5,
+        "quote": "after you've done some of your drilling",
+        "segment_id": 203,
+        "start": 1270.86
+      },
+      {
+        "end": 1284.72,
+        "quote": "One of you names a tone, any of the three tones we're using at this point, and the other sings it.",
+        "segment_id": 204,
+        "start": 1279.02
+      },
+      {
+        "end": 1290.1,
+        "quote": "Don't worry if you're counting up and down and using relative pitch and all that. That's fine.",
+        "segment_id": 205,
+        "start": 1285.3
+      },
+      {
+        "end": 1301.66,
+        "quote": "And then you check it.",
+        "segment_id": 209,
+        "start": 1300.48
+      },
+      {
+        "end": 1308.4,
+        "quote": "sing the tones very consciously.",
+        "segment_id": 211,
+        "start": 1305.44
+      },
+      {
+        "end": 1358.68,
+        "quote": "switch back and forth for a while and sing your tones there's no",
+        "segment_id": 219,
+        "start": 1352.04
+      },
+      {
+        "end": 1363.62,
+        "quote": "need for any verification round on this singing drill for right now",
+        "segment_id": 220,
+        "start": 1358.68
+      },
+      {
+        "end": 1369.34,
+        "quote": "until you feel comfortable with your C, D, and E.",
+        "segment_id": 221,
+        "start": 1363.62
+      }
+    ],
+    "implementation_decisions": [
+      "Separate this unscored singing from scored team naming and the session-opening unreferenced recall."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "Actual partner names a target after some identification work; the other sings and checks, then switch. Use instrument C/D/E or guitar A/B/C-sharp, allowing relative pitch. This is not the session-opening unreferenced recall or scored team naming. Source explicitly prescribes no verification round, order, exact repetitions, octave target or singing tolerance."
+      ],
+      "audience": [
+        "keyboard/instrument teams",
+        "guitar teams"
+      ],
+      "completion": {
+        "details": "Switch back and forth for a while until comfortable with the current three tones; explicitly no verification round.",
+        "kind": "comfort_no_verification_round"
+      },
+      "correction": "Check on the instrument and apply the session's wrong-versus-right tone comparison on error.",
+      "evidence": [
+        {
+          "end": 1278.5,
+          "quote": "after you've done some of your drilling",
+          "segment_id": 203,
+          "start": 1270.86
+        },
+        {
+          "end": 1284.72,
+          "quote": "One of you names a tone, any of the three tones we're using at this point, and the other sings it.",
+          "segment_id": 204,
+          "start": 1279.02
+        },
+        {
+          "end": 1290.1,
+          "quote": "Don't worry if you're counting up and down and using relative pitch and all that. That's fine.",
+          "segment_id": 205,
+          "start": 1285.3
+        },
+        {
+          "end": 1301.66,
+          "quote": "And then you check it.",
+          "segment_id": 209,
+          "start": 1300.48
+        },
+        {
+          "end": 1308.4,
+          "quote": "sing the tones very consciously.",
+          "segment_id": 211,
+          "start": 1305.44
+        },
+        {
+          "end": 1358.68,
+          "quote": "switch back and forth for a while and sing your tones there's no",
+          "segment_id": 219,
+          "start": 1352.04
+        },
+        {
+          "end": 1363.62,
+          "quote": "need for any verification round on this singing drill for right now",
+          "segment_id": 220,
+          "start": 1358.68
+        },
+        {
+          "end": 1369.34,
+          "quote": "until you feel comfortable with your C, D, and E.",
+          "segment_id": 221,
+          "start": 1363.62
+        }
+      ],
+      "id": "master-class-07-p09",
+      "implementation_decisions": [
+        "Separate this unscored singing from scored team naming and the session-opening unreferenced recall."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "After some melodic/harmonic drilling, return to singing: one partner names any of the current three tones, the other sings it, then checks.\n\nC/D/E or the guitar A/B/C-sharp pool applies. Counting up/down or relative pitch is fine.\n\nSing consciously and take time with the tone; switch back and forth until comfortable. No verification round.\n\nSource presentation: Partner verbally names a permitted target, after some identification work; no sounded question needed.\n\nSource response: Other partner sings consciously; switch roles.\n\nSource correction: Check on the instrument and apply the session's wrong-versus-right tone comparison on error.\n\nSource completion (manual, not an app grade): {\"kind\": \"comfort_no_verification_round\", \"details\": \"Switch back and forth for a while until comfortable with the current three tones; explicitly no verification round.\"}\n\nSource uncertainty: No order, exact time, numerical repetition count, octave target or singing tolerance is supplied.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nActual partner names a target after some identification work; the other sings and checks, then switch. Use instrument C/D/E or guitar A/B/C-sharp, allowing relative pitch. This is not the session-opening unreferenced recall or scored team naming. Source explicitly prescribes no verification round, order, exact repetitions, octave target or singing tolerance.",
+      "materials": {
+        "guitar_pool": [
+          "A",
+          "B",
+          "C-sharp"
+        ],
+        "instrument": "for checking after singing",
+        "non_guitar_pool": [
+          "instrument C",
+          "instrument D",
+          "instrument E"
+        ],
+        "partners": 2
+      },
+      "name": "Team: named-tone singing after identification work",
+      "prerequisites": [
+        "some of the current team identification drilling"
+      ],
+      "presentation": "Partner verbally names a permitted target, after some identification work; no sounded question needed.",
+      "purpose": "Consciously sing a requested pitch, allowing relative pitch.",
+      "relationship": "introduced",
+      "response": "Other partner sings consciously; switch roles.",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Consciously sing a requested pitch, allowing relative pitch.",
+      "source_audio": "David Lucas Burge - Master Class 07 - The Perfect Pitch Ear Training SuperCourse [ndN0EsreAqw].mp3",
+      "source_instructions": [
+        "After some melodic/harmonic drilling, return to singing: one partner names any of the current three tones, the other sings it, then checks.",
+        "C/D/E or the guitar A/B/C-sharp pool applies. Counting up/down or relative pitch is fine.",
+        "Sing consciously and take time with the tone; switch back and forth until comfortable. No verification round."
+      ],
+      "source_lesson_id": "master-class-07",
+      "source_order": 9,
+      "source_practice_group": "master-class-07-p09",
+      "source_practice_id": "master-class-07-p09",
+      "source_sha256": "16b833d503d6ac276ccbf4ffd6fbd48be9c568f4497fafadb081ca28a35e904a",
+      "source_windows": [
+        {
+          "description": "After identification drilling, request a named tone and sing/check; relative pitch allowed, no round.",
+          "end": 1369.34,
+          "start": 1270.86
+        }
+      ],
+      "uncertainties": [
+        "No order, exact time, numerical repetition count, octave target or singing tolerance is supplied."
+      ]
+    },
+    "instructions": "After some melodic/harmonic drilling, return to singing: one partner names any of the current three tones, the other sings it, then checks.\n\nC/D/E or the guitar A/B/C-sharp pool applies. Counting up/down or relative pitch is fine.\n\nSing consciously and take time with the tone; switch back and forth until comfortable. No verification round.\n\nSource presentation: Partner verbally names a permitted target, after some identification work; no sounded question needed.\n\nSource response: Other partner sings consciously; switch roles.\n\nSource correction: Check on the instrument and apply the session's wrong-versus-right tone comparison on error.\n\nSource completion (manual, not an app grade): {\"kind\": \"comfort_no_verification_round\", \"details\": \"Switch back and forth for a while until comfortable with the current three tones; explicitly no verification round.\"}\n\nSource uncertainty: No order, exact time, numerical repetition count, octave target or singing tolerance is supplied.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nActual partner names a target after some identification work; the other sings and checks, then switch. Use instrument C/D/E or guitar A/B/C-sharp, allowing relative pitch. This is not the session-opening unreferenced recall or scored team naming. Source explicitly prescribes no verification round, order, exact repetitions, octave target or singing tolerance.",
+    "materials": {
+      "guitar_pool": [
+        "A",
+        "B",
+        "C-sharp"
+      ],
+      "instrument": "for checking after singing",
+      "non_guitar_pool": [
+        "instrument C",
+        "instrument D",
+        "instrument E"
+      ],
+      "partners": 2
+    },
+    "name": "Team: named-tone singing after identification work",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [
+      "some of the current team identification drilling"
+    ],
+    "presentation": "Partner verbally names a permitted target, after some identification work; no sounded question needed.",
+    "relationship": "introduced",
+    "response": "Other partner sings consciously; switch roles.",
+    "skill": "Consciously sing a requested pitch, allowing relative pitch.",
+    "sourceInfo": {
+      "purpose": "Consciously sing a requested pitch, allowing relative pitch.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 07 - The Perfect Pitch Ear Training SuperCourse [ndN0EsreAqw].mp3",
+      "source_lesson_id": "master-class-07",
+      "source_windows": [
+        {
+          "description": "After identification drilling, request a named tone and sing/check; relative pitch allowed, no round.",
+          "end": 1369.34,
+          "start": 1270.86
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "After some melodic/harmonic drilling, return to singing: one partner names any of the current three tones, the other sings it, then checks.",
+      "C/D/E or the guitar A/B/C-sharp pool applies. Counting up/down or relative pitch is fine.",
+      "Sing consciously and take time with the tone; switch back and forth until comfortable. No verification round."
+    ],
+    "source_order": 9,
+    "source_practice_group": "master-class-07-p09",
+    "source_sha256": "16b833d503d6ac276ccbf4ffd6fbd48be9c568f4497fafadb081ca28a35e904a",
+    "uncertainties": [
+      "No order, exact time, numerical repetition count, octave target or singing tolerance is supplied."
+    ]
+  }
+}

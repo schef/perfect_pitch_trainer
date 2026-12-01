@@ -1,0 +1,1566 @@
+{
+  "carry_forward": [
+    {
+      "evidence": [
+        {
+          "end": 124.21,
+          "quote": " a very good procedure if you ever have a doubt it's a choice between two notes then don't be",
+          "segment_id": 16,
+          "start": 119.07
+        },
+        {
+          "end": 131.77,
+          "quote": " afraid say up or down and if you still don't know say up again you can go up up up as much as you",
+          "segment_id": 17,
+          "start": 124.21
+        },
+        {
+          "end": 137.01,
+          "quote": " want or down down down as much as you want in order to listen to the surrounding notes to make",
+          "segment_id": 18,
+          "start": 131.77
+        },
+        {
+          "end": 614.08,
+          "quote": " tones, then work with those two tones a little bit more. You'll get to know the difference.",
+          "segment_id": 87,
+          "start": 609.52
+        },
+        {
+          "end": 620.7,
+          "quote": " See, at this point you'll have to see what your own ear needs. We don't have a recipe.",
+          "segment_id": 88,
+          "start": 614.66
+        },
+        {
+          "end": 626.94,
+          "quote": " You have to be your own ear trainer. And wherever you're finding a little weakness, a little",
+          "segment_id": 89,
+          "start": 620.94
+        },
+        {
+          "end": 632.32,
+          "quote": " polishing needs to be done, then take that area up and polish that area.",
+          "segment_id": 90,
+          "start": 626.94
+        }
+      ],
+      "instruction": "Use neighboring semitone comparisons when doubtful, and personally polish recurring confusions instead of following a fixed recipe."
+    }
+  ],
+  "description": "Partner semitone comparison aid; expanded keyboard chord/double patterns; guitar A/D/G cycle; added meditation tones and individualized confusion repair.",
+  "id": 18,
+  "open_questions": [
+    "The additions E flat (keyboard) and D sharp (guitar) are enharmonically the same sounding tone; the guitar addition is not a further minor-third transposition.",
+    "The meditation paragraph names melodic singles/doubles/triples and harmonic doubles/triples with inherited verification rounds. This resembles team-form language, but no new team heading appears; audience and realization remain ambiguous.",
+    "The example in segment 29 is sparsely transcribed; use the explicit three-white-doubles/one-black rule, not a reconstructed audio performance."
+  ],
+  "review_status": "text_supported_audio_unverified",
+  "source_audio": "David Lucas Burge - Master Class 18 - The Perfect Pitch Ear Training SuperCourse [fzuFmulqaAQ].mp3",
+  "source_lesson_id": "master-class-18",
+  "source_sha256": "74f95d66dea2e72b3a31910e5289d914726998e4e12daee6697b95f4318be095",
+  "title": "Master class 18",
+  "schema_version": 1,
+  "entries": [
+    {
+      "section": "listen",
+      "id": 0
+    },
+    {
+      "section": "comments",
+      "id": 1
+    },
+    {
+      "section": "practices",
+      "id": 2
+    },
+    {
+      "section": "practices",
+      "id": 3
+    },
+    {
+      "section": "practices",
+      "id": 10
+    },
+    {
+      "section": "practices",
+      "id": 11
+    },
+    {
+      "section": "practices",
+      "id": 12
+    },
+    {
+      "section": "practices",
+      "id": 13
+    },
+    {
+      "section": "practices",
+      "id": 14
+    },
+    {
+      "section": "practices",
+      "id": 15
+    },
+    {
+      "section": "practices",
+      "id": 16
+    },
+    {
+      "section": "practices",
+      "id": 17
+    },
+    {
+      "section": "practices",
+      "id": 18
+    },
+    {
+      "section": "practices",
+      "id": 19
+    },
+    {
+      "section": "practices",
+      "id": 4
+    },
+    {
+      "section": "practices",
+      "id": 5
+    },
+    {
+      "section": "practices",
+      "id": 6
+    },
+    {
+      "section": "practices",
+      "id": 7
+    },
+    {
+      "section": "practices",
+      "id": 20
+    },
+    {
+      "section": "practices",
+      "id": 21
+    },
+    {
+      "section": "practices",
+      "id": 22
+    },
+    {
+      "section": "practices",
+      "id": 23
+    },
+    {
+      "section": "practices",
+      "id": 24
+    },
+    {
+      "section": "practices",
+      "id": 30
+    },
+    {
+      "section": "practices",
+      "id": 8
+    },
+    {
+      "section": "practices",
+      "id": 25
+    },
+    {
+      "section": "practices",
+      "id": 26
+    },
+    {
+      "section": "practices",
+      "id": 27
+    },
+    {
+      "section": "practices",
+      "id": 28
+    },
+    {
+      "section": "practices",
+      "id": 29
+    },
+    {
+      "section": "practices",
+      "id": 31
+    },
+    {
+      "section": "practices",
+      "id": 9
+    }
+  ],
+  "practices": [
+    {
+      "description": "Learn the up/down semitone comparison aid and its unrestricted additional requests. Manual partner guidance: ask for neighboring semitones as often as desired, then judge the original uncertain tone. An acknowledgement records practice/review, not verified performance. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 2,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-18-p01",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-18-p01",
+      "title": "Ask for neighboring semitones when uncertain",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "as_needed",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_naming",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Name the original tone. If uncertain, ask the phone for cumulative semitone steps up or down, then return to the original. Helped examples are practice, not unassisted answers.",
+          "interaction": "pitch_naming",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "semitone_help": true
+        }
+      }
+    },
+    {
+      "description": "Check remaining major-chord assignments and their opposite-color two-tone targets. Harmonic presentation is inherited from the explicitly continued class-17 chord/double drill; this passage says “two tones” and does not restate that presentation or a local verification target. Each fixed chord task stays separate; completion remains inherited_unspecified, not an imported 20-hit quota. App choice: finite default root-position major triad [48 + root pitch class, root + 4, root + 7], not a source-mandated voicing, inversion or register. All eleven cues are major; C major was already done. The black-root order after C sharp (E flat, F sharp, A flat, B flat) is an app choice. Open keyboard naming, target/maxHits zero: session finish logs practice, not verified mastery. Harmonic tones sound simultaneously and final names are bottom-up. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 3,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-18-p02-d-major",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-18-p02",
+      "title": "D major → harmonic black double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "cue_midi": [
+            50,
+            54,
+            57
+          ],
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            1,
+            3,
+            6,
+            8,
+            10
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check remaining major-chord assignments and their opposite-color two-tone targets. Harmonic presentation is inherited from the explicitly continued class-17 chord/double drill; this passage says “two tones” and does not restate that presentation or a local verification target. Each fixed chord task stays separate; completion remains inherited_unspecified, not an imported 20-hit quota. App choice: finite default root-position major triad [48 + root pitch class, root + 4, root + 7], not a source-mandated voicing, inversion or register. All eleven cues are major; C major was already done. The black-root order after C sharp (E flat, F sharp, A flat, B flat) is an app choice. Open keyboard naming, target/maxHits zero: session finish logs practice, not verified mastery. Harmonic tones sound simultaneously and final names are bottom-up. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 10,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-18-p02-e-major",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-18-p02",
+      "title": "E major → harmonic black double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "cue_midi": [
+            52,
+            56,
+            59
+          ],
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            1,
+            3,
+            6,
+            8,
+            10
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check remaining major-chord assignments and their opposite-color two-tone targets. Harmonic presentation is inherited from the explicitly continued class-17 chord/double drill; this passage says “two tones” and does not restate that presentation or a local verification target. Each fixed chord task stays separate; completion remains inherited_unspecified, not an imported 20-hit quota. App choice: finite default root-position major triad [48 + root pitch class, root + 4, root + 7], not a source-mandated voicing, inversion or register. All eleven cues are major; C major was already done. The black-root order after C sharp (E flat, F sharp, A flat, B flat) is an app choice. Open keyboard naming, target/maxHits zero: session finish logs practice, not verified mastery. Harmonic tones sound simultaneously and final names are bottom-up. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 11,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-18-p02-f-major",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-18-p02",
+      "title": "F major → harmonic black double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "cue_midi": [
+            53,
+            57,
+            60
+          ],
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            1,
+            3,
+            6,
+            8,
+            10
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check remaining major-chord assignments and their opposite-color two-tone targets. Harmonic presentation is inherited from the explicitly continued class-17 chord/double drill; this passage says “two tones” and does not restate that presentation or a local verification target. Each fixed chord task stays separate; completion remains inherited_unspecified, not an imported 20-hit quota. App choice: finite default root-position major triad [48 + root pitch class, root + 4, root + 7], not a source-mandated voicing, inversion or register. All eleven cues are major; C major was already done. The black-root order after C sharp (E flat, F sharp, A flat, B flat) is an app choice. Open keyboard naming, target/maxHits zero: session finish logs practice, not verified mastery. Harmonic tones sound simultaneously and final names are bottom-up. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 12,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-18-p02-g-major",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-18-p02",
+      "title": "G major → harmonic black double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "cue_midi": [
+            55,
+            59,
+            62
+          ],
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            1,
+            3,
+            6,
+            8,
+            10
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check remaining major-chord assignments and their opposite-color two-tone targets. Harmonic presentation is inherited from the explicitly continued class-17 chord/double drill; this passage says “two tones” and does not restate that presentation or a local verification target. Each fixed chord task stays separate; completion remains inherited_unspecified, not an imported 20-hit quota. App choice: finite default root-position major triad [48 + root pitch class, root + 4, root + 7], not a source-mandated voicing, inversion or register. All eleven cues are major; C major was already done. The black-root order after C sharp (E flat, F sharp, A flat, B flat) is an app choice. Open keyboard naming, target/maxHits zero: session finish logs practice, not verified mastery. Harmonic tones sound simultaneously and final names are bottom-up. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 13,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-18-p02-a-major",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-18-p02",
+      "title": "A major → harmonic black double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "cue_midi": [
+            57,
+            61,
+            64
+          ],
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            1,
+            3,
+            6,
+            8,
+            10
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check remaining major-chord assignments and their opposite-color two-tone targets. Harmonic presentation is inherited from the explicitly continued class-17 chord/double drill; this passage says “two tones” and does not restate that presentation or a local verification target. Each fixed chord task stays separate; completion remains inherited_unspecified, not an imported 20-hit quota. App choice: finite default root-position major triad [48 + root pitch class, root + 4, root + 7], not a source-mandated voicing, inversion or register. All eleven cues are major; C major was already done. The black-root order after C sharp (E flat, F sharp, A flat, B flat) is an app choice. Open keyboard naming, target/maxHits zero: session finish logs practice, not verified mastery. Harmonic tones sound simultaneously and final names are bottom-up. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 14,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-18-p02-b-major",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-18-p02",
+      "title": "B major → harmonic black double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "cue_midi": [
+            59,
+            63,
+            66
+          ],
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            1,
+            3,
+            6,
+            8,
+            10
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check remaining major-chord assignments and their opposite-color two-tone targets. Harmonic presentation is inherited from the explicitly continued class-17 chord/double drill; this passage says “two tones” and does not restate that presentation or a local verification target. Each fixed chord task stays separate; completion remains inherited_unspecified, not an imported 20-hit quota. App choice: finite default root-position major triad [48 + root pitch class, root + 4, root + 7], not a source-mandated voicing, inversion or register. All eleven cues are major; C major was already done. The black-root order after C sharp (E flat, F sharp, A flat, B flat) is an app choice. Open keyboard naming, target/maxHits zero: session finish logs practice, not verified mastery. Harmonic tones sound simultaneously and final names are bottom-up. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 15,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-18-p02-c-sharp-major",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-18-p02",
+      "title": "C sharp major → harmonic white double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "cue_midi": [
+            49,
+            53,
+            56
+          ],
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check remaining major-chord assignments and their opposite-color two-tone targets. Harmonic presentation is inherited from the explicitly continued class-17 chord/double drill; this passage says “two tones” and does not restate that presentation or a local verification target. Each fixed chord task stays separate; completion remains inherited_unspecified, not an imported 20-hit quota. App choice: finite default root-position major triad [48 + root pitch class, root + 4, root + 7], not a source-mandated voicing, inversion or register. All eleven cues are major; C major was already done. The black-root order after C sharp (E flat, F sharp, A flat, B flat) is an app choice. Open keyboard naming, target/maxHits zero: session finish logs practice, not verified mastery. Harmonic tones sound simultaneously and final names are bottom-up. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 16,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-18-p02-e-flat-major",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-18-p02",
+      "title": "E flat major → harmonic white double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "cue_midi": [
+            51,
+            55,
+            58
+          ],
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check remaining major-chord assignments and their opposite-color two-tone targets. Harmonic presentation is inherited from the explicitly continued class-17 chord/double drill; this passage says “two tones” and does not restate that presentation or a local verification target. Each fixed chord task stays separate; completion remains inherited_unspecified, not an imported 20-hit quota. App choice: finite default root-position major triad [48 + root pitch class, root + 4, root + 7], not a source-mandated voicing, inversion or register. All eleven cues are major; C major was already done. The black-root order after C sharp (E flat, F sharp, A flat, B flat) is an app choice. Open keyboard naming, target/maxHits zero: session finish logs practice, not verified mastery. Harmonic tones sound simultaneously and final names are bottom-up. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 17,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-18-p02-f-sharp-major",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-18-p02",
+      "title": "F sharp major → harmonic white double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "cue_midi": [
+            54,
+            58,
+            61
+          ],
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check remaining major-chord assignments and their opposite-color two-tone targets. Harmonic presentation is inherited from the explicitly continued class-17 chord/double drill; this passage says “two tones” and does not restate that presentation or a local verification target. Each fixed chord task stays separate; completion remains inherited_unspecified, not an imported 20-hit quota. App choice: finite default root-position major triad [48 + root pitch class, root + 4, root + 7], not a source-mandated voicing, inversion or register. All eleven cues are major; C major was already done. The black-root order after C sharp (E flat, F sharp, A flat, B flat) is an app choice. Open keyboard naming, target/maxHits zero: session finish logs practice, not verified mastery. Harmonic tones sound simultaneously and final names are bottom-up. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 18,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-18-p02-a-flat-major",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-18-p02",
+      "title": "A flat major → harmonic white double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "cue_midi": [
+            56,
+            60,
+            63
+          ],
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check remaining major-chord assignments and their opposite-color two-tone targets. Harmonic presentation is inherited from the explicitly continued class-17 chord/double drill; this passage says “two tones” and does not restate that presentation or a local verification target. Each fixed chord task stays separate; completion remains inherited_unspecified, not an imported 20-hit quota. App choice: finite default root-position major triad [48 + root pitch class, root + 4, root + 7], not a source-mandated voicing, inversion or register. All eleven cues are major; C major was already done. The black-root order after C sharp (E flat, F sharp, A flat, B flat) is an app choice. Open keyboard naming, target/maxHits zero: session finish logs practice, not verified mastery. Harmonic tones sound simultaneously and final names are bottom-up. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 19,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-18-p02-b-flat-major",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-18-p02",
+      "title": "B flat major → harmonic white double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "cue_midi": [
+            58,
+            62,
+            65
+          ],
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the three-white-double/black-single pattern and its verification assignment. Three white examples are simultaneous harmonic doubles; the final black example is one single. Each four-example pattern contains 7 named tones but earns only one successful-pattern count. Ten complete patterns per round, three rounds; maxHits 30 counts patterns, not tones. App choice: a wrong/assisted example invalidates only the current pattern. Correct it and retry a fresh pattern, preserving previously earned pattern/round counts. The source does not restate reset or correction details; no consecutive-round requirement is inferred. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 4,
+      "implementation_status": "implemented",
+      "maxHits": 30,
+      "practice_uid": "master-class-18-p03",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "error_policy": "discard_current_pattern",
+        "kind": "patterns",
+        "patterns_per_round": 10,
+        "rounds": 3,
+        "target": 10
+      },
+      "source_practice_id": "master-class-18-p03",
+      "title": "Three white harmonic doubles, then one black single",
+      "template": "MIXED_PATTERN",
+      "type": "pitch_naming",
+      "generation": {
+        "mixed_pattern": {
+          "black_note_count": 1,
+          "black_pitch_classes": [
+            1,
+            3,
+            6,
+            8,
+            10
+          ],
+          "midi_max": 84,
+          "midi_min": 36,
+          "white_count": 3,
+          "white_note_count": 2,
+          "white_pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ]
+        }
+      }
+    },
+    {
+      "description": "Check the all-double mixed-color pattern and its completion instruction. Three white examples are simultaneous harmonic doubles; the final black example is a simultaneous harmonic double. Each four-example pattern contains 8 named tones but earns only one successful-pattern count. Ten complete patterns per round, three rounds; maxHits 30 counts patterns, not tones. App choice: a wrong/assisted example invalidates only the current pattern. Correct it and retry a fresh pattern, preserving previously earned pattern/round counts. The source does not restate reset or correction details; no consecutive-round requirement is inferred. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 5,
+      "implementation_status": "implemented",
+      "maxHits": 30,
+      "practice_uid": "master-class-18-p04",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "error_policy": "discard_current_pattern",
+        "kind": "patterns",
+        "patterns_per_round": 10,
+        "rounds": 3,
+        "target": 10
+      },
+      "source_practice_id": "master-class-18-p04",
+      "title": "Three white harmonic doubles, then one black harmonic double",
+      "template": "MIXED_PATTERN",
+      "type": "pitch_naming",
+      "generation": {
+        "mixed_pattern": {
+          "black_note_count": 2,
+          "black_pitch_classes": [
+            1,
+            3,
+            6,
+            8,
+            10
+          ],
+          "midi_max": 84,
+          "midi_min": 36,
+          "white_count": 3,
+          "white_note_count": 2,
+          "white_pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ]
+        }
+      }
+    },
+    {
+      "description": "Learn the three-reference guitar cycle and its extra targets before each change. The repeating source cycle is (A,target) ×3, extra target; (D,target) ×3, extra target; (G,target) ×3, extra target; return to A. Twelve targets per cycle, not the old two-block/eight-target cycle. Only the first three targets in each block are cued; the fourth has no cue. App choice: synthesized reference MIDIs A=45, D=50, G=55 and chromatic targets MIDI 36–84. General step indexing must traverse all twelve targets before wrapping. Open keyboard naming has target/maxHits zero with no invented score, round or stopping quota; finishing logs a session, not source verification. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 6,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-18-p05",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-18-p05",
+      "title": "Alternating A/D/G reference-string cycle",
+      "template": "REFERENCE_PATTERN",
+      "type": "pitch_naming",
+      "generation": {
+        "reference_pattern": {
+          "cue_blocks": [
+            {
+              "label": "A",
+              "midi": 45
+            },
+            {
+              "label": "D",
+              "midi": 50
+            },
+            {
+              "label": "G",
+              "midi": 55
+            }
+          ],
+          "midi_max": 84,
+          "midi_min": 36,
+          "mode": "extra_targets",
+          "targets_per_cue": 3
+        }
+      }
+    },
+    {
+      "description": "Check E-flat addition, enharmonic spelling, and the ambiguously headed continuation forms. The paragraph is headed meditation but names melodic singles/doubles/triples and harmonic doubles/triples, with verification rounds “the same as before.” Audience/realization and inherited counts remain ambiguous. Required manual guidance preserves this assignment; it does not assert required verification of all five digital forms or invent a solo harmonic-vocal protocol. App pool: [0, 2, 3, 4, 5, 6, 7, 8, 9, 11]; C major plus A flat, F sharp and E flat. Required source-core manual continuation: add the named tone and review/continue the established practice. No local inherited rounds/items or reset rule is known. Manual acknowledgement is not verified performance or an all-forms completion gate.",
+      "id": 7,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-18-p06",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-18-p06",
+      "title": "Meditation/form continuation: add E flat (keyboard)",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "inherited_unspecified",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Listen, imagine the tones silently, sing if comfortable, then Check and compare. Take your own time.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Check E-flat addition, enharmonic spelling, and the ambiguously headed continuation forms. OPTIONAL app adaptation, excluded from class-completion gating: this digital realization does not resolve the source meditation-to-forms ambiguity. No numeric verification quota is inferred from “same as before.” The paragraph is headed meditation but names melodic singles/doubles/triples and harmonic doubles/triples, with verification rounds “the same as before.” Audience/realization and inherited counts remain ambiguous. Required manual guidance preserves this assignment; it does not assert required verification of all five digital forms or invent a solo harmonic-vocal protocol. App pool: [0, 2, 3, 4, 5, 6, 7, 8, 9, 11]; C major plus A flat, F sharp and E flat. Open keyboard naming, target/maxHits zero. Melodic examples sound sequentially and are answered in presentation order; harmonic examples sound simultaneously and are named bottom-up. These digital ordering and assessment choices do not settle the source paragraph’s role. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 20,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-18-p06-optional-single",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-18-p06",
+      "title": "OPTIONAL app naming — standard/keyboard — single",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check E-flat addition, enharmonic spelling, and the ambiguously headed continuation forms. OPTIONAL app adaptation, excluded from class-completion gating: this digital realization does not resolve the source meditation-to-forms ambiguity. No numeric verification quota is inferred from “same as before.” The paragraph is headed meditation but names melodic singles/doubles/triples and harmonic doubles/triples, with verification rounds “the same as before.” Audience/realization and inherited counts remain ambiguous. Required manual guidance preserves this assignment; it does not assert required verification of all five digital forms or invent a solo harmonic-vocal protocol. App pool: [0, 2, 3, 4, 5, 6, 7, 8, 9, 11]; C major plus A flat, F sharp and E flat. Open keyboard naming, target/maxHits zero. Melodic examples sound sequentially and are answered in presentation order; harmonic examples sound simultaneously and are named bottom-up. These digital ordering and assessment choices do not settle the source paragraph’s role. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 21,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-18-p06-optional-melodic-double",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-18-p06",
+      "title": "OPTIONAL app naming — standard/keyboard — melodic double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check E-flat addition, enharmonic spelling, and the ambiguously headed continuation forms. OPTIONAL app adaptation, excluded from class-completion gating: this digital realization does not resolve the source meditation-to-forms ambiguity. No numeric verification quota is inferred from “same as before.” The paragraph is headed meditation but names melodic singles/doubles/triples and harmonic doubles/triples, with verification rounds “the same as before.” Audience/realization and inherited counts remain ambiguous. Required manual guidance preserves this assignment; it does not assert required verification of all five digital forms or invent a solo harmonic-vocal protocol. App pool: [0, 2, 3, 4, 5, 6, 7, 8, 9, 11]; C major plus A flat, F sharp and E flat. Open keyboard naming, target/maxHits zero. Melodic examples sound sequentially and are answered in presentation order; harmonic examples sound simultaneously and are named bottom-up. These digital ordering and assessment choices do not settle the source paragraph’s role. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 22,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-18-p06-optional-harmonic-double",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-18-p06",
+      "title": "OPTIONAL app naming — standard/keyboard — harmonic double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check E-flat addition, enharmonic spelling, and the ambiguously headed continuation forms. OPTIONAL app adaptation, excluded from class-completion gating: this digital realization does not resolve the source meditation-to-forms ambiguity. No numeric verification quota is inferred from “same as before.” The paragraph is headed meditation but names melodic singles/doubles/triples and harmonic doubles/triples, with verification rounds “the same as before.” Audience/realization and inherited counts remain ambiguous. Required manual guidance preserves this assignment; it does not assert required verification of all five digital forms or invent a solo harmonic-vocal protocol. App pool: [0, 2, 3, 4, 5, 6, 7, 8, 9, 11]; C major plus A flat, F sharp and E flat. Open keyboard naming, target/maxHits zero. Melodic examples sound sequentially and are answered in presentation order; harmonic examples sound simultaneously and are named bottom-up. These digital ordering and assessment choices do not settle the source paragraph’s role. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 23,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-18-p06-optional-melodic-triple",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-18-p06",
+      "title": "OPTIONAL app naming — standard/keyboard — melodic triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check E-flat addition, enharmonic spelling, and the ambiguously headed continuation forms. OPTIONAL app adaptation, excluded from class-completion gating: this digital realization does not resolve the source meditation-to-forms ambiguity. No numeric verification quota is inferred from “same as before.” The paragraph is headed meditation but names melodic singles/doubles/triples and harmonic doubles/triples, with verification rounds “the same as before.” Audience/realization and inherited counts remain ambiguous. Required manual guidance preserves this assignment; it does not assert required verification of all five digital forms or invent a solo harmonic-vocal protocol. App pool: [0, 2, 3, 4, 5, 6, 7, 8, 9, 11]; C major plus A flat, F sharp and E flat. Open keyboard naming, target/maxHits zero. Melodic examples sound sequentially and are answered in presentation order; harmonic examples sound simultaneously and are named bottom-up. These digital ordering and assessment choices do not settle the source paragraph’s role. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 24,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-18-p06-optional-harmonic-triple",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-18-p06",
+      "title": "OPTIONAL app naming — standard/keyboard — harmonic triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check E-flat addition, enharmonic spelling, and the ambiguously headed continuation forms. OPTIONAL app adaptation, excluded from class-completion gating: this digital realization does not resolve the source meditation-to-forms ambiguity. No numeric verification quota is inferred from “same as before.” The paragraph is headed meditation but names melodic singles/doubles/triples and harmonic doubles/triples, with verification rounds “the same as before.” Audience/realization and inherited counts remain ambiguous. Required manual guidance preserves this assignment; it does not assert required verification of all five digital forms or invent a solo harmonic-vocal protocol. App pool: [0, 2, 3, 4, 5, 6, 7, 8, 9, 11]; C major plus A flat, F sharp and E flat. App choice: adapt the earlier class-16/17 recall-double workflow to the expanded pool. Show the named targets silently, imagine and sing before requesting a check. Sequential default check and selectable sequential/simultaneous playback are checking options only; no forced simultaneous vocal harmony. Source paragraph role remains ambiguous. Open self-report, target/maxHits zero; no compulsory repetitions, vocal quota, microphone grading, cents tolerance or verified mastery claim. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices.",
+      "id": 30,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-18-p06-optional-recall-doubles",
+      "recall_check_mode": "sequential",
+      "recall_check_modes": [
+        "sequential",
+        "simultaneous"
+      ],
+      "recall_count": 2,
+      "session": {
+        "assessment": "self_report",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-18-p06",
+      "title": "OPTIONAL app recall doubles — standard/keyboard",
+      "template": "MEDITATION",
+      "type": "meditation",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "recall",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar D-sharp addition and retain the meditation/team realization uncertainty. The paragraph is headed meditation but names melodic singles/doubles/triples and harmonic doubles/triples, with verification rounds “the same as before.” Audience/realization and inherited counts remain ambiguous. Required manual guidance preserves this assignment; it does not assert required verification of all five digital forms or invent a solo harmonic-vocal protocol. App pool: [0, 1, 2, 3, 4, 5, 6, 8, 9, 11]; A major plus F natural, C natural and D sharp. D sharp and E flat are the same sounding pitch class, not a further guitar transposition. Required source-core manual continuation: add the named tone and review/continue the established practice. No local inherited rounds/items or reset rule is known. Manual acknowledgement is not verified performance or an all-forms completion gate.",
+      "id": 8,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-18-p07",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-18-p07",
+      "title": "Meditation/form continuation: add D sharp (guitar)",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "inherited_unspecified",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Listen, imagine the tones silently, sing if comfortable, then Check and compare. Take your own time.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar D-sharp addition and retain the meditation/team realization uncertainty. OPTIONAL app adaptation, excluded from class-completion gating: this digital realization does not resolve the source meditation-to-forms ambiguity. No numeric verification quota is inferred from “same as before.” The paragraph is headed meditation but names melodic singles/doubles/triples and harmonic doubles/triples, with verification rounds “the same as before.” Audience/realization and inherited counts remain ambiguous. Required manual guidance preserves this assignment; it does not assert required verification of all five digital forms or invent a solo harmonic-vocal protocol. App pool: [0, 1, 2, 3, 4, 5, 6, 8, 9, 11]; A major plus F natural, C natural and D sharp. D sharp and E flat are the same sounding pitch class, not a further guitar transposition. Open keyboard naming, target/maxHits zero. Melodic examples sound sequentially and are answered in presentation order; harmonic examples sound simultaneously and are named bottom-up. These digital ordering and assessment choices do not settle the source paragraph’s role. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 25,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-18-p07-optional-single",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-18-p07",
+      "title": "OPTIONAL app naming — guitar — single",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar D-sharp addition and retain the meditation/team realization uncertainty. OPTIONAL app adaptation, excluded from class-completion gating: this digital realization does not resolve the source meditation-to-forms ambiguity. No numeric verification quota is inferred from “same as before.” The paragraph is headed meditation but names melodic singles/doubles/triples and harmonic doubles/triples, with verification rounds “the same as before.” Audience/realization and inherited counts remain ambiguous. Required manual guidance preserves this assignment; it does not assert required verification of all five digital forms or invent a solo harmonic-vocal protocol. App pool: [0, 1, 2, 3, 4, 5, 6, 8, 9, 11]; A major plus F natural, C natural and D sharp. D sharp and E flat are the same sounding pitch class, not a further guitar transposition. Open keyboard naming, target/maxHits zero. Melodic examples sound sequentially and are answered in presentation order; harmonic examples sound simultaneously and are named bottom-up. These digital ordering and assessment choices do not settle the source paragraph’s role. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 26,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-18-p07-optional-melodic-double",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-18-p07",
+      "title": "OPTIONAL app naming — guitar — melodic double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar D-sharp addition and retain the meditation/team realization uncertainty. OPTIONAL app adaptation, excluded from class-completion gating: this digital realization does not resolve the source meditation-to-forms ambiguity. No numeric verification quota is inferred from “same as before.” The paragraph is headed meditation but names melodic singles/doubles/triples and harmonic doubles/triples, with verification rounds “the same as before.” Audience/realization and inherited counts remain ambiguous. Required manual guidance preserves this assignment; it does not assert required verification of all five digital forms or invent a solo harmonic-vocal protocol. App pool: [0, 1, 2, 3, 4, 5, 6, 8, 9, 11]; A major plus F natural, C natural and D sharp. D sharp and E flat are the same sounding pitch class, not a further guitar transposition. Open keyboard naming, target/maxHits zero. Melodic examples sound sequentially and are answered in presentation order; harmonic examples sound simultaneously and are named bottom-up. These digital ordering and assessment choices do not settle the source paragraph’s role. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 27,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-18-p07-optional-harmonic-double",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-18-p07",
+      "title": "OPTIONAL app naming — guitar — harmonic double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar D-sharp addition and retain the meditation/team realization uncertainty. OPTIONAL app adaptation, excluded from class-completion gating: this digital realization does not resolve the source meditation-to-forms ambiguity. No numeric verification quota is inferred from “same as before.” The paragraph is headed meditation but names melodic singles/doubles/triples and harmonic doubles/triples, with verification rounds “the same as before.” Audience/realization and inherited counts remain ambiguous. Required manual guidance preserves this assignment; it does not assert required verification of all five digital forms or invent a solo harmonic-vocal protocol. App pool: [0, 1, 2, 3, 4, 5, 6, 8, 9, 11]; A major plus F natural, C natural and D sharp. D sharp and E flat are the same sounding pitch class, not a further guitar transposition. Open keyboard naming, target/maxHits zero. Melodic examples sound sequentially and are answered in presentation order; harmonic examples sound simultaneously and are named bottom-up. These digital ordering and assessment choices do not settle the source paragraph’s role. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 28,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-18-p07-optional-melodic-triple",
+      "semitone_assistance": true,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-18-p07",
+      "title": "OPTIONAL app naming — guitar — melodic triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar D-sharp addition and retain the meditation/team realization uncertainty. OPTIONAL app adaptation, excluded from class-completion gating: this digital realization does not resolve the source meditation-to-forms ambiguity. No numeric verification quota is inferred from “same as before.” The paragraph is headed meditation but names melodic singles/doubles/triples and harmonic doubles/triples, with verification rounds “the same as before.” Audience/realization and inherited counts remain ambiguous. Required manual guidance preserves this assignment; it does not assert required verification of all five digital forms or invent a solo harmonic-vocal protocol. App pool: [0, 1, 2, 3, 4, 5, 6, 8, 9, 11]; A major plus F natural, C natural and D sharp. D sharp and E flat are the same sounding pitch class, not a further guitar transposition. Open keyboard naming, target/maxHits zero. Melodic examples sound sequentially and are answered in presentation order; harmonic examples sound simultaneously and are named bottom-up. These digital ordering and assessment choices do not settle the source paragraph’s role. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices. Source p01 allows as many requested up/down semitone comparisons as needed. App choices: select a target component for a multi-note example, step from the current comparison tone, offer replay of the unchanged original, and bound playback to MIDI 0–127. Comparison notes may leave the target pool and range; at a MIDI boundary the unavailable direction is disabled, not wrapped. The source does not state return, boundary or verification-credit rules. Conservative app policy: an assisted attempt earns no verification credit; retry an unassisted fresh example/current pattern while retaining earlier counts. There is no hint quota or penalty score. Open sessions have no verification credit to earn.",
+      "id": 29,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-18-p07-optional-harmonic-triple",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-18-p07",
+      "title": "OPTIONAL app naming — guitar — harmonic triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar D-sharp addition and retain the meditation/team realization uncertainty. OPTIONAL app adaptation, excluded from class-completion gating: this digital realization does not resolve the source meditation-to-forms ambiguity. No numeric verification quota is inferred from “same as before.” The paragraph is headed meditation but names melodic singles/doubles/triples and harmonic doubles/triples, with verification rounds “the same as before.” Audience/realization and inherited counts remain ambiguous. Required manual guidance preserves this assignment; it does not assert required verification of all five digital forms or invent a solo harmonic-vocal protocol. App pool: [0, 1, 2, 3, 4, 5, 6, 8, 9, 11]; A major plus F natural, C natural and D sharp. D sharp and E flat are the same sounding pitch class, not a further guitar transposition. App choice: adapt the earlier class-16/17 recall-double workflow to the expanded pool. Show the named targets silently, imagine and sing before requesting a check. Sequential default check and selectable sequential/simultaneous playback are checking options only; no forced simultaneous vocal harmony. Source paragraph role remains ambiguous. Open self-report, target/maxHits zero; no compulsory repetitions, vocal quota, microphone grading, cents tolerance or verified mastery claim. App choice: synthesized MIDI 36–84 is a finite playback window, not a source-prescribed register, vocal octave, or physical-instrument technique assessment. App choice: randomly sample distinct absolute MIDI notes, excluding exact repeats within an example but allowing octave-duplicate pitch classes; span 0–48 and answer ordering are implementation choices.",
+      "id": 31,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-18-p07-optional-recall-doubles",
+      "recall_check_mode": "sequential",
+      "recall_check_modes": [
+        "sequential",
+        "simultaneous"
+      ],
+      "recall_count": 2,
+      "session": {
+        "assessment": "self_report",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-18-p07",
+      "title": "OPTIONAL app recall doubles — guitar",
+      "template": "MEDITATION",
+      "type": "meditation",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "recall",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Find the advice for polishing the learner's own recurring two-tone confusions. Manual self-directed guidance: choose your own recurring confused pair and listen more carefully. E flat/A flat and C sharp/F sharp are anecdotes/examples, not mandatory pairs. No hard-coded pair, alternation, quota, duration, test or numeric mastery threshold is imposed. Acknowledgement logs review/practice only. This is not a newly assigned school-story group test.",
+      "id": 9,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-18-p08",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-18-p08",
+      "title": "Polish recurring two-tone confusions",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "self_directed",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_naming",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Play the example, then tap its note names: bottom-up for a chord, in played order for a melody. Check your answer before the next example.",
+          "interaction": "pitch_naming",
+          "low": 48,
+          "pool": [
+            3,
+            8
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    }
+  ],
+  "listen": [
+    {
+      "description": "Audio book player. Listen to the source lesson.",
+      "id": 0,
+      "link": "https://youtu.be/fzuFmulqaAQ",
+      "maxHits": 1,
+      "practice_uid": "master-class-18-player",
+      "title": "Listen to masterclass",
+      "template": "PLAYER"
+    }
+  ],
+  "comments": [
+    {
+      "description": "Eight source groups; optional realizations and unresolved completion rules.",
+      "id": 1,
+      "maxHits": 1,
+      "practice_uid": "master-class-18-comments",
+      "text": "Class 18 retains eight source groups and text_supported_audio_unverified status. p02 has eleven separate fixed-major/harmonic-double tasks, open because local inherited verification sizes are unknown. p03/p04 count complete four-example patterns, not individual tones. p05 cycles twelve targets through A/D/G, including one uncued extra per block. p06/p07 retain required manual continuation guidance; five naming forms and a recall-double realization per group are OPTIONAL app adaptations, not compulsory verified forms. p08 uses the learner’s own confusion pair without a hard-coded recipe. Semitone aid is available on naming/pattern/reference examples with unlimited requests; conservative assisted-attempt credit handling is an app choice, not stated source policy. MIDI registers, finite cue voicings, sampling and keyboard assessment are app choices; no microphone or physical-instrument grading is claimed.",
+      "title": "Coverage, source status and app adaptations",
+      "template": "COMMENTS"
+    }
+  ],
+  "settings": [],
+  "source_notes": "res://curriculum/notes/class-18.json"
+}

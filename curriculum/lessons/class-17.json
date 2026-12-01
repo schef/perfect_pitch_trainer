@@ -1,0 +1,1071 @@
+{
+  "carry_forward": [
+    {
+      "evidence": [
+        {
+          "end": 203.58,
+          "quote": " By taking the two black tones, you're going to find, again, that the feeling of the C home base is going to start to leave you.",
+          "segment_id": 28,
+          "start": 191.94
+        },
+        {
+          "end": 205.72,
+          "quote": " And this is what we're allowing to happen.",
+          "segment_id": 29,
+          "start": 203.74
+        },
+        {
+          "end": 207.36,
+          "quote": " We're not trying to force this.",
+          "segment_id": 30,
+          "start": 205.98
+        },
+        {
+          "end": 212.46,
+          "quote": " We're not trying to block out the feeling of C as a home base.",
+          "segment_id": 31,
+          "start": 207.68
+        },
+        {
+          "end": 213.78,
+          "quote": " No, no, we never do this.",
+          "segment_id": 32,
+          "start": 212.58
+        },
+        {
+          "end": 217.4,
+          "quote": " If this feeling is there, we allow it to be there.",
+          "segment_id": 33,
+          "start": 214.4
+        },
+        {
+          "end": 221.8,
+          "quote": " The exercises naturally will accomplish this for us.",
+          "segment_id": 34,
+          "start": 217.4
+        }
+      ],
+      "instruction": "Do not force the home-base feeling away; allow it while the exercises progress."
+    }
+  ],
+  "description": "Progress keyboard mixed-color sequences and harmonic fours; shift guitar references to A/G; add meditation/team tones and revisit pre-session recall.",
+  "id": 17,
+  "open_questions": [
+    "Two black tones after C major are harmonic, not two successive single tones.",
+    "Black fours are called “again,” so they are continued rather than asserted to be first introduced here.",
+    "Team continuation and meditation additions are explicit, but their local verification sizes and detailed inherited forms are not restated."
+  ],
+  "review_status": "text_supported_audio_unverified",
+  "source_audio": "David Lucas Burge - Master Class 17 - The Perfect Pitch Ear Training SuperCourse [0OY4qfGBhZE].mp3",
+  "source_lesson_id": "master-class-17",
+  "source_sha256": "98a8880dcb5df26bba5f726e7e079f59e6535bc25e0ca24c28a178d75d02419e",
+  "title": "Master class 17",
+  "schema_version": 1,
+  "entries": [
+    {
+      "section": "listen",
+      "id": 0
+    },
+    {
+      "section": "comments",
+      "id": 1
+    },
+    {
+      "section": "practices",
+      "id": 2
+    },
+    {
+      "section": "practices",
+      "id": 3
+    },
+    {
+      "section": "practices",
+      "id": 4
+    },
+    {
+      "section": "practices",
+      "id": 5
+    },
+    {
+      "section": "practices",
+      "id": 6
+    },
+    {
+      "section": "practices",
+      "id": 7
+    },
+    {
+      "section": "practices",
+      "id": 8
+    },
+    {
+      "section": "practices",
+      "id": 9
+    },
+    {
+      "section": "practices",
+      "id": 10
+    },
+    {
+      "section": "practices",
+      "id": 13
+    },
+    {
+      "section": "practices",
+      "id": 11
+    },
+    {
+      "section": "practices",
+      "id": 14
+    },
+    {
+      "section": "practices",
+      "id": 15
+    },
+    {
+      "section": "practices",
+      "id": 16
+    },
+    {
+      "section": "practices",
+      "id": 17
+    },
+    {
+      "section": "practices",
+      "id": 18
+    },
+    {
+      "section": "practices",
+      "id": 12
+    },
+    {
+      "section": "practices",
+      "id": 19
+    },
+    {
+      "section": "practices",
+      "id": 20
+    },
+    {
+      "section": "practices",
+      "id": 21
+    },
+    {
+      "section": "practices",
+      "id": 22
+    },
+    {
+      "section": "practices",
+      "id": 23
+    }
+  ],
+  "practices": [
+    {
+      "description": "Check the rationale and immediate-response instruction for continued speed recognition. Manual partner activity: use a constant speed and immediate judgments. No BPM, deadline, pass score or count is specified or invented; class 16 skip behavior is not restated here. Manual acknowledgement records participation/review only, not verified pitch recognition.",
+      "id": 2,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-17-p01",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-17-p01",
+      "title": "Speed recognition without deliberation",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "ongoing",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_naming",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Start the steady stream. Tap the note name or Don't know. The next tone arrives without waiting; choose a comfortable pace before starting.",
+          "interaction": "pitch_naming",
+          "low": 48,
+          "pool": [
+            0,
+            3,
+            6,
+            9
+          ],
+          "presentation": "simultaneous",
+          "timing": "continuous"
+        }
+      }
+    },
+    {
+      "description": "Check harmonic black-double presentation, completion, and non-forcing guidance. App adaptation: synthesized MIDI 36–84 is a finite playback range, not a source-prescribed register or vocal octave requirement; synthesized guitar references do not assess physical string technique. App adaptation: random sampling and span 0–48 are implementation choices. Distinct means distinct absolute MIDI notes, not distinct pitch classes: exact repeated MIDI notes are excluded within an example, but octave duplications are allowed. Source specifies C major then two simultaneous black tones, one verification round of twenty; E-flat/A-flat is an example, not the only target pair. Allow the C-home-base feeling rather than forcing it away. App voicing borrowed from class 14: C4–E4–G4–C5, MIDI [60,64,67,72], includes an upper C; the class-17 source does not prescribe this register or doubled-root voicing. Inherited app verification convention from class 14: twenty consecutive correct examples per round; an error resets only the current round. Local correction/reset details are unspecified; these runtime rules are app policy, not new source instructions. App response order: name harmonic tones bottom-up. Harmonic reordering hints are assistance, not unassisted verification.",
+      "id": 3,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-17-p02",
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-17-p02",
+      "title": "C major followed by harmonic black doubles",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "cue_midi": [
+            60,
+            64,
+            67,
+            72
+          ],
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            1,
+            3,
+            6,
+            8,
+            10
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the shortened single-tone mixed pattern and optional finger counting. App adaptation: synthesized MIDI 36–84 is a finite playback range, not a source-prescribed register or vocal octave requirement; synthesized guitar references do not assess physical string technique. Source pattern is three white singles followed by one black single (3W1B), not four whites or an old modulo-five cycle. Optional fourth-finger, third-finger, second-finger, thumb counting marks black on the thumb. Source completion is three rounds of ten patterns: forty tones per round, thirty complete patterns total. The source mapping interprets ten as patterns under the continued drill convention. App policy inherited from the class-14 implementation, not a source-specified reset rule: all four tones must be correct without assistance for pattern credit. An error or assistance discards only the current pattern; earlier completed patterns and rounds remain. Correct through the pattern then begin a new one. No full-round reset or fixed tempo is invented. App sampling chooses single white or black notes at random in the disclosed range. The generic runtime counts white_count + 1 tones per pattern.",
+      "id": 4,
+      "implementation_status": "implemented",
+      "maxHits": 30,
+      "practice_uid": "master-class-17-p03",
+      "session": {
+        "assessment": "keyboard",
+        "error_policy": "discard_current_pattern",
+        "kind": "patterns",
+        "patterns_per_round": 10,
+        "rounds": 3,
+        "target": 10
+      },
+      "source_practice_id": "master-class-17-p03",
+      "title": "Black-and-white drill: three white singles, one black single",
+      "template": "MIXED_PATTERN",
+      "type": "pitch_naming",
+      "generation": {
+        "mixed_pattern": {
+          "black_pitch_classes": [
+            1,
+            3,
+            6,
+            8,
+            10
+          ],
+          "midi_max": 84,
+          "midi_min": 36,
+          "white_count": 3,
+          "white_pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ]
+        }
+      }
+    },
+    {
+      "description": "Learn the black harmonic-fours singing task, slow pacing, and octave guidance. App adaptation: synthesized MIDI 36–84 is a finite playback range, not a source-prescribed register or vocal octave requirement; synthesized guitar references do not assess physical string technique. App adaptation: random sampling and span 0–48 are implementation choices. Distinct means distinct absolute MIDI notes, not distinct pitch classes: exact repeated MIDI notes are excluded within an example, but octave duplications are allowed. Four simultaneous black-key tones are sampled across the broad register with distinct absolute MIDI notes, not distinct pitch classes; octave duplicates remain possible. Go slowly, unlock and sing first, then identify actual tones. Inherited app verification convention from class 14: twenty consecutive correct examples per round; an error resets only the current round. Local correction/reset details are unspecified; these runtime rules are app policy, not new source instructions. App uses one round of twenty for each version by inheritance. Source round size is not restated; one round per version is inferred from “another verification round,” and the singing count is not independently restated. Singing direction is also not restated: bottom-up response is an inherited app choice, not a new source prescription. Singing is self-reported, not microphone graded. Naming is bottom-up; reordering hints are assistance rather than unassisted credit.",
+      "id": 5,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-17-p04",
+      "session": {
+        "assessment": "self_report",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-17-p04",
+      "title": "Black harmonic fours — unlock and sing",
+      "template": "PITCH_IDENTIFY_DRILL",
+      "type": "pitch_extraction",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 4,
+          "pitch_classes": [
+            1,
+            3,
+            6,
+            8,
+            10
+          ],
+          "presentation": "simultaneous",
+          "response": "sing",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check identification after singing and the black-key/octave restrictions for fours. App adaptation: synthesized MIDI 36–84 is a finite playback range, not a source-prescribed register or vocal octave requirement; synthesized guitar references do not assess physical string technique. App adaptation: random sampling and span 0–48 are implementation choices. Distinct means distinct absolute MIDI notes, not distinct pitch classes: exact repeated MIDI notes are excluded within an example, but octave duplications are allowed. Four simultaneous black-key tones are sampled across the broad register with distinct absolute MIDI notes, not distinct pitch classes; octave duplicates remain possible. Go slowly, unlock and sing first, then identify actual tones. Inherited app verification convention from class 14: twenty consecutive correct examples per round; an error resets only the current round. Local correction/reset details are unspecified; these runtime rules are app policy, not new source instructions. App uses one round of twenty for each version by inheritance. Source round size is not restated; one round per version is inferred from “another verification round,” and the singing count is not independently restated. Singing direction is also not restated: bottom-up response is an inherited app choice, not a new source prescription. Singing is self-reported, not microphone graded. Naming is bottom-up; reordering hints are assistance rather than unassisted credit.",
+      "id": 6,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "practice_uid": "master-class-17-p05",
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-17-p05",
+      "title": "Black harmonic fours — identify pitches",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 4,
+          "pitch_classes": [
+            1,
+            3,
+            6,
+            8,
+            10
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the guitar A/G sequence and the change from earlier A/D references. App adaptation: synthesized MIDI 36–84 is a finite playback range, not a source-prescribed register or vocal octave requirement; synthesized guitar references do not assess physical string technique. Source changes the earlier A/D drill to A/G: A,t,A,t,A,t,t,G,t,G,t,G,t,t, then repeat. App synthesized open-string references are A2 MIDI 45 and G3 MIDI 55, labeled A and G; targets are random chromatic tones in MIDI 36–84. Three cue-target alternations plus one extra uncued target per reference block implement the spoken pattern. Open keyboard-assessed practice has no invented verification quota, mastery score or reset procedure.",
+      "id": 7,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-17-p06",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-17-p06",
+      "title": "Alternating A-string/G-string drill",
+      "template": "REFERENCE_PATTERN",
+      "type": "pitch_naming",
+      "generation": {
+        "reference_pattern": {
+          "cue_a_label": "A",
+          "cue_a_midi": 45,
+          "cue_b_label": "G",
+          "cue_b_midi": 55,
+          "midi_max": 84,
+          "midi_min": 36,
+          "mode": "extra_targets",
+          "targets_per_cue": 3
+        }
+      }
+    },
+    {
+      "description": "Check the F-sharp meditation addition and continuation of doubles. App adaptation: synthesized MIDI 36–84 is a finite playback range, not a source-prescribed register or vocal octave requirement; synthesized guitar references do not assess physical string technique. App adaptation: random sampling and span 0–48 are implementation choices. Distinct means distinct absolute MIDI notes, not distinct pitch classes: exact repeated MIDI notes are excluded within an example, but octave duplications are allowed. Collection is standard: C major plus A-flat and F-sharp. These are nine-tone extended familiar collections, not the earlier four-tone diminished-seventh subset. Guitar adds C natural deliberately rather than applying the earlier minor-third transposition mechanically. Continue doubles: imagine, sing, then check; no target audio precedes recall. App selects two distinct absolute MIDI notes in random order. Open self-assessment imposes no verification count, cents tolerance or microphone grade. Source does not restate melodic versus harmonic format or completion count. App default check mode is sequential with a user-selectable simultaneous alternative; this UI choice does not resolve the source uncertainty.",
+      "id": 8,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-17-p07",
+      "recall_check_mode": "sequential",
+      "recall_check_modes": [
+        "sequential",
+        "simultaneous"
+      ],
+      "recall_count": 2,
+      "session": {
+        "assessment": "self_report",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-17-p07",
+      "title": "Meditation doubles: add F sharp",
+      "template": "MEDITATION",
+      "type": "meditation",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "recall",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check why guitar meditation adds C natural rather than following the earlier transposition. App adaptation: synthesized MIDI 36–84 is a finite playback range, not a source-prescribed register or vocal octave requirement; synthesized guitar references do not assess physical string technique. App adaptation: random sampling and span 0–48 are implementation choices. Distinct means distinct absolute MIDI notes, not distinct pitch classes: exact repeated MIDI notes are excluded within an example, but octave duplications are allowed. Collection is guitar: A major plus F-natural and C-natural. These are nine-tone extended familiar collections, not the earlier four-tone diminished-seventh subset. Guitar adds C natural deliberately rather than applying the earlier minor-third transposition mechanically. Continue doubles: imagine, sing, then check; no target audio precedes recall. App selects two distinct absolute MIDI notes in random order. Open self-assessment imposes no verification count, cents tolerance or microphone grade. Source does not restate melodic versus harmonic format or completion count. App default check mode is sequential with a user-selectable simultaneous alternative; this UI choice does not resolve the source uncertainty.",
+      "id": 9,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-17-p08",
+      "recall_check_mode": "sequential",
+      "recall_check_modes": [
+        "sequential",
+        "simultaneous"
+      ],
+      "recall_count": 2,
+      "session": {
+        "assessment": "self_report",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-17-p08",
+      "title": "Meditation doubles: add C natural",
+      "template": "MEDITATION",
+      "type": "meditation",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "recall",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check when to keep or optionally change the pre-session recalled tone. App organization: this source group has separate standard C and guitar A opening-recall guides. Initial standard C uses MIDI 60; selectable MIDI 48–84 is an app register choice, not a prescribed singing octave. First recall starts silently, without autoplay: imagine and sing before explicitly playing to check. Open self-assessment is not a scored verification round. Changing the root is optional only when the current C or A feels subjectively pretty consistent. Otherwise continue without worry. No cents tolerance, consecutive-success threshold, numeric readiness criterion, required new root or quota is invented.",
+      "id": 10,
+      "implementation_status": "interactive_guidance",
+      "maxHits": 0,
+      "practice_uid": "master-class-17-p09-standard-reference",
+      "session": {
+        "assessment": "self_report",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-17-p09",
+      "title": "Sing the reference before each session; change it when consistent — standard C",
+      "template": "MEDITATION_GUIDE",
+      "type": "meditation",
+      "generation": {
+        "meditation": {
+          "anchor_midi": 60,
+          "midi_max": 84,
+          "midi_min": 48,
+          "mode": "first_recall"
+        }
+      }
+    },
+    {
+      "description": "Check when to keep or optionally change the pre-session recalled tone. App organization: this source group has separate standard C and guitar A opening-recall guides. Initial guitar A uses MIDI 57; selectable MIDI 48–84 is an app register choice, not a prescribed singing octave. First recall starts silently, without autoplay: imagine and sing before explicitly playing to check. Open self-assessment is not a scored verification round. Changing the root is optional only when the current C or A feels subjectively pretty consistent. Otherwise continue without worry. No cents tolerance, consecutive-success threshold, numeric readiness criterion, required new root or quota is invented.",
+      "id": 13,
+      "implementation_status": "interactive_guidance",
+      "maxHits": 0,
+      "practice_uid": "master-class-17-p09-guitar-reference",
+      "session": {
+        "assessment": "self_report",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-17-p09",
+      "title": "Sing the reference before each session; change it when consistent — guitar A",
+      "template": "MEDITATION_GUIDE",
+      "type": "meditation",
+      "generation": {
+        "meditation": {
+          "anchor_midi": 57,
+          "midi_max": 84,
+          "midi_min": 48,
+          "mode": "first_recall"
+        }
+      }
+    },
+    {
+      "description": "Check the explicit team F-sharp addition without inferring a new drill format. Required source-core manual partner continuation: add F sharp to C major plus A flat and continue previously learned partner work. The source changes available tones but does not establish which team forms, diminished subsets or both are reissued; local counts, corrections and register remain unspecified. Do not merge the new tone into the older restricted diminished-seventh drill or claim that every earlier form is newly assigned. The five following digital examples are OPTIONAL app choices using the full nine-tone extended collection, not Burge prescriptions, required verification forms or evidence resolving the continuation scope. Completing them is not required for class completion. Manual acknowledgement records source-guidance review/participation only; no verification quota or numeric mastery criterion is invented.",
+      "id": 11,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-17-p10",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-17-p10",
+      "title": "Team continuation: add F sharp",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "inherited_unspecified",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_naming",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Play the example, then tap its note names: bottom-up for a chord, in played order for a melody. Check your answer before the next example.",
+          "interaction": "pitch_naming",
+          "low": 48,
+          "pool": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Check the explicit team F-sharp addition without inferring a new drill format. OPTIONAL digital app adaptation, not a Burge-prescribed class-17 form: single naming example for keyboard/standard team tones. This choice is not required and is skipped by class-completion gating. App pool is the full extended nine-tone collection [0, 2, 4, 5, 6, 7, 8, 9, 11]: C major plus A-flat and F-sharp. It is NOT the earlier restricted diminished-seventh set. The source sentence adds a tone but does not assign all five forms, a register, verification sizes or corrections. App adaptation: synthesized MIDI 36–84 is a finite playback range, not a source-prescribed register or vocal octave requirement; synthesized guitar references do not assess physical string technique. App adaptation: random sampling and span 0–48 are implementation choices. Distinct means distinct absolute MIDI notes, not distinct pitch classes: exact repeated MIDI notes are excluded within an example, but octave duplications are allowed. Open keyboard-assessed naming has target zero and no verification quota. Melodic examples are sequential in random order and answered in presentation order; harmonic examples sound simultaneously and are named bottom-up. These presentation, ordering and sampling choices are optional app examples, not settled source continuation requirements. Source inherited-unspecified completion and all source uncertainties remain unchanged. Required source-core partner guidance is separate; optional example completion is never required.",
+      "id": 14,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-17-p10-optional-single",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-17-p10",
+      "title": "OPTIONAL app example — keyboard/standard — single",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the explicit team F-sharp addition without inferring a new drill format. OPTIONAL digital app adaptation, not a Burge-prescribed class-17 form: melodic double naming example for keyboard/standard team tones. This choice is not required and is skipped by class-completion gating. App pool is the full extended nine-tone collection [0, 2, 4, 5, 6, 7, 8, 9, 11]: C major plus A-flat and F-sharp. It is NOT the earlier restricted diminished-seventh set. The source sentence adds a tone but does not assign all five forms, a register, verification sizes or corrections. App adaptation: synthesized MIDI 36–84 is a finite playback range, not a source-prescribed register or vocal octave requirement; synthesized guitar references do not assess physical string technique. App adaptation: random sampling and span 0–48 are implementation choices. Distinct means distinct absolute MIDI notes, not distinct pitch classes: exact repeated MIDI notes are excluded within an example, but octave duplications are allowed. Open keyboard-assessed naming has target zero and no verification quota. Melodic examples are sequential in random order and answered in presentation order; harmonic examples sound simultaneously and are named bottom-up. These presentation, ordering and sampling choices are optional app examples, not settled source continuation requirements. Source inherited-unspecified completion and all source uncertainties remain unchanged. Required source-core partner guidance is separate; optional example completion is never required.",
+      "id": 15,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-17-p10-optional-melodic-double",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-17-p10",
+      "title": "OPTIONAL app example — keyboard/standard — melodic double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the explicit team F-sharp addition without inferring a new drill format. OPTIONAL digital app adaptation, not a Burge-prescribed class-17 form: harmonic double naming example for keyboard/standard team tones. This choice is not required and is skipped by class-completion gating. App pool is the full extended nine-tone collection [0, 2, 4, 5, 6, 7, 8, 9, 11]: C major plus A-flat and F-sharp. It is NOT the earlier restricted diminished-seventh set. The source sentence adds a tone but does not assign all five forms, a register, verification sizes or corrections. App adaptation: synthesized MIDI 36–84 is a finite playback range, not a source-prescribed register or vocal octave requirement; synthesized guitar references do not assess physical string technique. App adaptation: random sampling and span 0–48 are implementation choices. Distinct means distinct absolute MIDI notes, not distinct pitch classes: exact repeated MIDI notes are excluded within an example, but octave duplications are allowed. Open keyboard-assessed naming has target zero and no verification quota. Melodic examples are sequential in random order and answered in presentation order; harmonic examples sound simultaneously and are named bottom-up. These presentation, ordering and sampling choices are optional app examples, not settled source continuation requirements. Source inherited-unspecified completion and all source uncertainties remain unchanged. Required source-core partner guidance is separate; optional example completion is never required.",
+      "id": 16,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-17-p10-optional-harmonic-double",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-17-p10",
+      "title": "OPTIONAL app example — keyboard/standard — harmonic double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the explicit team F-sharp addition without inferring a new drill format. OPTIONAL digital app adaptation, not a Burge-prescribed class-17 form: melodic triple naming example for keyboard/standard team tones. This choice is not required and is skipped by class-completion gating. App pool is the full extended nine-tone collection [0, 2, 4, 5, 6, 7, 8, 9, 11]: C major plus A-flat and F-sharp. It is NOT the earlier restricted diminished-seventh set. The source sentence adds a tone but does not assign all five forms, a register, verification sizes or corrections. App adaptation: synthesized MIDI 36–84 is a finite playback range, not a source-prescribed register or vocal octave requirement; synthesized guitar references do not assess physical string technique. App adaptation: random sampling and span 0–48 are implementation choices. Distinct means distinct absolute MIDI notes, not distinct pitch classes: exact repeated MIDI notes are excluded within an example, but octave duplications are allowed. Open keyboard-assessed naming has target zero and no verification quota. Melodic examples are sequential in random order and answered in presentation order; harmonic examples sound simultaneously and are named bottom-up. These presentation, ordering and sampling choices are optional app examples, not settled source continuation requirements. Source inherited-unspecified completion and all source uncertainties remain unchanged. Required source-core partner guidance is separate; optional example completion is never required.",
+      "id": 17,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-17-p10-optional-melodic-triple",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-17-p10",
+      "title": "OPTIONAL app example — keyboard/standard — melodic triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the explicit team F-sharp addition without inferring a new drill format. OPTIONAL digital app adaptation, not a Burge-prescribed class-17 form: harmonic triple naming example for keyboard/standard team tones. This choice is not required and is skipped by class-completion gating. App pool is the full extended nine-tone collection [0, 2, 4, 5, 6, 7, 8, 9, 11]: C major plus A-flat and F-sharp. It is NOT the earlier restricted diminished-seventh set. The source sentence adds a tone but does not assign all five forms, a register, verification sizes or corrections. App adaptation: synthesized MIDI 36–84 is a finite playback range, not a source-prescribed register or vocal octave requirement; synthesized guitar references do not assess physical string technique. App adaptation: random sampling and span 0–48 are implementation choices. Distinct means distinct absolute MIDI notes, not distinct pitch classes: exact repeated MIDI notes are excluded within an example, but octave duplications are allowed. Open keyboard-assessed naming has target zero and no verification quota. Melodic examples are sequential in random order and answered in presentation order; harmonic examples sound simultaneously and are named bottom-up. These presentation, ordering and sampling choices are optional app examples, not settled source continuation requirements. Source inherited-unspecified completion and all source uncertainties remain unchanged. Required source-core partner guidance is separate; optional example completion is never required.",
+      "id": 18,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-17-p10-optional-harmonic-triple",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-17-p10",
+      "title": "OPTIONAL app example — keyboard/standard — harmonic triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the explicit guitar-team C-natural addition without inferring a new drill format. Required source-core manual partner continuation: add C natural to A major plus F natural and continue previously learned partner work. The source changes available tones but does not establish which team forms, diminished subsets or both are reissued; local counts, corrections and register remain unspecified. Do not merge the new tone into the older restricted diminished-seventh drill or claim that every earlier form is newly assigned. The five following digital examples are OPTIONAL app choices using the full nine-tone extended collection, not Burge prescriptions, required verification forms or evidence resolving the continuation scope. Completing them is not required for class completion. Manual acknowledgement records source-guidance review/participation only; no verification quota or numeric mastery criterion is invented.",
+      "id": 12,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-17-p11",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-17-p11",
+      "title": "Team continuation: add C natural",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "inherited_unspecified",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_naming",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Play the example, then tap its note names: bottom-up for a chord, in played order for a melody. Check your answer before the next example.",
+          "interaction": "pitch_naming",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Check the explicit guitar-team C-natural addition without inferring a new drill format. OPTIONAL digital app adaptation, not a Burge-prescribed class-17 form: single naming example for guitar team tones. This choice is not required and is skipped by class-completion gating. App pool is the full extended nine-tone collection [0, 1, 2, 4, 5, 6, 8, 9, 11]: A major plus F-natural and C-natural. It is NOT the earlier restricted diminished-seventh set. The source sentence adds a tone but does not assign all five forms, a register, verification sizes or corrections. App adaptation: synthesized MIDI 36–84 is a finite playback range, not a source-prescribed register or vocal octave requirement; synthesized guitar references do not assess physical string technique. App adaptation: random sampling and span 0–48 are implementation choices. Distinct means distinct absolute MIDI notes, not distinct pitch classes: exact repeated MIDI notes are excluded within an example, but octave duplications are allowed. Open keyboard-assessed naming has target zero and no verification quota. Melodic examples are sequential in random order and answered in presentation order; harmonic examples sound simultaneously and are named bottom-up. These presentation, ordering and sampling choices are optional app examples, not settled source continuation requirements. Source inherited-unspecified completion and all source uncertainties remain unchanged. Required source-core partner guidance is separate; optional example completion is never required.",
+      "id": 19,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-17-p11-optional-single",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-17-p11",
+      "title": "OPTIONAL app example — guitar — single",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the explicit guitar-team C-natural addition without inferring a new drill format. OPTIONAL digital app adaptation, not a Burge-prescribed class-17 form: melodic double naming example for guitar team tones. This choice is not required and is skipped by class-completion gating. App pool is the full extended nine-tone collection [0, 1, 2, 4, 5, 6, 8, 9, 11]: A major plus F-natural and C-natural. It is NOT the earlier restricted diminished-seventh set. The source sentence adds a tone but does not assign all five forms, a register, verification sizes or corrections. App adaptation: synthesized MIDI 36–84 is a finite playback range, not a source-prescribed register or vocal octave requirement; synthesized guitar references do not assess physical string technique. App adaptation: random sampling and span 0–48 are implementation choices. Distinct means distinct absolute MIDI notes, not distinct pitch classes: exact repeated MIDI notes are excluded within an example, but octave duplications are allowed. Open keyboard-assessed naming has target zero and no verification quota. Melodic examples are sequential in random order and answered in presentation order; harmonic examples sound simultaneously and are named bottom-up. These presentation, ordering and sampling choices are optional app examples, not settled source continuation requirements. Source inherited-unspecified completion and all source uncertainties remain unchanged. Required source-core partner guidance is separate; optional example completion is never required.",
+      "id": 20,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-17-p11-optional-melodic-double",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-17-p11",
+      "title": "OPTIONAL app example — guitar — melodic double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the explicit guitar-team C-natural addition without inferring a new drill format. OPTIONAL digital app adaptation, not a Burge-prescribed class-17 form: harmonic double naming example for guitar team tones. This choice is not required and is skipped by class-completion gating. App pool is the full extended nine-tone collection [0, 1, 2, 4, 5, 6, 8, 9, 11]: A major plus F-natural and C-natural. It is NOT the earlier restricted diminished-seventh set. The source sentence adds a tone but does not assign all five forms, a register, verification sizes or corrections. App adaptation: synthesized MIDI 36–84 is a finite playback range, not a source-prescribed register or vocal octave requirement; synthesized guitar references do not assess physical string technique. App adaptation: random sampling and span 0–48 are implementation choices. Distinct means distinct absolute MIDI notes, not distinct pitch classes: exact repeated MIDI notes are excluded within an example, but octave duplications are allowed. Open keyboard-assessed naming has target zero and no verification quota. Melodic examples are sequential in random order and answered in presentation order; harmonic examples sound simultaneously and are named bottom-up. These presentation, ordering and sampling choices are optional app examples, not settled source continuation requirements. Source inherited-unspecified completion and all source uncertainties remain unchanged. Required source-core partner guidance is separate; optional example completion is never required.",
+      "id": 21,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-17-p11-optional-harmonic-double",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-17-p11",
+      "title": "OPTIONAL app example — guitar — harmonic double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the explicit guitar-team C-natural addition without inferring a new drill format. OPTIONAL digital app adaptation, not a Burge-prescribed class-17 form: melodic triple naming example for guitar team tones. This choice is not required and is skipped by class-completion gating. App pool is the full extended nine-tone collection [0, 1, 2, 4, 5, 6, 8, 9, 11]: A major plus F-natural and C-natural. It is NOT the earlier restricted diminished-seventh set. The source sentence adds a tone but does not assign all five forms, a register, verification sizes or corrections. App adaptation: synthesized MIDI 36–84 is a finite playback range, not a source-prescribed register or vocal octave requirement; synthesized guitar references do not assess physical string technique. App adaptation: random sampling and span 0–48 are implementation choices. Distinct means distinct absolute MIDI notes, not distinct pitch classes: exact repeated MIDI notes are excluded within an example, but octave duplications are allowed. Open keyboard-assessed naming has target zero and no verification quota. Melodic examples are sequential in random order and answered in presentation order; harmonic examples sound simultaneously and are named bottom-up. These presentation, ordering and sampling choices are optional app examples, not settled source continuation requirements. Source inherited-unspecified completion and all source uncertainties remain unchanged. Required source-core partner guidance is separate; optional example completion is never required.",
+      "id": 22,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-17-p11-optional-melodic-triple",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-17-p11",
+      "title": "OPTIONAL app example — guitar — melodic triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the explicit guitar-team C-natural addition without inferring a new drill format. OPTIONAL digital app adaptation, not a Burge-prescribed class-17 form: harmonic triple naming example for guitar team tones. This choice is not required and is skipped by class-completion gating. App pool is the full extended nine-tone collection [0, 1, 2, 4, 5, 6, 8, 9, 11]: A major plus F-natural and C-natural. It is NOT the earlier restricted diminished-seventh set. The source sentence adds a tone but does not assign all five forms, a register, verification sizes or corrections. App adaptation: synthesized MIDI 36–84 is a finite playback range, not a source-prescribed register or vocal octave requirement; synthesized guitar references do not assess physical string technique. App adaptation: random sampling and span 0–48 are implementation choices. Distinct means distinct absolute MIDI notes, not distinct pitch classes: exact repeated MIDI notes are excluded within an example, but octave duplications are allowed. Open keyboard-assessed naming has target zero and no verification quota. Melodic examples are sequential in random order and answered in presentation order; harmonic examples sound simultaneously and are named bottom-up. These presentation, ordering and sampling choices are optional app examples, not settled source continuation requirements. Source inherited-unspecified completion and all source uncertainties remain unchanged. Required source-core partner guidance is separate; optional example completion is never required.",
+      "id": 23,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-17-p11-optional-harmonic-triple",
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-17-p11",
+      "title": "OPTIONAL app example — guitar — harmonic triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    }
+  ],
+  "listen": [
+    {
+      "description": "Source audio for Master Class 17.",
+      "id": 0,
+      "link": "https://youtu.be/0OY4qfGBhZE",
+      "maxHits": 1,
+      "title": "Listen to masterclass",
+      "template": "PLAYER"
+    }
+  ],
+  "comments": [
+    {
+      "description": "Class 17 source coverage and adaptation boundaries.",
+      "id": 1,
+      "maxHits": 1,
+      "text": "Eleven source groups; text-supported, audio unverified. Required partner speed recognition and team continuation are manual guidance. Ten OPTIONAL digital naming examples are app choices, not Burge-prescribed forms or verification assignments; they do not gate class completion. The team task scope and local completion counts remain unresolved. Meditation doubles offer sequential or simultaneous checks without a quota. Opening recall starts silently on standard C or guitar A; changing the root is optional only when subjectively consistent. See each activity Info for source instructions, evidence, unchanged completion/uncertainties and disclosed app policies.",
+      "title": "Coverage, source status and app adaptations",
+      "template": "COMMENTS"
+    }
+  ],
+  "settings": [],
+  "source_notes": "res://curriculum/notes/class-17.json"
+}

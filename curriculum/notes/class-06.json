@@ -1,0 +1,2061 @@
+{
+  "2": {
+    "completion": {
+      "details": "One round: 20 consecutive correct examples, not 20 attempts or Next clicks; error resets the count.",
+      "kind": "verification_round"
+    },
+    "correction": "Replay gently; if a component remains unclear, hear it separately and then in the pair again. Correct an error and restart the consecutive count.",
+    "implementation_decisions": [
+      "Do not substitute arbitrary chromatic intervals for adjacent white-key seconds.",
+      "No automatic microphone correctness or cents tolerance is supported by the transcript."
+    ],
+    "info": {
+      "completion": {
+        "details": "One round: 20 consecutive correct examples, not 20 attempts or Next clicks; error resets the count.",
+        "kind": "verification_round"
+      },
+      "correction": "Replay gently; if a component remains unclear, hear it separately and then in the pair again. Correct an error and restart the consecutive count.",
+      "implementation_decisions": [
+        "Do not substitute arbitrary chromatic intervals for adjacent white-key seconds.",
+        "No automatic microphone correctness or cents tolerance is supported by the transcript."
+      ],
+      "purpose": "Separate two dissonant simultaneous pitches.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 06 - The Perfect Pitch Ear Training SuperCourse [Au0ns633Yps].mp3",
+      "source_instructions": [
+        "Play any adjacent white keys together, including major and minor seconds, then sing bottom-up.",
+        "Check each answer; correct mistakes before continuing. One verification round is 20 correct in a row; a mistake restarts the count."
+      ],
+      "source_lesson_id": "master-class-06",
+      "source_windows": [
+        {
+          "description": "Keyboard seconds: adjacent white keys and bottom-up singing.",
+          "end": 379.32,
+          "start": 343.16
+        },
+        {
+          "description": "Keyboard/guitar pools and twenty-consecutive verification with error reset.",
+          "end": 607.62,
+          "start": 512.88
+        }
+      ],
+      "uncertainties": [
+        "Exact MIDI bounds, timing and vocal tolerance are unspecified."
+      ]
+    },
+    "source_instructions": [
+      "Play any adjacent white keys together, including major and minor seconds, then sing bottom-up.",
+      "Check each answer; correct mistakes before continuing. One verification round is 20 correct in a row; a mistake restarts the count."
+    ],
+    "uncertainties": [
+      "Exact MIDI bounds, timing and vocal tolerance are unspecified."
+    ]
+  },
+  "3": {
+    "completion": {
+      "details": "One round of 20 consecutive correct; error resets count.",
+      "kind": "verification_round"
+    },
+    "correction": "Replay gently, isolate a difficult component and rejoin it to the whole sound. Correct errors and restart count.",
+    "implementation_decisions": [
+      "Keyboard close is operationally one-hand reach. Do not silently redefine it as a strict less-than-octave formula.",
+      "App adaptation: max_span 12 semitones inclusive is a one-hand approximation, not an exact source-defined keyboard-close cutoff."
+    ],
+    "info": {
+      "completion": {
+        "details": "One round of 20 consecutive correct; error resets count.",
+        "kind": "verification_round"
+      },
+      "correction": "Replay gently, isolate a difficult component and rejoin it to the whole sound. Correct errors and restart count.",
+      "implementation_decisions": [
+        "Keyboard close is operationally one-hand reach. Do not silently redefine it as a strict less-than-octave formula.",
+        "App adaptation: max_span 12 semitones inclusive is a one-hand approximation, not an exact source-defined keyboard-close cutoff."
+      ],
+      "purpose": "Separate arbitrary close two-tone sounds.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 06 - The Perfect Pitch Ear Training SuperCourse [Au0ns633Yps].mp3",
+      "source_instructions": [
+        "After seconds, reach anywhere and play any two black or white keys with one hand, so they are not too widely spaced.",
+        "Listen, sing bottom-up, check yourself and pass one verification round."
+      ],
+      "source_lesson_id": "master-class-06",
+      "source_windows": [
+        {
+          "description": "Keyboard two-close: black/white keys, one hand, check and pass one round.",
+          "end": 785.54,
+          "start": 729.62
+        }
+      ],
+      "uncertainties": [
+        "A hard numeric keyboard-close cutoff is not given; the comparison report's within-octave characterization describes app data, not a quoted keyboard rule."
+      ]
+    },
+    "source_instructions": [
+      "After seconds, reach anywhere and play any two black or white keys with one hand, so they are not too widely spaced.",
+      "Listen, sing bottom-up, check yourself and pass one verification round."
+    ],
+    "uncertainties": [
+      "A hard numeric keyboard-close cutoff is not given; the comparison report's within-octave characterization describes app data, not a quoted keyboard rule."
+    ]
+  },
+  "4": {
+    "completion": {
+      "details": "One round of 20 consecutive correct; error resets count.",
+      "kind": "verification_round"
+    },
+    "correction": "Shared gentle replay/isolation/check procedure; correct errors and restart count.",
+    "implementation_decisions": [
+      "A span at or below an octave does not qualify as the explicitly defined two-tone-wide challenge.",
+      "Do not require sung octave matching."
+    ],
+    "info": {
+      "completion": {
+        "details": "One round of 20 consecutive correct; error resets count.",
+        "kind": "verification_round"
+      },
+      "correction": "Shared gentle replay/isolation/check procedure; correct errors and restart count.",
+      "implementation_decisions": [
+        "A span at or below an octave does not qualify as the explicitly defined two-tone-wide challenge.",
+        "Do not require sung octave matching."
+      ],
+      "purpose": "Hear separated pitches and reproduce their pitch classes within vocal range.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 06 - The Perfect Pitch Ear Training SuperCourse [Au0ns633Yps].mp3",
+      "source_instructions": [
+        "Use two hands to play any two tones more than an octave apart together.",
+        "Listen in their original registers, then sing from bottom to top using whatever vocal range is available; matching the played octave is not important.",
+        "Pass one verification round."
+      ],
+      "source_lesson_id": "master-class-06",
+      "source_windows": [
+        {
+          "description": "Keyboard two-wide, greater than an octave, flexible vocal octave and one round.",
+          "end": 837.14,
+          "start": 785.54
+        }
+      ],
+      "uncertainties": [
+        "Maximum spread and exact register limits are not prescribed."
+      ]
+    },
+    "source_instructions": [
+      "Use two hands to play any two tones more than an octave apart together.",
+      "Listen in their original registers, then sing from bottom to top using whatever vocal range is available; matching the played octave is not important.",
+      "Pass one verification round."
+    ],
+    "uncertainties": [
+      "Maximum spread and exact register limits are not prescribed."
+    ]
+  },
+  "5": {
+    "completion": {
+      "details": "One round of 20 consecutive correct; error resets count.",
+      "kind": "verification_round"
+    },
+    "correction": "For an unclear middle or other tone, replay the chord gently; isolate the problem tone, then listen to it in the chord. Correct an error and restart count.",
+    "implementation_decisions": [
+      "Keep one-hand reach as the actual keyboard instruction; a numeric cutoff is an implementation decision, not a quoted requirement.",
+      "App adaptation: max_span 12 semitones inclusive approximates one-hand reach; this numeric limit is not prescribed by the source."
+    ],
+    "info": {
+      "completion": {
+        "details": "One round of 20 consecutive correct; error resets count.",
+        "kind": "verification_round"
+      },
+      "correction": "For an unclear middle or other tone, replay the chord gently; isolate the problem tone, then listen to it in the chord. Correct an error and restart count.",
+      "implementation_decisions": [
+        "Keep one-hand reach as the actual keyboard instruction; a numeric cutoff is an implementation decision, not a quoted requirement.",
+        "App adaptation: max_span 12 semitones inclusive approximates one-hand reach; this numeric limit is not prescribed by the source."
+      ],
+      "purpose": "Hear each of three simultaneous tones independently.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 06 - The Perfect Pitch Ear Training SuperCourse [Au0ns633Yps].mp3",
+      "source_instructions": [
+        "Play any three tones together with one hand.",
+        "Listen until each note is heard distinctly, sing bottom-up, and check yourself.",
+        "Pass one verification round of twenty."
+      ],
+      "source_lesson_id": "master-class-06",
+      "source_windows": [
+        {
+          "description": "Keyboard three-close, one hand, bottom-up check and twenty-correct round.",
+          "end": 903.02,
+          "start": 870.94
+        },
+        {
+          "description": "Gentle replay and isolate unclear chord components before returning to the whole.",
+          "end": 1052.1,
+          "start": 984.44
+        }
+      ],
+      "uncertainties": [
+        "Exact hand span, register and permitted repeated pitch classes are not specified."
+      ]
+    },
+    "source_instructions": [
+      "Play any three tones together with one hand.",
+      "Listen until each note is heard distinctly, sing bottom-up, and check yourself.",
+      "Pass one verification round of twenty."
+    ],
+    "uncertainties": [
+      "Exact hand span, register and permitted repeated pitch classes are not specified."
+    ]
+  },
+  "6": {
+    "completion": {
+      "details": "One 20-consecutive-correct round under the session's general convention and closing instruction to pass all appropriate rounds; the three-wide passage does not locally repeat the round count.",
+      "kind": "verification_round_by_session_convention"
+    },
+    "correction": "Replay gently, isolate any missing component, return to the chord, check and correct; reset consecutive count on error.",
+    "implementation_decisions": [
+      "Do not claim the three-wide paragraph independently supplies a numeric span cutoff. Earlier two-wide explicitly means more than an octave; use that context transparently if defining digital wide.",
+      "App adaptation: min_span 13 interprets three-wide using the earlier explicitly greater-than-octave two-wide context; the three-wide source itself prescribes hand distribution, not a numeric cutoff."
+    ],
+    "info": {
+      "completion": {
+        "details": "One 20-consecutive-correct round under the session's general convention and closing instruction to pass all appropriate rounds; the three-wide passage does not locally repeat the round count.",
+        "kind": "verification_round_by_session_convention"
+      },
+      "correction": "Replay gently, isolate any missing component, return to the chord, check and correct; reset consecutive count on error.",
+      "implementation_decisions": [
+        "Do not claim the three-wide paragraph independently supplies a numeric span cutoff. Earlier two-wide explicitly means more than an octave; use that context transparently if defining digital wide.",
+        "App adaptation: min_span 13 interprets three-wide using the earlier explicitly greater-than-octave two-wide context; the three-wide source itself prescribes hand distribution, not a numeric cutoff."
+      ],
+      "purpose": "Separate three widely distributed simultaneous pitches.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 06 - The Perfect Pitch Ear Training SuperCourse [Au0ns633Yps].mp3",
+      "source_instructions": [
+        "After three tones close, do three tones wide: two tones in one hand and one in the other.",
+        "Apply bottom-up singing, checking and the session's appropriate verification-round convention."
+      ],
+      "source_lesson_id": "master-class-06",
+      "source_windows": [
+        {
+          "description": "Keyboard three-wide hand distribution.",
+          "end": 923.12,
+          "start": 904.54
+        },
+        {
+          "description": "Closing solo instruction: comfortable with drills and appropriate rounds passed.",
+          "end": 1379.55,
+          "start": 1365.37
+        }
+      ],
+      "uncertainties": [
+        "Three-wide exact cutoff is not restated; hand distribution is the direct instruction.",
+        "The round requirement follows session convention rather than a local explicit count."
+      ]
+    },
+    "source_instructions": [
+      "After three tones close, do three tones wide: two tones in one hand and one in the other.",
+      "Apply bottom-up singing, checking and the session's appropriate verification-round convention."
+    ],
+    "uncertainties": [
+      "Three-wide exact cutoff is not restated; hand distribution is the direct instruction.",
+      "The round requirement follows session convention rather than a local explicit count."
+    ]
+  },
+  "7": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "Use an actual guitar: whole-step/half-step pairs on different strings sound together, then sing bottom-up and check. Do not import keyboard white-key restrictions or invent tuning, fingerings or register bounds. Source one-round/twenty-consecutive/error-reset instructions remain manual learner practice instructions, not this app’s one-click grade."
+    ],
+    "audience": [
+      "solo guitarists"
+    ],
+    "completion": {
+      "details": "One round of 20 consecutive correct; error resets count.",
+      "kind": "verification_round"
+    },
+    "correction": "Hear a difficult component separately, then return to the pair; correct mistakes and restart the consecutive count.",
+    "evidence": [
+      {
+        "end": 393.6,
+        "quote": "you go up two frets and come to another tone.",
+        "segment_id": 69,
+        "start": 388.92
+      },
+      {
+        "end": 404.56,
+        "quote": "A minor second is when you just go up one fret, and that's called a half step.",
+        "segment_id": 71,
+        "start": 397.7
+      },
+      {
+        "end": 413.54,
+        "quote": "you'll have to figure out how to play your tones on two different strings,",
+        "segment_id": 73,
+        "start": 409.66
+      },
+      {
+        "end": 437.36,
+        "quote": "we'll play our tones together, harmonically, and we simply sing them from the bottom up.",
+        "segment_id": 77,
+        "start": 429.84
+      },
+      {
+        "end": 524.94,
+        "quote": "The guitarists, you're using all your tones, obviously.",
+        "segment_id": 100,
+        "start": 518.86
+      },
+      {
+        "end": 531.76,
+        "quote": "ourselves to have passed this drill when we can do one verification round.",
+        "segment_id": 101,
+        "start": 524.94
+      },
+      {
+        "end": 551.1,
+        "quote": "20 examples in a row, all correctly, without a mistake.",
+        "segment_id": 104,
+        "start": 542.48
+      }
+    ],
+    "implementation_decisions": [
+      "Keep guitar and keyboard seconds as different material constraints."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "Use an actual guitar: whole-step/half-step pairs on different strings sound together, then sing bottom-up and check. Do not import keyboard white-key restrictions or invent tuning, fingerings or register bounds. Source one-round/twenty-consecutive/error-reset instructions remain manual learner practice instructions, not this app’s one-click grade."
+      ],
+      "audience": [
+        "solo guitarists"
+      ],
+      "completion": {
+        "details": "One round of 20 consecutive correct; error resets count.",
+        "kind": "verification_round"
+      },
+      "correction": "Hear a difficult component separately, then return to the pair; correct mistakes and restart the consecutive count.",
+      "evidence": [
+        {
+          "end": 393.6,
+          "quote": "you go up two frets and come to another tone.",
+          "segment_id": 69,
+          "start": 388.92
+        },
+        {
+          "end": 404.56,
+          "quote": "A minor second is when you just go up one fret, and that's called a half step.",
+          "segment_id": 71,
+          "start": 397.7
+        },
+        {
+          "end": 413.54,
+          "quote": "you'll have to figure out how to play your tones on two different strings,",
+          "segment_id": 73,
+          "start": 409.66
+        },
+        {
+          "end": 437.36,
+          "quote": "we'll play our tones together, harmonically, and we simply sing them from the bottom up.",
+          "segment_id": 77,
+          "start": 429.84
+        },
+        {
+          "end": 524.94,
+          "quote": "The guitarists, you're using all your tones, obviously.",
+          "segment_id": 100,
+          "start": 518.86
+        },
+        {
+          "end": 531.76,
+          "quote": "ourselves to have passed this drill when we can do one verification round.",
+          "segment_id": 101,
+          "start": 524.94
+        },
+        {
+          "end": 551.1,
+          "quote": "20 examples in a row, all correctly, without a mistake.",
+          "segment_id": 104,
+          "start": 542.48
+        }
+      ],
+      "id": "master-class-06-p02",
+      "implementation_decisions": [
+        "Keep guitar and keyboard seconds as different material constraints."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "Form whole-step and half-step pairs: pitch distance two frets or one fret respectively.\n\nPlay on different strings so both tones sound together; sing bottom-up and check.\n\nUse all guitar tones, not a keyboard-white-key restriction; pass one verification round.\n\nSource presentation: Two simultaneous tones.\n\nSource response: Sing lower then upper and self-check.\n\nSource correction: Hear a difficult component separately, then return to the pair; correct mistakes and restart the consecutive count.\n\nSource completion (manual, not an app grade): {\"kind\": \"verification_round\", \"details\": \"One round of 20 consecutive correct; error resets count.\"}\n\nSource uncertainty: No exact pairs, fingerings or register limits are prescribed.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nUse an actual guitar: whole-step/half-step pairs on different strings sound together, then sing bottom-up and check. Do not import keyboard white-key restrictions or invent tuning, fingerings or register bounds. Source one-round/twenty-consecutive/error-reset instructions remain manual learner practice instructions, not this app’s one-click grade.",
+      "materials": {
+        "fingering": "different strings for simultaneous playback",
+        "instrument": "guitar",
+        "intervals": [
+          "major second",
+          "minor second"
+        ],
+        "note_pool": "all guitar tones"
+      },
+      "name": "Solo guitar: unlock major and minor seconds",
+      "prerequisites": [
+        "ability to form simultaneous seconds on guitar"
+      ],
+      "presentation": "Two simultaneous tones.",
+      "purpose": "Separate dissonant simultaneous guitar pitches.",
+      "relationship": "modified",
+      "response": "Sing lower then upper and self-check.",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Separate dissonant simultaneous guitar pitches.",
+      "source_audio": "David Lucas Burge - Master Class 06 - The Perfect Pitch Ear Training SuperCourse [Au0ns633Yps].mp3",
+      "source_instructions": [
+        "Form whole-step and half-step pairs: pitch distance two frets or one fret respectively.",
+        "Play on different strings so both tones sound together; sing bottom-up and check.",
+        "Use all guitar tones, not a keyboard-white-key restriction; pass one verification round."
+      ],
+      "source_lesson_id": "master-class-06",
+      "source_order": 2,
+      "source_practice_group": "master-class-06-p02",
+      "source_practice_id": "master-class-06-p02",
+      "source_sha256": "a5c3943caa2e6a834d8a847e1fc9e3c9c443813dbb23349c5e85dc570c09bc94",
+      "source_windows": [
+        {
+          "description": "Guitar whole/half steps on different strings, played together then sung bottom-up.",
+          "end": 440.84,
+          "start": 380.78
+        },
+        {
+          "description": "Guitar pool and twenty-consecutive verification with error reset.",
+          "end": 607.62,
+          "start": 512.88
+        }
+      ],
+      "uncertainties": [
+        "No exact pairs, fingerings or register limits are prescribed."
+      ]
+    },
+    "instructions": "Form whole-step and half-step pairs: pitch distance two frets or one fret respectively.\n\nPlay on different strings so both tones sound together; sing bottom-up and check.\n\nUse all guitar tones, not a keyboard-white-key restriction; pass one verification round.\n\nSource presentation: Two simultaneous tones.\n\nSource response: Sing lower then upper and self-check.\n\nSource correction: Hear a difficult component separately, then return to the pair; correct mistakes and restart the consecutive count.\n\nSource completion (manual, not an app grade): {\"kind\": \"verification_round\", \"details\": \"One round of 20 consecutive correct; error resets count.\"}\n\nSource uncertainty: No exact pairs, fingerings or register limits are prescribed.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nUse an actual guitar: whole-step/half-step pairs on different strings sound together, then sing bottom-up and check. Do not import keyboard white-key restrictions or invent tuning, fingerings or register bounds. Source one-round/twenty-consecutive/error-reset instructions remain manual learner practice instructions, not this app’s one-click grade.",
+    "materials": {
+      "fingering": "different strings for simultaneous playback",
+      "instrument": "guitar",
+      "intervals": [
+        "major second",
+        "minor second"
+      ],
+      "note_pool": "all guitar tones"
+    },
+    "name": "Solo guitar: unlock major and minor seconds",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [
+      "ability to form simultaneous seconds on guitar"
+    ],
+    "presentation": "Two simultaneous tones.",
+    "relationship": "modified",
+    "response": "Sing lower then upper and self-check.",
+    "skill": "Separate dissonant simultaneous guitar pitches.",
+    "sourceInfo": {
+      "purpose": "Separate dissonant simultaneous guitar pitches.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 06 - The Perfect Pitch Ear Training SuperCourse [Au0ns633Yps].mp3",
+      "source_lesson_id": "master-class-06",
+      "source_windows": [
+        {
+          "description": "Guitar whole/half steps on different strings, played together then sung bottom-up.",
+          "end": 440.84,
+          "start": 380.78
+        },
+        {
+          "description": "Guitar pool and twenty-consecutive verification with error reset.",
+          "end": 607.62,
+          "start": 512.88
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "Form whole-step and half-step pairs: pitch distance two frets or one fret respectively.",
+      "Play on different strings so both tones sound together; sing bottom-up and check.",
+      "Use all guitar tones, not a keyboard-white-key restriction; pass one verification round."
+    ],
+    "source_order": 2,
+    "source_practice_group": "master-class-06-p02",
+    "source_sha256": "a5c3943caa2e6a834d8a847e1fc9e3c9c443813dbb23349c5e85dc570c09bc94",
+    "uncertainties": [
+      "No exact pairs, fingerings or register limits are prescribed."
+    ]
+  },
+  "8": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "Live-guitar two-close unlocking: preserve “generally within an octave” and the learner’s spacing judgment, not a strict generated semitone cutoff. No fingerings, tuning, repeated-note policy or octave-pair rule is invented. Carry out the source verification process manually if applicable."
+    ],
+    "audience": [
+      "solo guitarists"
+    ],
+    "completion": {
+      "details": "One 20-consecutive-correct round, as the same referenced two-tone drill.",
+      "kind": "verification_round"
+    },
+    "correction": "Use the shared unlocking correction: isolate unclear tones, replay together, correct mistakes and restart count.",
+    "evidence": [
+      {
+        "end": 843.4,
+        "quote": "our solo guitar group can also do these",
+        "segment_id": 152,
+        "start": 837.14
+      },
+      {
+        "end": 849.64,
+        "quote": "same drills. Any two tones close and any two tones wide, just use your own",
+        "segment_id": 153,
+        "start": 843.4
+      },
+      {
+        "end": 864.56,
+        "quote": "Just generally close means within an octave of each other",
+        "segment_id": 156,
+        "start": 858.92
+      },
+      {
+        "end": 779.7,
+        "quote": "do one verification round,",
+        "segment_id": 142,
+        "start": 773.02
+      },
+      {
+        "end": 551.1,
+        "quote": "20 examples in a row, all correctly, without a mistake.",
+        "segment_id": 104,
+        "start": 542.48
+      }
+    ],
+    "implementation_decisions": [
+      "Preserve the source's approximate guitar-close guidance; do not impose an unsupported strict inequality at an octave."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "Live-guitar two-close unlocking: preserve “generally within an octave” and the learner’s spacing judgment, not a strict generated semitone cutoff. No fingerings, tuning, repeated-note policy or octave-pair rule is invented. Carry out the source verification process manually if applicable."
+      ],
+      "audience": [
+        "solo guitarists"
+      ],
+      "completion": {
+        "details": "One 20-consecutive-correct round, as the same referenced two-tone drill.",
+        "kind": "verification_round"
+      },
+      "correction": "Use the shared unlocking correction: isolate unclear tones, replay together, correct mistakes and restart count.",
+      "evidence": [
+        {
+          "end": 843.4,
+          "quote": "our solo guitar group can also do these",
+          "segment_id": 152,
+          "start": 837.14
+        },
+        {
+          "end": 849.64,
+          "quote": "same drills. Any two tones close and any two tones wide, just use your own",
+          "segment_id": 153,
+          "start": 843.4
+        },
+        {
+          "end": 864.56,
+          "quote": "Just generally close means within an octave of each other",
+          "segment_id": 156,
+          "start": 858.92
+        },
+        {
+          "end": 779.7,
+          "quote": "do one verification round,",
+          "segment_id": 142,
+          "start": 773.02
+        },
+        {
+          "end": 551.1,
+          "quote": "20 examples in a row, all correctly, without a mistake.",
+          "segment_id": 104,
+          "start": 542.48
+        }
+      ],
+      "id": "master-class-06-p04",
+      "implementation_decisions": [
+        "Preserve the source's approximate guitar-close guidance; do not impose an unsupported strict inequality at an octave."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "Do the same two-tone-close drill on guitar, using your judgment about spacing.\n\nGenerally close is within an octave; play together, listen and sing bottom-up, then check.\n\nSource presentation: Two simultaneous tones.\n\nSource response: Sing lower then upper and self-check.\n\nSource correction: Use the shared unlocking correction: isolate unclear tones, replay together, correct mistakes and restart count.\n\nSource completion (manual, not an app grade): {\"kind\": \"verification_round\", \"details\": \"One 20-consecutive-correct round, as the same referenced two-tone drill.\"}\n\nSource uncertainty: Exact fingering and whether octave pairs themselves are used are not specified.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nLive-guitar two-close unlocking: preserve “generally within an octave” and the learner’s spacing judgment, not a strict generated semitone cutoff. No fingerings, tuning, repeated-note policy or octave-pair rule is invented. Carry out the source verification process manually if applicable.",
+      "materials": {
+        "instrument": "guitar",
+        "note_pool": "any playable tones",
+        "spacing": "generally within an octave; use judgment"
+      },
+      "name": "Solo guitar: unlock any two tones close",
+      "prerequisites": [
+        "master-class-06-p02"
+      ],
+      "presentation": "Two simultaneous tones.",
+      "purpose": "Separate arbitrary nearby guitar pitches.",
+      "relationship": "introduced",
+      "response": "Sing lower then upper and self-check.",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Separate arbitrary nearby guitar pitches.",
+      "source_audio": "David Lucas Burge - Master Class 06 - The Perfect Pitch Ear Training SuperCourse [Au0ns633Yps].mp3",
+      "source_instructions": [
+        "Do the same two-tone-close drill on guitar, using your judgment about spacing.",
+        "Generally close is within an octave; play together, listen and sing bottom-up, then check."
+      ],
+      "source_lesson_id": "master-class-06",
+      "source_order": 4,
+      "source_practice_group": "master-class-06-p04",
+      "source_practice_id": "master-class-06-p04",
+      "source_sha256": "a5c3943caa2e6a834d8a847e1fc9e3c9c443813dbb23349c5e85dc570c09bc94",
+      "source_windows": [
+        {
+          "description": "Guitar two-close/two-wide adaptation and approximate spacing.",
+          "end": 870.94,
+          "start": 837.14
+        },
+        {
+          "description": "Meaning of one verification round: twenty consecutive correct.",
+          "end": 607.62,
+          "start": 542.48
+        }
+      ],
+      "uncertainties": [
+        "Exact fingering and whether octave pairs themselves are used are not specified."
+      ]
+    },
+    "instructions": "Do the same two-tone-close drill on guitar, using your judgment about spacing.\n\nGenerally close is within an octave; play together, listen and sing bottom-up, then check.\n\nSource presentation: Two simultaneous tones.\n\nSource response: Sing lower then upper and self-check.\n\nSource correction: Use the shared unlocking correction: isolate unclear tones, replay together, correct mistakes and restart count.\n\nSource completion (manual, not an app grade): {\"kind\": \"verification_round\", \"details\": \"One 20-consecutive-correct round, as the same referenced two-tone drill.\"}\n\nSource uncertainty: Exact fingering and whether octave pairs themselves are used are not specified.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nLive-guitar two-close unlocking: preserve “generally within an octave” and the learner’s spacing judgment, not a strict generated semitone cutoff. No fingerings, tuning, repeated-note policy or octave-pair rule is invented. Carry out the source verification process manually if applicable.",
+    "materials": {
+      "instrument": "guitar",
+      "note_pool": "any playable tones",
+      "spacing": "generally within an octave; use judgment"
+    },
+    "name": "Solo guitar: unlock any two tones close",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [
+      "master-class-06-p02"
+    ],
+    "presentation": "Two simultaneous tones.",
+    "relationship": "introduced",
+    "response": "Sing lower then upper and self-check.",
+    "skill": "Separate arbitrary nearby guitar pitches.",
+    "sourceInfo": {
+      "purpose": "Separate arbitrary nearby guitar pitches.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 06 - The Perfect Pitch Ear Training SuperCourse [Au0ns633Yps].mp3",
+      "source_lesson_id": "master-class-06",
+      "source_windows": [
+        {
+          "description": "Guitar two-close/two-wide adaptation and approximate spacing.",
+          "end": 870.94,
+          "start": 837.14
+        },
+        {
+          "description": "Meaning of one verification round: twenty consecutive correct.",
+          "end": 607.62,
+          "start": 542.48
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "Do the same two-tone-close drill on guitar, using your judgment about spacing.",
+      "Generally close is within an octave; play together, listen and sing bottom-up, then check."
+    ],
+    "source_order": 4,
+    "source_practice_group": "master-class-06-p04",
+    "source_sha256": "a5c3943caa2e6a834d8a847e1fc9e3c9c443813dbb23349c5e85dc570c09bc94",
+    "uncertainties": [
+      "Exact fingering and whether octave pairs themselves are used are not specified."
+    ]
+  },
+  "9": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "Live-guitar two-wide unlocking: preserve “generally larger than an octave,” bottom-up checking and vocal-octave flexibility. No keyboard two-hand placement, exact guitar range, tuning or fingering is imposed. Source verification remains manual."
+    ],
+    "audience": [
+      "solo guitarists"
+    ],
+    "completion": {
+      "details": "One 20-consecutive-correct round as the same referenced wide drill.",
+      "kind": "verification_round"
+    },
+    "correction": "Replay, isolate unclear components, return to the full pair; correct mistakes and restart count.",
+    "evidence": [
+      {
+        "end": 849.64,
+        "quote": "same drills. Any two tones close and any two tones wide, just use your own",
+        "segment_id": 153,
+        "start": 843.4
+      },
+      {
+        "end": 854.46,
+        "quote": "judgment about close and wide.",
+        "segment_id": 154,
+        "start": 849.64
+      },
+      {
+        "end": 870.94,
+        "quote": "they're larger than an octave in distance.",
+        "segment_id": 157,
+        "start": 864.56
+      },
+      {
+        "end": 832.62,
+        "quote": "and do one verification round on those.",
+        "segment_id": 150,
+        "start": 825.96
+      },
+      {
+        "end": 551.1,
+        "quote": "20 examples in a row, all correctly, without a mistake.",
+        "segment_id": 104,
+        "start": 542.48
+      }
+    ],
+    "implementation_decisions": [
+      "Use guitar-specific spacing/fingering, not two keyboard hands."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "Live-guitar two-wide unlocking: preserve “generally larger than an octave,” bottom-up checking and vocal-octave flexibility. No keyboard two-hand placement, exact guitar range, tuning or fingering is imposed. Source verification remains manual."
+      ],
+      "audience": [
+        "solo guitarists"
+      ],
+      "completion": {
+        "details": "One 20-consecutive-correct round as the same referenced wide drill.",
+        "kind": "verification_round"
+      },
+      "correction": "Replay, isolate unclear components, return to the full pair; correct mistakes and restart count.",
+      "evidence": [
+        {
+          "end": 849.64,
+          "quote": "same drills. Any two tones close and any two tones wide, just use your own",
+          "segment_id": 153,
+          "start": 843.4
+        },
+        {
+          "end": 854.46,
+          "quote": "judgment about close and wide.",
+          "segment_id": 154,
+          "start": 849.64
+        },
+        {
+          "end": 870.94,
+          "quote": "they're larger than an octave in distance.",
+          "segment_id": 157,
+          "start": 864.56
+        },
+        {
+          "end": 832.62,
+          "quote": "and do one verification round on those.",
+          "segment_id": 150,
+          "start": 825.96
+        },
+        {
+          "end": 551.1,
+          "quote": "20 examples in a row, all correctly, without a mistake.",
+          "segment_id": 104,
+          "start": 542.48
+        }
+      ],
+      "id": "master-class-06-p06",
+      "implementation_decisions": [
+        "Use guitar-specific spacing/fingering, not two keyboard hands."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "Do the same two-tone-wide unlocking drill on guitar.\n\nUse judgment about close/wide; generally wide is larger than an octave. Sing bottom-up and check, with octave placement adapted to the voice.\n\nSource presentation: Two simultaneous widely spaced tones.\n\nSource response: Sing bottom-up, adapting octaves to vocal range.\n\nSource correction: Replay, isolate unclear components, return to the full pair; correct mistakes and restart count.\n\nSource completion (manual, not an app grade): {\"kind\": \"verification_round\", \"details\": \"One 20-consecutive-correct round as the same referenced wide drill.\"}\n\nSource uncertainty: Precise guitar register bounds and fingerings are not supplied.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nLive-guitar two-wide unlocking: preserve “generally larger than an octave,” bottom-up checking and vocal-octave flexibility. No keyboard two-hand placement, exact guitar range, tuning or fingering is imposed. Source verification remains manual.",
+      "materials": {
+        "instrument": "guitar",
+        "note_pool": "any playable tones",
+        "spacing": "generally larger than an octave"
+      },
+      "name": "Solo guitar: unlock two tones wide",
+      "prerequisites": [
+        "master-class-06-p04"
+      ],
+      "presentation": "Two simultaneous widely spaced tones.",
+      "purpose": "Separate widely spaced simultaneous pitches.",
+      "relationship": "introduced",
+      "response": "Sing bottom-up, adapting octaves to vocal range.",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Separate widely spaced simultaneous pitches.",
+      "source_audio": "David Lucas Burge - Master Class 06 - The Perfect Pitch Ear Training SuperCourse [Au0ns633Yps].mp3",
+      "source_instructions": [
+        "Do the same two-tone-wide unlocking drill on guitar.",
+        "Use judgment about close/wide; generally wide is larger than an octave. Sing bottom-up and check, with octave placement adapted to the voice."
+      ],
+      "source_lesson_id": "master-class-06",
+      "source_order": 6,
+      "source_practice_group": "master-class-06-p06",
+      "source_practice_id": "master-class-06-p06",
+      "source_sha256": "a5c3943caa2e6a834d8a847e1fc9e3c9c443813dbb23349c5e85dc570c09bc94",
+      "source_windows": [
+        {
+          "description": "Guitar wide spacing, with judgment.",
+          "end": 870.94,
+          "start": 837.14
+        },
+        {
+          "description": "Referenced wide drill: bottom-up singing, flexible vocal octave and one round.",
+          "end": 832.62,
+          "start": 785.54
+        }
+      ],
+      "uncertainties": [
+        "Precise guitar register bounds and fingerings are not supplied."
+      ]
+    },
+    "instructions": "Do the same two-tone-wide unlocking drill on guitar.\n\nUse judgment about close/wide; generally wide is larger than an octave. Sing bottom-up and check, with octave placement adapted to the voice.\n\nSource presentation: Two simultaneous widely spaced tones.\n\nSource response: Sing bottom-up, adapting octaves to vocal range.\n\nSource correction: Replay, isolate unclear components, return to the full pair; correct mistakes and restart count.\n\nSource completion (manual, not an app grade): {\"kind\": \"verification_round\", \"details\": \"One 20-consecutive-correct round as the same referenced wide drill.\"}\n\nSource uncertainty: Precise guitar register bounds and fingerings are not supplied.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nLive-guitar two-wide unlocking: preserve “generally larger than an octave,” bottom-up checking and vocal-octave flexibility. No keyboard two-hand placement, exact guitar range, tuning or fingering is imposed. Source verification remains manual.",
+    "materials": {
+      "instrument": "guitar",
+      "note_pool": "any playable tones",
+      "spacing": "generally larger than an octave"
+    },
+    "name": "Solo guitar: unlock two tones wide",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [
+      "master-class-06-p04"
+    ],
+    "presentation": "Two simultaneous widely spaced tones.",
+    "relationship": "introduced",
+    "response": "Sing bottom-up, adapting octaves to vocal range.",
+    "skill": "Separate widely spaced simultaneous pitches.",
+    "sourceInfo": {
+      "purpose": "Separate widely spaced simultaneous pitches.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 06 - The Perfect Pitch Ear Training SuperCourse [Au0ns633Yps].mp3",
+      "source_lesson_id": "master-class-06",
+      "source_windows": [
+        {
+          "description": "Guitar wide spacing, with judgment.",
+          "end": 870.94,
+          "start": 837.14
+        },
+        {
+          "description": "Referenced wide drill: bottom-up singing, flexible vocal octave and one round.",
+          "end": 832.62,
+          "start": 785.54
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "Do the same two-tone-wide unlocking drill on guitar.",
+      "Use judgment about close/wide; generally wide is larger than an octave. Sing bottom-up and check, with octave placement adapted to the voice."
+    ],
+    "source_order": 6,
+    "source_practice_group": "master-class-06-p06",
+    "source_sha256": "a5c3943caa2e6a834d8a847e1fc9e3c9c443813dbb23349c5e85dc570c09bc94",
+    "uncertainties": [
+      "Precise guitar register bounds and fingerings are not supplied."
+    ]
+  },
+  "10": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "Live-guitar three-close unlocking: “within an octave or so” remains approximate. Sing components bottom-up and check manually. No exact cutoff, fingering, tuning or octave-duplication policy is inferred; source twenty-consecutive round is not an automatic app score."
+    ],
+    "audience": [
+      "solo guitarists"
+    ],
+    "completion": {
+      "details": "One 20-consecutive-correct round, following the same three-tone-close drill.",
+      "kind": "verification_round"
+    },
+    "correction": "Shared chord replay, isolate problem tone, replay chord, correct error and restart count.",
+    "evidence": [
+      {
+        "end": 926.12,
+        "quote": "Solo guitarists, you can do the same thing.",
+        "segment_id": 165,
+        "start": 923.86
+      },
+      {
+        "end": 929.18,
+        "quote": "Three tones close, within an octave or so,",
+        "segment_id": 166,
+        "start": 926.26
+      },
+      {
+        "end": 895.4,
+        "quote": "then we sing them from the bottom up, la, la, la, and we check ourselves",
+        "segment_id": 160,
+        "start": 888.42
+      },
+      {
+        "end": 903.02,
+        "quote": "we do one verification round of twenty in order to pass this drill.",
+        "segment_id": 161,
+        "start": 895.4
+      }
+    ],
+    "implementation_decisions": [
+      "Do not turn 'or so' into an exact source-derived semitone cutoff."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "Live-guitar three-close unlocking: “within an octave or so” remains approximate. Sing components bottom-up and check manually. No exact cutoff, fingering, tuning or octave-duplication policy is inferred; source twenty-consecutive round is not an automatic app score."
+      ],
+      "audience": [
+        "solo guitarists"
+      ],
+      "completion": {
+        "details": "One 20-consecutive-correct round, following the same three-tone-close drill.",
+        "kind": "verification_round"
+      },
+      "correction": "Shared chord replay, isolate problem tone, replay chord, correct error and restart count.",
+      "evidence": [
+        {
+          "end": 926.12,
+          "quote": "Solo guitarists, you can do the same thing.",
+          "segment_id": 165,
+          "start": 923.86
+        },
+        {
+          "end": 929.18,
+          "quote": "Three tones close, within an octave or so,",
+          "segment_id": 166,
+          "start": 926.26
+        },
+        {
+          "end": 895.4,
+          "quote": "then we sing them from the bottom up, la, la, la, and we check ourselves",
+          "segment_id": 160,
+          "start": 888.42
+        },
+        {
+          "end": 903.02,
+          "quote": "we do one verification round of twenty in order to pass this drill.",
+          "segment_id": 161,
+          "start": 895.4
+        }
+      ],
+      "id": "master-class-06-p08",
+      "implementation_decisions": [
+        "Do not turn 'or so' into an exact source-derived semitone cutoff."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "Do the same three-tone unlocking on guitar, close within an octave or so.\n\nListen, sing bottom-up, check and complete the referenced verification round.\n\nSource presentation: Three simultaneous tones.\n\nSource response: Sing each component from bottom to top.\n\nSource correction: Shared chord replay, isolate problem tone, replay chord, correct error and restart count.\n\nSource completion (manual, not an app grade): {\"kind\": \"verification_round\", \"details\": \"One 20-consecutive-correct round, following the same three-tone-close drill.\"}\n\nSource uncertainty: Exact fingering and whether octave duplications are included are not stated.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nLive-guitar three-close unlocking: “within an octave or so” remains approximate. Sing components bottom-up and check manually. No exact cutoff, fingering, tuning or octave-duplication policy is inferred; source twenty-consecutive round is not an automatic app score.",
+      "materials": {
+        "instrument": "guitar",
+        "note_pool": "any playable tones",
+        "spacing": "within an octave or so"
+      },
+      "name": "Solo guitar: unlock three tones close",
+      "prerequisites": [
+        "master-class-06-p06"
+      ],
+      "presentation": "Three simultaneous tones.",
+      "purpose": "Hear three simultaneous close pitches individually.",
+      "relationship": "introduced",
+      "response": "Sing each component from bottom to top.",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Hear three simultaneous close pitches individually.",
+      "source_audio": "David Lucas Burge - Master Class 06 - The Perfect Pitch Ear Training SuperCourse [Au0ns633Yps].mp3",
+      "source_instructions": [
+        "Do the same three-tone unlocking on guitar, close within an octave or so.",
+        "Listen, sing bottom-up, check and complete the referenced verification round."
+      ],
+      "source_lesson_id": "master-class-06",
+      "source_order": 8,
+      "source_practice_group": "master-class-06-p08",
+      "source_practice_id": "master-class-06-p08",
+      "source_sha256": "a5c3943caa2e6a834d8a847e1fc9e3c9c443813dbb23349c5e85dc570c09bc94",
+      "source_windows": [
+        {
+          "description": "Guitar three-close/three-wide variants.",
+          "end": 934.5,
+          "start": 923.86
+        },
+        {
+          "description": "Referenced three-close procedure and verification round.",
+          "end": 903.02,
+          "start": 870.94
+        }
+      ],
+      "uncertainties": [
+        "Exact fingering and whether octave duplications are included are not stated."
+      ]
+    },
+    "instructions": "Do the same three-tone unlocking on guitar, close within an octave or so.\n\nListen, sing bottom-up, check and complete the referenced verification round.\n\nSource presentation: Three simultaneous tones.\n\nSource response: Sing each component from bottom to top.\n\nSource correction: Shared chord replay, isolate problem tone, replay chord, correct error and restart count.\n\nSource completion (manual, not an app grade): {\"kind\": \"verification_round\", \"details\": \"One 20-consecutive-correct round, following the same three-tone-close drill.\"}\n\nSource uncertainty: Exact fingering and whether octave duplications are included are not stated.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nLive-guitar three-close unlocking: “within an octave or so” remains approximate. Sing components bottom-up and check manually. No exact cutoff, fingering, tuning or octave-duplication policy is inferred; source twenty-consecutive round is not an automatic app score.",
+    "materials": {
+      "instrument": "guitar",
+      "note_pool": "any playable tones",
+      "spacing": "within an octave or so"
+    },
+    "name": "Solo guitar: unlock three tones close",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [
+      "master-class-06-p06"
+    ],
+    "presentation": "Three simultaneous tones.",
+    "relationship": "introduced",
+    "response": "Sing each component from bottom to top.",
+    "skill": "Hear three simultaneous close pitches individually.",
+    "sourceInfo": {
+      "purpose": "Hear three simultaneous close pitches individually.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 06 - The Perfect Pitch Ear Training SuperCourse [Au0ns633Yps].mp3",
+      "source_lesson_id": "master-class-06",
+      "source_windows": [
+        {
+          "description": "Guitar three-close/three-wide variants.",
+          "end": 934.5,
+          "start": 923.86
+        },
+        {
+          "description": "Referenced three-close procedure and verification round.",
+          "end": 903.02,
+          "start": 870.94
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "Do the same three-tone unlocking on guitar, close within an octave or so.",
+      "Listen, sing bottom-up, check and complete the referenced verification round."
+    ],
+    "source_order": 8,
+    "source_practice_group": "master-class-06-p08",
+    "source_sha256": "a5c3943caa2e6a834d8a847e1fc9e3c9c443813dbb23349c5e85dc570c09bc94",
+    "uncertainties": [
+      "Exact fingering and whether octave duplications are included are not stated."
+    ]
+  },
+  "11": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "Live-guitar three-wide unlocking reaches toward more extreme fretboard ranges with the established singing/checking technique. No independent numeric span, tuning or keyboard-hand placement is invented. The source verification count follows session convention and is not locally repeated in this guitar sentence; preserve that distinction and perform checking manually."
+    ],
+    "audience": [
+      "solo guitarists"
+    ],
+    "completion": {
+      "details": "One 20-consecutive-correct round under the referenced unlocking/session convention; not locally repeated in the three-wide guitar sentence.",
+      "kind": "verification_round_by_session_convention"
+    },
+    "correction": "Shared gentle replay/isolation/check; correct errors and restart consecutive count.",
+    "evidence": [
+      {
+        "end": 926.12,
+        "quote": "Solo guitarists, you can do the same thing.",
+        "segment_id": 165,
+        "start": 923.86
+      },
+      {
+        "end": 931.34,
+        "quote": "and then you can do three tones wide,",
+        "segment_id": 167,
+        "start": 929.34
+      },
+      {
+        "end": 934.5,
+        "quote": "going to the more extreme ranges of your fretboard.",
+        "segment_id": 168,
+        "start": 931.46
+      },
+      {
+        "end": 551.1,
+        "quote": "20 examples in a row, all correctly, without a mistake.",
+        "segment_id": 104,
+        "start": 542.48
+      },
+      {
+        "end": 1379.55,
+        "quote": "your appropriate verification rounds and then you can move on to master class 7",
+        "segment_id": 243,
+        "start": 1374.53
+      }
+    ],
+    "implementation_decisions": [
+      "Do not substitute keyboard two-hand placement for guitar technique."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "Live-guitar three-wide unlocking reaches toward more extreme fretboard ranges with the established singing/checking technique. No independent numeric span, tuning or keyboard-hand placement is invented. The source verification count follows session convention and is not locally repeated in this guitar sentence; preserve that distinction and perform checking manually."
+      ],
+      "audience": [
+        "solo guitarists"
+      ],
+      "completion": {
+        "details": "One 20-consecutive-correct round under the referenced unlocking/session convention; not locally repeated in the three-wide guitar sentence.",
+        "kind": "verification_round_by_session_convention"
+      },
+      "correction": "Shared gentle replay/isolation/check; correct errors and restart consecutive count.",
+      "evidence": [
+        {
+          "end": 926.12,
+          "quote": "Solo guitarists, you can do the same thing.",
+          "segment_id": 165,
+          "start": 923.86
+        },
+        {
+          "end": 931.34,
+          "quote": "and then you can do three tones wide,",
+          "segment_id": 167,
+          "start": 929.34
+        },
+        {
+          "end": 934.5,
+          "quote": "going to the more extreme ranges of your fretboard.",
+          "segment_id": 168,
+          "start": 931.46
+        },
+        {
+          "end": 551.1,
+          "quote": "20 examples in a row, all correctly, without a mistake.",
+          "segment_id": 104,
+          "start": 542.48
+        },
+        {
+          "end": 1379.55,
+          "quote": "your appropriate verification rounds and then you can move on to master class 7",
+          "segment_id": 243,
+          "start": 1374.53
+        }
+      ],
+      "id": "master-class-06-p10",
+      "implementation_decisions": [
+        "Do not substitute keyboard two-hand placement for guitar technique."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "After three close, do three wide, reaching toward more extreme parts of the fretboard.\n\nApply the same conscious bottom-up singing/checking technique.\n\nSource presentation: Three simultaneous wide tones.\n\nSource response: Sing components bottom-up, adapting octaves to vocal range.\n\nSource correction: Shared gentle replay/isolation/check; correct errors and restart consecutive count.\n\nSource completion (manual, not an app grade): {\"kind\": \"verification_round_by_session_convention\", \"details\": \"One 20-consecutive-correct round under the referenced unlocking/session convention; not locally repeated in the three-wide guitar sentence.\"}\n\nSource uncertainty: No independent three-wide numeric span cutoff or fixed fingering is supplied; round count follows session convention.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nLive-guitar three-wide unlocking reaches toward more extreme fretboard ranges with the established singing/checking technique. No independent numeric span, tuning or keyboard-hand placement is invented. The source verification count follows session convention and is not locally repeated in this guitar sentence; preserve that distinction and perform checking manually.",
+      "materials": {
+        "independently_stated_numeric_cutoff": null,
+        "instrument": "guitar",
+        "note_pool": "any playable tones",
+        "spacing": "more extreme ranges of the fretboard"
+      },
+      "name": "Solo guitar: unlock three tones wide",
+      "prerequisites": [
+        "master-class-06-p08"
+      ],
+      "presentation": "Three simultaneous wide tones.",
+      "purpose": "Separate widely distributed three-tone guitar sounds.",
+      "relationship": "introduced",
+      "response": "Sing components bottom-up, adapting octaves to vocal range.",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Separate widely distributed three-tone guitar sounds.",
+      "source_audio": "David Lucas Burge - Master Class 06 - The Perfect Pitch Ear Training SuperCourse [Au0ns633Yps].mp3",
+      "source_instructions": [
+        "After three close, do three wide, reaching toward more extreme parts of the fretboard.",
+        "Apply the same conscious bottom-up singing/checking technique."
+      ],
+      "source_lesson_id": "master-class-06",
+      "source_order": 10,
+      "source_practice_group": "master-class-06-p10",
+      "source_practice_id": "master-class-06-p10",
+      "source_sha256": "a5c3943caa2e6a834d8a847e1fc9e3c9c443813dbb23349c5e85dc570c09bc94",
+      "source_windows": [
+        {
+          "description": "Guitar three-wide reaches extreme fretboard ranges.",
+          "end": 937.68,
+          "start": 923.86
+        },
+        {
+          "description": "Closing solo instruction: complete appropriate verification rounds.",
+          "end": 1379.55,
+          "start": 1365.37
+        }
+      ],
+      "uncertainties": [
+        "No independent three-wide numeric span cutoff or fixed fingering is supplied; round count follows session convention."
+      ]
+    },
+    "instructions": "After three close, do three wide, reaching toward more extreme parts of the fretboard.\n\nApply the same conscious bottom-up singing/checking technique.\n\nSource presentation: Three simultaneous wide tones.\n\nSource response: Sing components bottom-up, adapting octaves to vocal range.\n\nSource correction: Shared gentle replay/isolation/check; correct errors and restart consecutive count.\n\nSource completion (manual, not an app grade): {\"kind\": \"verification_round_by_session_convention\", \"details\": \"One 20-consecutive-correct round under the referenced unlocking/session convention; not locally repeated in the three-wide guitar sentence.\"}\n\nSource uncertainty: No independent three-wide numeric span cutoff or fixed fingering is supplied; round count follows session convention.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nLive-guitar three-wide unlocking reaches toward more extreme fretboard ranges with the established singing/checking technique. No independent numeric span, tuning or keyboard-hand placement is invented. The source verification count follows session convention and is not locally repeated in this guitar sentence; preserve that distinction and perform checking manually.",
+    "materials": {
+      "independently_stated_numeric_cutoff": null,
+      "instrument": "guitar",
+      "note_pool": "any playable tones",
+      "spacing": "more extreme ranges of the fretboard"
+    },
+    "name": "Solo guitar: unlock three tones wide",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [
+      "master-class-06-p08"
+    ],
+    "presentation": "Three simultaneous wide tones.",
+    "relationship": "introduced",
+    "response": "Sing components bottom-up, adapting octaves to vocal range.",
+    "skill": "Separate widely distributed three-tone guitar sounds.",
+    "sourceInfo": {
+      "purpose": "Separate widely distributed three-tone guitar sounds.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 06 - The Perfect Pitch Ear Training SuperCourse [Au0ns633Yps].mp3",
+      "source_lesson_id": "master-class-06",
+      "source_windows": [
+        {
+          "description": "Guitar three-wide reaches extreme fretboard ranges.",
+          "end": 937.68,
+          "start": 923.86
+        },
+        {
+          "description": "Closing solo instruction: complete appropriate verification rounds.",
+          "end": 1379.55,
+          "start": 1365.37
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "After three close, do three wide, reaching toward more extreme parts of the fretboard.",
+      "Apply the same conscious bottom-up singing/checking technique."
+    ],
+    "source_order": 10,
+    "source_practice_group": "master-class-06-p10",
+    "source_sha256": "a5c3943caa2e6a834d8a847e1fc9e3c9c443813dbb23349c5e85dc570c09bc94",
+    "uncertainties": [
+      "No independent three-wide numeric span cutoff or fixed fingering is supplied; round count follows session convention."
+    ]
+  },
+  "12": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "Instrument-relative C/D meditation is recall-first, unlike class 5: imagine and sing before the first sounded reference, then check, compare the actually sung wrong pitch with the intended pitch if needed, and alternate slowly. No reference tone is automatically played first, no twenty-hit meter or cents criterion is introduced. The source explicitly has no verification round; do not silently substitute guitar A/B from the later team paragraph."
+    ],
+    "audience": [
+      "solo instrumentalists",
+      "musicians choosing meditation"
+    ],
+    "completion": {
+      "details": "Practice until comfortable with C and D; explicitly no verification round.",
+      "kind": "comfort_no_verification_round"
+    },
+    "correction": "Play/listen to the actually sung wrong note and the intended right note before proceeding.",
+    "evidence": [
+      {
+        "end": 1160.54,
+        "quote": "the C in my mind and then I sing it. La. Then I listen to the tone. I check it.",
+        "segment_id": 204,
+        "start": 1149.08
+      },
+      {
+        "end": 1168.26,
+        "quote": "then I play the tone that I really sang.",
+        "segment_id": 205,
+        "start": 1160.72
+      },
+      {
+        "end": 1176.32,
+        "quote": "listen to the B and listen to the C. Hear the difference.",
+        "segment_id": 206,
+        "start": 1169.64
+      },
+      {
+        "end": 1215.44,
+        "quote": "because you haven't heard any other tone to get you started",
+        "segment_id": 211,
+        "start": 1209.74
+      },
+      {
+        "end": 1261.46,
+        "quote": "go back and forth between the C and the D for just a little bit in just this way and do it like a meditation.",
+        "segment_id": 225,
+        "start": 1253.64
+      },
+      {
+        "end": 1269.88,
+        "quote": "You don't have to pass any sort of verification round.",
+        "segment_id": 226,
+        "start": 1262.9
+      },
+      {
+        "end": 1276,
+        "quote": "Just practice it until you feel comfortable with our C and our D.",
+        "segment_id": 227,
+        "start": 1270.42
+      }
+    ],
+    "implementation_decisions": [
+      "No 20-hit completion meter, no random octave-specific matching requirement, and no reference button before the initial recall."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "Instrument-relative C/D meditation is recall-first, unlike class 5: imagine and sing before the first sounded reference, then check, compare the actually sung wrong pitch with the intended pitch if needed, and alternate slowly. No reference tone is automatically played first, no twenty-hit meter or cents criterion is introduced. The source explicitly has no verification round; do not silently substitute guitar A/B from the later team paragraph."
+      ],
+      "audience": [
+        "solo instrumentalists",
+        "musicians choosing meditation"
+      ],
+      "completion": {
+        "details": "Practice until comfortable with C and D; explicitly no verification round.",
+        "kind": "comfort_no_verification_round"
+      },
+      "correction": "Play/listen to the actually sung wrong note and the intended right note before proceeding.",
+      "evidence": [
+        {
+          "end": 1160.54,
+          "quote": "the C in my mind and then I sing it. La. Then I listen to the tone. I check it.",
+          "segment_id": 204,
+          "start": 1149.08
+        },
+        {
+          "end": 1168.26,
+          "quote": "then I play the tone that I really sang.",
+          "segment_id": 205,
+          "start": 1160.72
+        },
+        {
+          "end": 1176.32,
+          "quote": "listen to the B and listen to the C. Hear the difference.",
+          "segment_id": 206,
+          "start": 1169.64
+        },
+        {
+          "end": 1215.44,
+          "quote": "because you haven't heard any other tone to get you started",
+          "segment_id": 211,
+          "start": 1209.74
+        },
+        {
+          "end": 1261.46,
+          "quote": "go back and forth between the C and the D for just a little bit in just this way and do it like a meditation.",
+          "segment_id": 225,
+          "start": 1253.64
+        },
+        {
+          "end": 1269.88,
+          "quote": "You don't have to pass any sort of verification round.",
+          "segment_id": 226,
+          "start": 1262.9
+        },
+        {
+          "end": 1276,
+          "quote": "Just practice it until you feel comfortable with our C and our D.",
+          "segment_id": 227,
+          "start": 1270.42
+        }
+      ],
+      "id": "master-class-06-p11",
+      "implementation_decisions": [
+        "No 20-hit completion meter, no random octave-specific matching requirement, and no reference button before the initial recall."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "Think of C first, sing it, then play/listen to check; do not play a starting tone before the first recall.\n\nIf wrong, play the pitch actually sung and the correct pitch and hear their difference.\n\nThink D, sing and check; return to C and go back and forth slowly, quietly and easily. Relative pitch for D is fine.\n\nDo not require perfect vocal control or a verification round.\n\nSource presentation: Named target is imagined and sung before instrument checking; unlike class 05 reference-first meditation.\n\nSource response: Think, sing, check; alternate C and D.\n\nSource correction: Play/listen to the actually sung wrong note and the intended right note before proceeding.\n\nSource completion (manual, not an app grade): {\"kind\": \"comfort_no_verification_round\", \"details\": \"Practice until comfortable with C and D; explicitly no verification round.\"}\n\nSource uncertainty: Guitar A/B substitution is stated in the later team section; the solo meditation paragraph itself uses C/D. Do not silently assert it prescribes A/B solo meditation in this class.\n\nSource uncertainty: No objective singing tolerance is stated.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nInstrument-relative C/D meditation is recall-first, unlike class 5: imagine and sing before the first sounded reference, then check, compare the actually sung wrong pitch with the intended pitch if needed, and alternate slowly. No reference tone is automatically played first, no twenty-hit meter or cents criterion is introduced. The source explicitly has no verification round; do not silently substitute guitar A/B from the later team paragraph.",
+      "materials": {
+        "instrument": "own instrument",
+        "note_pool": [
+          "C",
+          "D"
+        ],
+        "octave": null,
+        "pitch_standard": "instrument-relative continuation from class 05"
+      },
+      "name": "Meditation: think C/D before singing and checking",
+      "prerequisites": [
+        "master-class-05-p04"
+      ],
+      "presentation": "Named target is imagined and sung before instrument checking; unlike class 05 reference-first meditation.",
+      "purpose": "Begin recall before an external reference while allowing relative pitch afterward.",
+      "relationship": "modified",
+      "response": "Think, sing, check; alternate C and D.",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Begin recall before an external reference while allowing relative pitch afterward.",
+      "source_audio": "David Lucas Burge - Master Class 06 - The Perfect Pitch Ear Training SuperCourse [Au0ns633Yps].mp3",
+      "source_instructions": [
+        "Think of C first, sing it, then play/listen to check; do not play a starting tone before the first recall.",
+        "If wrong, play the pitch actually sung and the correct pitch and hear their difference.",
+        "Think D, sing and check; return to C and go back and forth slowly, quietly and easily. Relative pitch for D is fine.",
+        "Do not require perfect vocal control or a verification round."
+      ],
+      "source_lesson_id": "master-class-06",
+      "source_order": 11,
+      "source_practice_group": "master-class-06-p11",
+      "source_practice_id": "master-class-06-p11",
+      "source_sha256": "a5c3943caa2e6a834d8a847e1fc9e3c9c443813dbb23349c5e85dc570c09bc94",
+      "source_windows": [
+        {
+          "description": "Recall-first C/D meditation, wrong/right comparison and explicitly no verification round.",
+          "end": 1276,
+          "start": 1103.36
+        }
+      ],
+      "uncertainties": [
+        "Guitar A/B substitution is stated in the later team section; the solo meditation paragraph itself uses C/D. Do not silently assert it prescribes A/B solo meditation in this class.",
+        "No objective singing tolerance is stated."
+      ]
+    },
+    "instructions": "Think of C first, sing it, then play/listen to check; do not play a starting tone before the first recall.\n\nIf wrong, play the pitch actually sung and the correct pitch and hear their difference.\n\nThink D, sing and check; return to C and go back and forth slowly, quietly and easily. Relative pitch for D is fine.\n\nDo not require perfect vocal control or a verification round.\n\nSource presentation: Named target is imagined and sung before instrument checking; unlike class 05 reference-first meditation.\n\nSource response: Think, sing, check; alternate C and D.\n\nSource correction: Play/listen to the actually sung wrong note and the intended right note before proceeding.\n\nSource completion (manual, not an app grade): {\"kind\": \"comfort_no_verification_round\", \"details\": \"Practice until comfortable with C and D; explicitly no verification round.\"}\n\nSource uncertainty: Guitar A/B substitution is stated in the later team section; the solo meditation paragraph itself uses C/D. Do not silently assert it prescribes A/B solo meditation in this class.\n\nSource uncertainty: No objective singing tolerance is stated.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nInstrument-relative C/D meditation is recall-first, unlike class 5: imagine and sing before the first sounded reference, then check, compare the actually sung wrong pitch with the intended pitch if needed, and alternate slowly. No reference tone is automatically played first, no twenty-hit meter or cents criterion is introduced. The source explicitly has no verification round; do not silently substitute guitar A/B from the later team paragraph.",
+    "materials": {
+      "instrument": "own instrument",
+      "note_pool": [
+        "C",
+        "D"
+      ],
+      "octave": null,
+      "pitch_standard": "instrument-relative continuation from class 05"
+    },
+    "name": "Meditation: think C/D before singing and checking",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [
+      "master-class-05-p04"
+    ],
+    "presentation": "Named target is imagined and sung before instrument checking; unlike class 05 reference-first meditation.",
+    "relationship": "modified",
+    "response": "Think, sing, check; alternate C and D.",
+    "skill": "Begin recall before an external reference while allowing relative pitch afterward.",
+    "sourceInfo": {
+      "purpose": "Begin recall before an external reference while allowing relative pitch afterward.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 06 - The Perfect Pitch Ear Training SuperCourse [Au0ns633Yps].mp3",
+      "source_lesson_id": "master-class-06",
+      "source_windows": [
+        {
+          "description": "Recall-first C/D meditation, wrong/right comparison and explicitly no verification round.",
+          "end": 1276,
+          "start": 1103.36
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "Think of C first, sing it, then play/listen to check; do not play a starting tone before the first recall.",
+      "If wrong, play the pitch actually sung and the correct pitch and hear their difference.",
+      "Think D, sing and check; return to C and go back and forth slowly, quietly and easily. Relative pitch for D is fine.",
+      "Do not require perfect vocal control or a verification round."
+    ],
+    "source_order": 11,
+    "source_practice_group": "master-class-06-p11",
+    "source_sha256": "a5c3943caa2e6a834d8a847e1fc9e3c9c443813dbb23349c5e85dc570c09bc94",
+    "uncertainties": [
+      "Guitar A/B substitution is stated in the later team section; the solo meditation paragraph itself uses C/D. Do not silently assert it prescribes A/B solo meditation in this class.",
+      "No objective singing tolerance is stated."
+    ]
+  },
+  "13": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "Actual partner naming, not solo singing or a digital partner: use instrument-relative C/D, with the explicitly stated A/B substitution for guitar teams. No concert/written mapping or register is computed. Preserve source short turns, role switching and twenty-consecutive verification as manual partner instructions, not app-verified outcomes."
+    ],
+    "audience": [
+      "instrumental/keyboard teams",
+      "guitar teams"
+    ],
+    "completion": {
+      "details": "One round of 20 consecutive correct for the learner; swap roles within the short practice session.",
+      "kind": "verification_round"
+    },
+    "correction": "Apply shared rule to correct errors before proceeding and restart count on a mistake; detailed partner comparison/help is expanded next class.",
+    "evidence": [
+      {
+        "end": 1435.61,
+        "quote": "our own instrument whatever it is we're not necessarily using a concert pitch C",
+        "segment_id": 250,
+        "start": 1431.31
+      },
+      {
+        "end": 1567.54,
+        "quote": "Whenever I say C and D, you just have to remember that for you, I really mean A and B",
+        "segment_id": 271,
+        "start": 1561.2
+      },
+      {
+        "end": 1579.38,
+        "quote": "One person plays either C or D, and the other person names it.",
+        "segment_id": 273,
+        "start": 1572.1
+      },
+      {
+        "end": 1598.08,
+        "quote": "pass one verification round and you're finished.",
+        "segment_id": 277,
+        "start": 1594.72
+      },
+      {
+        "end": 551.1,
+        "quote": "20 examples in a row, all correctly, without a mistake.",
+        "segment_id": 104,
+        "start": 542.48
+      },
+      {
+        "end": 1709.78,
+        "quote": "One person listens 10 or 15 minutes, then we switch, and the other person listens and does the drills.",
+        "segment_id": 296,
+        "start": 1704.72
+      }
+    ],
+    "implementation_decisions": [
+      "Separate team note naming from solo chord singing; a digital partner would be an explicit adaptation."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "Actual partner naming, not solo singing or a digital partner: use instrument-relative C/D, with the explicitly stated A/B substitution for guitar teams. No concert/written mapping or register is computed. Preserve source short turns, role switching and twenty-consecutive verification as manual partner instructions, not app-verified outcomes."
+      ],
+      "audience": [
+        "instrumental/keyboard teams",
+        "guitar teams"
+      ],
+      "completion": {
+        "details": "One round of 20 consecutive correct for the learner; swap roles within the short practice session.",
+        "kind": "verification_round"
+      },
+      "correction": "Apply shared rule to correct errors before proceeding and restart count on a mistake; detailed partner comparison/help is expanded next class.",
+      "evidence": [
+        {
+          "end": 1435.61,
+          "quote": "our own instrument whatever it is we're not necessarily using a concert pitch C",
+          "segment_id": 250,
+          "start": 1431.31
+        },
+        {
+          "end": 1567.54,
+          "quote": "Whenever I say C and D, you just have to remember that for you, I really mean A and B",
+          "segment_id": 271,
+          "start": 1561.2
+        },
+        {
+          "end": 1579.38,
+          "quote": "One person plays either C or D, and the other person names it.",
+          "segment_id": 273,
+          "start": 1572.1
+        },
+        {
+          "end": 1598.08,
+          "quote": "pass one verification round and you're finished.",
+          "segment_id": 277,
+          "start": 1594.72
+        },
+        {
+          "end": 551.1,
+          "quote": "20 examples in a row, all correctly, without a mistake.",
+          "segment_id": 104,
+          "start": 542.48
+        },
+        {
+          "end": 1709.78,
+          "quote": "One person listens 10 or 15 minutes, then we switch, and the other person listens and does the drills.",
+          "segment_id": 296,
+          "start": 1704.72
+        }
+      ],
+      "id": "master-class-06-p12",
+      "implementation_decisions": [
+        "Separate team note naming from solo chord singing; a digital partner would be an explicit adaptation."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "One partner plays C or D and the other names it; use C/D on the instrument, not necessarily concert C/D.\n\nGuitar teams substitute A/B whenever C/D is mentioned.\n\nPass one verification round; drill about 10–15 minutes per person, then switch.\n\nSource presentation: One partner selects and plays one of the two permitted tones.\n\nSource response: Other partner names the pitch; hearing task, not a sung response.\n\nSource correction: Apply shared rule to correct errors before proceeding and restart count on a mistake; detailed partner comparison/help is expanded next class.\n\nSource completion (manual, not an app grade): {\"kind\": \"verification_round\", \"details\": \"One round of 20 consecutive correct for the learner; swap roles within the short practice session.\"}\n\nSource uncertainty: No exact register or distribution is specified; keyboard/instrument teams and guitar teams have distinct pools.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nActual partner naming, not solo singing or a digital partner: use instrument-relative C/D, with the explicitly stated A/B substitution for guitar teams. No concert/written mapping or register is computed. Preserve source short turns, role switching and twenty-consecutive verification as manual partner instructions, not app-verified outcomes.",
+      "materials": {
+        "guitar_pool": [
+          "A",
+          "B"
+        ],
+        "instrument": "team's practice instrument",
+        "non_guitar_pool": [
+          "instrument C",
+          "instrument D"
+        ],
+        "partners": 2
+      },
+      "name": "Team: single-tone pitch naming with two tones",
+      "prerequisites": [
+        "partner available"
+      ],
+      "presentation": "One partner selects and plays one of the two permitted tones.",
+      "purpose": "Identify one heard pitch by name without singing the answer.",
+      "relationship": "introduced",
+      "response": "Other partner names the pitch; hearing task, not a sung response.",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Identify one heard pitch by name without singing the answer.",
+      "source_audio": "David Lucas Burge - Master Class 06 - The Perfect Pitch Ear Training SuperCourse [Au0ns633Yps].mp3",
+      "source_instructions": [
+        "One partner plays C or D and the other names it; use C/D on the instrument, not necessarily concert C/D.",
+        "Guitar teams substitute A/B whenever C/D is mentioned.",
+        "Pass one verification round; drill about 10–15 minutes per person, then switch."
+      ],
+      "source_lesson_id": "master-class-06",
+      "source_order": 12,
+      "source_practice_group": "master-class-06-p12",
+      "source_practice_id": "master-class-06-p12",
+      "source_sha256": "a5c3943caa2e6a834d8a847e1fc9e3c9c443813dbb23349c5e85dc570c09bc94",
+      "source_windows": [
+        {
+          "description": "Team instrument-relative C/D, not necessarily concert pitch.",
+          "end": 1444.51,
+          "start": 1396.89
+        },
+        {
+          "description": "Guitar A/B substitution and single-tone partner naming with one round.",
+          "end": 1598.88,
+          "start": 1547.22
+        }
+      ],
+      "uncertainties": [
+        "No exact register or distribution is specified; keyboard/instrument teams and guitar teams have distinct pools."
+      ]
+    },
+    "instructions": "One partner plays C or D and the other names it; use C/D on the instrument, not necessarily concert C/D.\n\nGuitar teams substitute A/B whenever C/D is mentioned.\n\nPass one verification round; drill about 10–15 minutes per person, then switch.\n\nSource presentation: One partner selects and plays one of the two permitted tones.\n\nSource response: Other partner names the pitch; hearing task, not a sung response.\n\nSource correction: Apply shared rule to correct errors before proceeding and restart count on a mistake; detailed partner comparison/help is expanded next class.\n\nSource completion (manual, not an app grade): {\"kind\": \"verification_round\", \"details\": \"One round of 20 consecutive correct for the learner; swap roles within the short practice session.\"}\n\nSource uncertainty: No exact register or distribution is specified; keyboard/instrument teams and guitar teams have distinct pools.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nActual partner naming, not solo singing or a digital partner: use instrument-relative C/D, with the explicitly stated A/B substitution for guitar teams. No concert/written mapping or register is computed. Preserve source short turns, role switching and twenty-consecutive verification as manual partner instructions, not app-verified outcomes.",
+    "materials": {
+      "guitar_pool": [
+        "A",
+        "B"
+      ],
+      "instrument": "team's practice instrument",
+      "non_guitar_pool": [
+        "instrument C",
+        "instrument D"
+      ],
+      "partners": 2
+    },
+    "name": "Team: single-tone pitch naming with two tones",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [
+      "partner available"
+    ],
+    "presentation": "One partner selects and plays one of the two permitted tones.",
+    "relationship": "introduced",
+    "response": "Other partner names the pitch; hearing task, not a sung response.",
+    "skill": "Identify one heard pitch by name without singing the answer.",
+    "sourceInfo": {
+      "purpose": "Identify one heard pitch by name without singing the answer.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 06 - The Perfect Pitch Ear Training SuperCourse [Au0ns633Yps].mp3",
+      "source_lesson_id": "master-class-06",
+      "source_windows": [
+        {
+          "description": "Team instrument-relative C/D, not necessarily concert pitch.",
+          "end": 1444.51,
+          "start": 1396.89
+        },
+        {
+          "description": "Guitar A/B substitution and single-tone partner naming with one round.",
+          "end": 1598.88,
+          "start": 1547.22
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "One partner plays C or D and the other names it; use C/D on the instrument, not necessarily concert C/D.",
+      "Guitar teams substitute A/B whenever C/D is mentioned.",
+      "Pass one verification round; drill about 10–15 minutes per person, then switch."
+    ],
+    "source_order": 12,
+    "source_practice_group": "master-class-06-p12",
+    "source_sha256": "a5c3943caa2e6a834d8a847e1fc9e3c9c443813dbb23349c5e85dc570c09bc94",
+    "uncertainties": [
+      "No exact register or distribution is specified; keyboard/instrument teams and guitar teams have distinct pools."
+    ]
+  },
+  "14": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "Actual partner presents simultaneous pairs on a chord-capable instrument; listener names bottom-up, not sings. Preserve instrument C/D versus guitar A/B and close-or-wide allowance. No repeated-class policy, register or transposition mapping is invented. Verification is inherited source/session convention, not automatically assessed. Single-tone instruments use the melodic alternative instead."
+    ],
+    "audience": [
+      "teams using chord-capable instruments",
+      "guitar teams"
+    ],
+    "completion": {
+      "details": "One 20-consecutive-correct round, under the session's shared verification instructions and closing requirement to pass appropriate rounds.",
+      "kind": "verification_round_by_session_convention"
+    },
+    "correction": "Correct errors before moving on; shared verification count resets on a mistake.",
+    "evidence": [
+      {
+        "end": 1605.98,
+        "quote": "our next drill, we're going to play two tones together and name them",
+        "segment_id": 279,
+        "start": 1599.78
+      },
+      {
+        "end": 1617.22,
+        "quote": "We identify from the bottom up C, D. We can play our tones close or wide",
+        "segment_id": 280,
+        "start": 1608.04
+      },
+      {
+        "end": 1622.3,
+        "quote": "We're just using C and D at this point",
+        "segment_id": 282,
+        "start": 1620.18
+      },
+      {
+        "end": 1630.8,
+        "quote": "or A and B if we're a guitarist.",
+        "segment_id": 283,
+        "start": 1622.3
+      },
+      {
+        "end": 551.1,
+        "quote": "20 examples in a row, all correctly, without a mistake.",
+        "segment_id": 104,
+        "start": 542.48
+      },
+      {
+        "end": 1748.04,
+        "quote": "pass all your verification rounds",
+        "segment_id": 305,
+        "start": 1743.84
+      }
+    ],
+    "implementation_decisions": [
+      "Do not impose a within-octave restriction: the text allows close or wide.",
+      "Completion count is inherited from the session, not locally repeated in this paragraph."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "Actual partner presents simultaneous pairs on a chord-capable instrument; listener names bottom-up, not sings. Preserve instrument C/D versus guitar A/B and close-or-wide allowance. No repeated-class policy, register or transposition mapping is invented. Verification is inherited source/session convention, not automatically assessed. Single-tone instruments use the melodic alternative instead."
+      ],
+      "audience": [
+        "teams using chord-capable instruments",
+        "guitar teams"
+      ],
+      "completion": {
+        "details": "One 20-consecutive-correct round, under the session's shared verification instructions and closing requirement to pass appropriate rounds.",
+        "kind": "verification_round_by_session_convention"
+      },
+      "correction": "Correct errors before moving on; shared verification count resets on a mistake.",
+      "evidence": [
+        {
+          "end": 1605.98,
+          "quote": "our next drill, we're going to play two tones together and name them",
+          "segment_id": 279,
+          "start": 1599.78
+        },
+        {
+          "end": 1617.22,
+          "quote": "We identify from the bottom up C, D. We can play our tones close or wide",
+          "segment_id": 280,
+          "start": 1608.04
+        },
+        {
+          "end": 1622.3,
+          "quote": "We're just using C and D at this point",
+          "segment_id": 282,
+          "start": 1620.18
+        },
+        {
+          "end": 1630.8,
+          "quote": "or A and B if we're a guitarist.",
+          "segment_id": 283,
+          "start": 1622.3
+        },
+        {
+          "end": 551.1,
+          "quote": "20 examples in a row, all correctly, without a mistake.",
+          "segment_id": 104,
+          "start": 542.48
+        },
+        {
+          "end": 1748.04,
+          "quote": "pass all your verification rounds",
+          "segment_id": 305,
+          "start": 1743.84
+        }
+      ],
+      "id": "master-class-06-p13",
+      "implementation_decisions": [
+        "Do not impose a within-octave restriction: the text allows close or wide.",
+        "Completion count is inherited from the session, not locally repeated in this paragraph."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "After single tones, one partner plays two tones together and the other names them bottom-up.\n\nUse only instrument C/D, or A/B for guitar teams. Close or wide spacing is allowed.\n\nComplete the appropriate verification round; single-tone instruments use the melodic alternative instead.\n\nSource presentation: Two tones simultaneously.\n\nSource response: Partner names originally lower then upper tone, without singing.\n\nSource correction: Correct errors before moving on; shared verification count resets on a mistake.\n\nSource completion (manual, not an app grade): {\"kind\": \"verification_round_by_session_convention\", \"details\": \"One 20-consecutive-correct round, under the session's shared verification instructions and closing requirement to pass appropriate rounds.\"}\n\nSource uncertainty: No exact register or policy on repeated pitch classes/octave pairs is supplied.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nActual partner presents simultaneous pairs on a chord-capable instrument; listener names bottom-up, not sings. Preserve instrument C/D versus guitar A/B and close-or-wide allowance. No repeated-class policy, register or transposition mapping is invented. Verification is inherited source/session convention, not automatically assessed. Single-tone instruments use the melodic alternative instead.",
+      "materials": {
+        "guitar_pool": [
+          "A",
+          "B"
+        ],
+        "instrument": "chord-capable practice instrument",
+        "non_guitar_pool": [
+          "instrument C",
+          "instrument D"
+        ],
+        "partners": 2,
+        "spacing": "close or wide"
+      },
+      "name": "Team: harmonic double pitch naming with two tones",
+      "prerequisites": [
+        "master-class-06-p12",
+        "chord-capable instrument"
+      ],
+      "presentation": "Two tones simultaneously.",
+      "purpose": "Identify both simultaneous tones bottom-up.",
+      "relationship": "introduced",
+      "response": "Partner names originally lower then upper tone, without singing.",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Identify both simultaneous tones bottom-up.",
+      "source_audio": "David Lucas Burge - Master Class 06 - The Perfect Pitch Ear Training SuperCourse [Au0ns633Yps].mp3",
+      "source_instructions": [
+        "After single tones, one partner plays two tones together and the other names them bottom-up.",
+        "Use only instrument C/D, or A/B for guitar teams. Close or wide spacing is allowed.",
+        "Complete the appropriate verification round; single-tone instruments use the melodic alternative instead."
+      ],
+      "source_lesson_id": "master-class-06",
+      "source_order": 13,
+      "source_practice_group": "master-class-06-p13",
+      "source_practice_id": "master-class-06-p13",
+      "source_sha256": "a5c3943caa2e6a834d8a847e1fc9e3c9c443813dbb23349c5e85dc570c09bc94",
+      "source_windows": [
+        {
+          "description": "Harmonic pair naming, bottom-up, close/wide and guitar substitution.",
+          "end": 1641.5,
+          "start": 1599.78
+        },
+        {
+          "description": "Closing instruction to pass all appropriate verification rounds.",
+          "end": 1748.98,
+          "start": 1743.84
+        }
+      ],
+      "uncertainties": [
+        "No exact register or policy on repeated pitch classes/octave pairs is supplied."
+      ]
+    },
+    "instructions": "After single tones, one partner plays two tones together and the other names them bottom-up.\n\nUse only instrument C/D, or A/B for guitar teams. Close or wide spacing is allowed.\n\nComplete the appropriate verification round; single-tone instruments use the melodic alternative instead.\n\nSource presentation: Two tones simultaneously.\n\nSource response: Partner names originally lower then upper tone, without singing.\n\nSource correction: Correct errors before moving on; shared verification count resets on a mistake.\n\nSource completion (manual, not an app grade): {\"kind\": \"verification_round_by_session_convention\", \"details\": \"One 20-consecutive-correct round, under the session's shared verification instructions and closing requirement to pass appropriate rounds.\"}\n\nSource uncertainty: No exact register or policy on repeated pitch classes/octave pairs is supplied.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nActual partner presents simultaneous pairs on a chord-capable instrument; listener names bottom-up, not sings. Preserve instrument C/D versus guitar A/B and close-or-wide allowance. No repeated-class policy, register or transposition mapping is invented. Verification is inherited source/session convention, not automatically assessed. Single-tone instruments use the melodic alternative instead.",
+    "materials": {
+      "guitar_pool": [
+        "A",
+        "B"
+      ],
+      "instrument": "chord-capable practice instrument",
+      "non_guitar_pool": [
+        "instrument C",
+        "instrument D"
+      ],
+      "partners": 2,
+      "spacing": "close or wide"
+    },
+    "name": "Team: harmonic double pitch naming with two tones",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [
+      "master-class-06-p12",
+      "chord-capable instrument"
+    ],
+    "presentation": "Two tones simultaneously.",
+    "relationship": "introduced",
+    "response": "Partner names originally lower then upper tone, without singing.",
+    "skill": "Identify both simultaneous tones bottom-up.",
+    "sourceInfo": {
+      "purpose": "Identify both simultaneous tones bottom-up.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 06 - The Perfect Pitch Ear Training SuperCourse [Au0ns633Yps].mp3",
+      "source_lesson_id": "master-class-06",
+      "source_windows": [
+        {
+          "description": "Harmonic pair naming, bottom-up, close/wide and guitar substitution.",
+          "end": 1641.5,
+          "start": 1599.78
+        },
+        {
+          "description": "Closing instruction to pass all appropriate verification rounds.",
+          "end": 1748.98,
+          "start": 1743.84
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "After single tones, one partner plays two tones together and the other names them bottom-up.",
+      "Use only instrument C/D, or A/B for guitar teams. Close or wide spacing is allowed.",
+      "Complete the appropriate verification round; single-tone instruments use the melodic alternative instead."
+    ],
+    "source_order": 13,
+    "source_practice_group": "master-class-06-p13",
+    "source_sha256": "a5c3943caa2e6a834d8a847e1fc9e3c9c443813dbb23349c5e85dc570c09bc94",
+    "uncertainties": [
+      "No exact register or policy on repeated pitch classes/octave pairs is supplied."
+    ]
+  },
+  "15": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "Actual-partner melodic alternative for a single-tone instrument: play two notes one after the other, then name them in presentation order, not bottom-up. This is an alternative to simultaneous pairs, not an additional mandatory double drill for every team. Preserve instrument C/D or applicable guitar A/B without guessed transposition, timing or register; verification is manual."
+    ],
+    "audience": [
+      "teams using single-tone instruments",
+      "teams applying the melodic alternative"
+    ],
+    "completion": {
+      "details": "One 20-consecutive-correct round as the melodic alternative to the team double drill; no separate local numeric count.",
+      "kind": "verification_round_by_session_convention"
+    },
+    "correction": "Correct mistakes and restart consecutive count under the shared convention.",
+    "evidence": [
+      {
+        "end": 1636,
+        "quote": "working on flute, then of course we don't play two tones at once",
+        "segment_id": 284,
+        "start": 1630.8
+      },
+      {
+        "end": 1650.83,
+        "quote": "melodically, one after the other",
+        "segment_id": 286,
+        "start": 1642.14
+      },
+      {
+        "end": 1661.52,
+        "quote": "we always identify in the order they were played, like D, C.",
+        "segment_id": 287,
+        "start": 1650.83
+      },
+      {
+        "end": 551.1,
+        "quote": "20 examples in a row, all correctly, without a mistake.",
+        "segment_id": 104,
+        "start": 542.48
+      },
+      {
+        "end": 1748.04,
+        "quote": "pass all your verification rounds",
+        "segment_id": 305,
+        "start": 1743.84
+      }
+    ],
+    "implementation_decisions": [
+      "This is an alternative for instruments unable to play chords, not evidence that every team must separately complete both double variants in class 06."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "Actual-partner melodic alternative for a single-tone instrument: play two notes one after the other, then name them in presentation order, not bottom-up. This is an alternative to simultaneous pairs, not an additional mandatory double drill for every team. Preserve instrument C/D or applicable guitar A/B without guessed transposition, timing or register; verification is manual."
+      ],
+      "audience": [
+        "teams using single-tone instruments",
+        "teams applying the melodic alternative"
+      ],
+      "completion": {
+        "details": "One 20-consecutive-correct round as the melodic alternative to the team double drill; no separate local numeric count.",
+        "kind": "verification_round_by_session_convention"
+      },
+      "correction": "Correct mistakes and restart consecutive count under the shared convention.",
+      "evidence": [
+        {
+          "end": 1636,
+          "quote": "working on flute, then of course we don't play two tones at once",
+          "segment_id": 284,
+          "start": 1630.8
+        },
+        {
+          "end": 1650.83,
+          "quote": "melodically, one after the other",
+          "segment_id": 286,
+          "start": 1642.14
+        },
+        {
+          "end": 1661.52,
+          "quote": "we always identify in the order they were played, like D, C.",
+          "segment_id": 287,
+          "start": 1650.83
+        },
+        {
+          "end": 551.1,
+          "quote": "20 examples in a row, all correctly, without a mistake.",
+          "segment_id": 104,
+          "start": 542.48
+        },
+        {
+          "end": 1748.04,
+          "quote": "pass all your verification rounds",
+          "segment_id": 305,
+          "start": 1743.84
+        }
+      ],
+      "id": "master-class-06-p14",
+      "implementation_decisions": [
+        "This is an alternative for instruments unable to play chords, not evidence that every team must separately complete both double variants in class 06."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "For a single-tone instrument such as flute, replace the simultaneous pair with two tones one after the other.\n\nUse the same instrument C/D pool (guitar A/B substitution if applying that variant). Name tones in the order played, not lowest first.\n\nWork short turns, switch roles, and pass appropriate verification rounds.\n\nSource presentation: Two sequential tones.\n\nSource response: Name first played, then second played.\n\nSource correction: Correct mistakes and restart consecutive count under the shared convention.\n\nSource completion (manual, not an app grade): {\"kind\": \"verification_round_by_session_convention\", \"details\": \"One 20-consecutive-correct round as the melodic alternative to the team double drill; no separate local numeric count.\"}\n\nSource uncertainty: Inter-note timing, repeated-note policy and exact register are unspecified.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nActual-partner melodic alternative for a single-tone instrument: play two notes one after the other, then name them in presentation order, not bottom-up. This is an alternative to simultaneous pairs, not an additional mandatory double drill for every team. Preserve instrument C/D or applicable guitar A/B without guessed transposition, timing or register; verification is manual.",
+      "materials": {
+        "guitar_pool_if_applicable": [
+          "A",
+          "B"
+        ],
+        "instrument": "single-tone practice instrument or melodic adaptation",
+        "non_guitar_pool": [
+          "instrument C",
+          "instrument D"
+        ],
+        "partners": 2
+      },
+      "name": "Team: melodic double naming alternative",
+      "prerequisites": [
+        "master-class-06-p12"
+      ],
+      "presentation": "Two sequential tones.",
+      "purpose": "Identify a two-note sequence in presentation order.",
+      "relationship": "introduced",
+      "response": "Name first played, then second played.",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Identify a two-note sequence in presentation order.",
+      "source_audio": "David Lucas Burge - Master Class 06 - The Perfect Pitch Ear Training SuperCourse [Au0ns633Yps].mp3",
+      "source_instructions": [
+        "For a single-tone instrument such as flute, replace the simultaneous pair with two tones one after the other.",
+        "Use the same instrument C/D pool (guitar A/B substitution if applying that variant). Name tones in the order played, not lowest first.",
+        "Work short turns, switch roles, and pass appropriate verification rounds."
+      ],
+      "source_lesson_id": "master-class-06",
+      "source_order": 14,
+      "source_practice_group": "master-class-06-p14",
+      "source_practice_id": "master-class-06-p14",
+      "source_sha256": "a5c3943caa2e6a834d8a847e1fc9e3c9c443813dbb23349c5e85dc570c09bc94",
+      "source_windows": [
+        {
+          "description": "Single-tone instrumentalist alternative: sequential presentation and names in played order.",
+          "end": 1688.16,
+          "start": 1622.3
+        },
+        {
+          "description": "Closing instruction to pass all appropriate verification rounds.",
+          "end": 1748.98,
+          "start": 1743.84
+        }
+      ],
+      "uncertainties": [
+        "Inter-note timing, repeated-note policy and exact register are unspecified."
+      ]
+    },
+    "instructions": "For a single-tone instrument such as flute, replace the simultaneous pair with two tones one after the other.\n\nUse the same instrument C/D pool (guitar A/B substitution if applying that variant). Name tones in the order played, not lowest first.\n\nWork short turns, switch roles, and pass appropriate verification rounds.\n\nSource presentation: Two sequential tones.\n\nSource response: Name first played, then second played.\n\nSource correction: Correct mistakes and restart consecutive count under the shared convention.\n\nSource completion (manual, not an app grade): {\"kind\": \"verification_round_by_session_convention\", \"details\": \"One 20-consecutive-correct round as the melodic alternative to the team double drill; no separate local numeric count.\"}\n\nSource uncertainty: Inter-note timing, repeated-note policy and exact register are unspecified.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nActual-partner melodic alternative for a single-tone instrument: play two notes one after the other, then name them in presentation order, not bottom-up. This is an alternative to simultaneous pairs, not an additional mandatory double drill for every team. Preserve instrument C/D or applicable guitar A/B without guessed transposition, timing or register; verification is manual.",
+    "materials": {
+      "guitar_pool_if_applicable": [
+        "A",
+        "B"
+      ],
+      "instrument": "single-tone practice instrument or melodic adaptation",
+      "non_guitar_pool": [
+        "instrument C",
+        "instrument D"
+      ],
+      "partners": 2
+    },
+    "name": "Team: melodic double naming alternative",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [
+      "master-class-06-p12"
+    ],
+    "presentation": "Two sequential tones.",
+    "relationship": "introduced",
+    "response": "Name first played, then second played.",
+    "skill": "Identify a two-note sequence in presentation order.",
+    "sourceInfo": {
+      "purpose": "Identify a two-note sequence in presentation order.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 06 - The Perfect Pitch Ear Training SuperCourse [Au0ns633Yps].mp3",
+      "source_lesson_id": "master-class-06",
+      "source_windows": [
+        {
+          "description": "Single-tone instrumentalist alternative: sequential presentation and names in played order.",
+          "end": 1688.16,
+          "start": 1622.3
+        },
+        {
+          "description": "Closing instruction to pass all appropriate verification rounds.",
+          "end": 1748.98,
+          "start": 1743.84
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "For a single-tone instrument such as flute, replace the simultaneous pair with two tones one after the other.",
+      "Use the same instrument C/D pool (guitar A/B substitution if applying that variant). Name tones in the order played, not lowest first.",
+      "Work short turns, switch roles, and pass appropriate verification rounds."
+    ],
+    "source_order": 14,
+    "source_practice_group": "master-class-06-p14",
+    "source_sha256": "a5c3943caa2e6a834d8a847e1fc9e3c9c443813dbb23349c5e85dc570c09bc94",
+    "uncertainties": [
+      "Inter-note timing, repeated-note policy and exact register are unspecified."
+    ]
+  }
+}

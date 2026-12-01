@@ -1,0 +1,37 @@
+{
+  "description": "Here are some more options.",
+  "id": 255,
+  "title": "More",
+  "schema_version": 1,
+  "entries": [
+    {
+      "section": "settings",
+      "id": 0
+    },
+    {
+      "section": "practices",
+      "id": 1
+    }
+  ],
+  "practices": [
+    {
+      "description": "Experimenting easy.",
+      "id": 1,
+      "maxHits": 1,
+      "title": "Experiments",
+      "template": "EXPERIMENTS"
+    }
+  ],
+  "listen": [],
+  "comments": [],
+  "settings": [
+    {
+      "description": "Custom configuration.",
+      "id": 0,
+      "maxHits": 1,
+      "title": "Settings",
+      "template": "SETTINGS"
+    }
+  ],
+  "source_notes": "res://curriculum/notes/class-255.json"
+}

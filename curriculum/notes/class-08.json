@@ -1,0 +1,1423 @@
+{
+  "2": {
+    "completion": {
+      "details": {
+        "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner."
+      ],
+      "purpose": "Identify both pitches without singing. Reach out without looking and play two white tones with one intervening white key.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+      "source_instructions": [
+        "Reach out without looking and play two white tones with one intervening white key.",
+        "Identify tones by listening, not by singing.",
+        "Work slowly and let attention settle into the tones."
+      ],
+      "source_lesson_id": "master-class-08",
+      "source_windows": [
+        {
+          "description": "Ascending melodic white thirds — assignment context and practice guidance (source segments 35).",
+          "end": 210.46,
+          "start": 202.46
+        },
+        {
+          "description": "Ascending melodic white thirds — instructions and/or worked examples (source segments 38–39).",
+          "end": 235.49,
+          "start": 218.95
+        },
+        {
+          "description": "Ascending melodic white thirds — instructions and/or worked examples (source segments 46–47).",
+          "end": 269.6,
+          "start": 259.77
+        },
+        {
+          "description": "Ascending melodic white thirds — instructions and/or worked examples, completion or progression guidance (source segments 49–53).",
+          "end": 300.94,
+          "start": 272.92
+        },
+        {
+          "description": "Ascending melodic white thirds — instructions and/or worked examples (source segments 71).",
+          "end": 433.4,
+          "start": 425.58
+        },
+        {
+          "description": "Ascending melodic white thirds — instructions and/or worked examples (source segments 74–75).",
+          "end": 458.06,
+          "start": 445.24
+        }
+      ],
+      "uncertainties": [
+        "No octave range is assigned."
+      ]
+    },
+    "source_instructions": [
+      "Reach out without looking and play two white tones with one intervening white key.",
+      "Identify tones by listening, not by singing.",
+      "Work slowly and let attention settle into the tones."
+    ],
+    "uncertainties": [
+      "No octave range is assigned."
+    ]
+  },
+  "3": {
+    "completion": {
+      "details": {
+        "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner."
+      ],
+      "purpose": "Identify both pitches without singing. Reach out without looking and play two white tones with one intervening white key.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+      "source_instructions": [
+        "Reach out without looking and play two white tones with one intervening white key.",
+        "Identify tones by listening, not by singing.",
+        "Work slowly and let attention settle into the tones."
+      ],
+      "source_lesson_id": "master-class-08",
+      "source_windows": [
+        {
+          "description": "Descending melodic white thirds — instructions and/or worked examples, completion or progression guidance (source segments 55–57).",
+          "end": 332.99,
+          "start": 306.5
+        },
+        {
+          "description": "Descending melodic white thirds — instructions and/or worked examples (source segments 71).",
+          "end": 433.4,
+          "start": 425.58
+        },
+        {
+          "description": "Descending melodic white thirds — instructions and/or worked examples (source segments 74–75).",
+          "end": 458.06,
+          "start": 445.24
+        }
+      ],
+      "uncertainties": [
+        "No octave range is assigned."
+      ]
+    },
+    "source_instructions": [
+      "Reach out without looking and play two white tones with one intervening white key.",
+      "Identify tones by listening, not by singing.",
+      "Work slowly and let attention settle into the tones."
+    ],
+    "uncertainties": [
+      "No octave range is assigned."
+    ]
+  },
+  "4": {
+    "completion": {
+      "details": {
+        "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Loose harmonic playing is assistance, not a separately passed drill; completion requires strict harmonic thirds.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Loose harmonic playing is assistance, not a separately passed drill; completion requires strict harmonic thirds.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner."
+      ],
+      "purpose": "Identify both pitches without singing. Reach out without looking and play two white tones with one intervening white key.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+      "source_instructions": [
+        "Reach out without looking and play two white tones with one intervening white key.",
+        "Identify tones by listening, not by singing.",
+        "Work slowly and let attention settle into the tones."
+      ],
+      "source_lesson_id": "master-class-08",
+      "source_windows": [
+        {
+          "description": "Harmonic white thirds — instructions and/or worked examples (source segments 58–62).",
+          "end": 369.19,
+          "start": 332.99
+        },
+        {
+          "description": "Harmonic white thirds — instructions and/or worked examples, completion or progression guidance (source segments 64–71).",
+          "end": 433.4,
+          "start": 374.19
+        },
+        {
+          "description": "Harmonic white thirds — instructions and/or worked examples (source segments 74–75).",
+          "end": 458.06,
+          "start": 445.24
+        }
+      ],
+      "uncertainties": [
+        "No octave range is assigned."
+      ]
+    },
+    "source_instructions": [
+      "Reach out without looking and play two white tones with one intervening white key.",
+      "Identify tones by listening, not by singing.",
+      "Work slowly and let attention settle into the tones."
+    ],
+    "uncertainties": [
+      "No octave range is assigned."
+    ]
+  },
+  "5": {
+    "completion": {
+      "details": {
+        "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Expanded tone collection only from the explicitly added tone and earlier collection; no register or pitch tolerance assigned.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "Recall the named pitch before reference playback, then sing, check and self-report; no numeric vocal tolerance or octave-specific singing requirement is imposed."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Expanded tone collection only from the explicitly added tone and earlier collection; no register or pitch tolerance assigned.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "Recall the named pitch before reference playback, then sing, check and self-report; no numeric vocal tolerance or octave-specific singing requirement is imposed."
+      ],
+      "purpose": "Aural recall and conscious singing. Choose a tone, imagine its sound first, sing it, then check it on the instrument.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+      "source_instructions": [
+        "Choose a tone, imagine its sound first, sing it, then check it on the instrument.",
+        "Attend to the tone rather than merely obtaining a correct answer; relative pitch is permitted."
+      ],
+      "source_lesson_id": "master-class-08",
+      "source_windows": [
+        {
+          "description": "Ear-training meditation — non-guitar meditation participants — instructions and/or worked examples, correction or recall guidance, completion or progression guidance (source segments 115–118).",
+          "end": 727.82,
+          "start": 684.76
+        },
+        {
+          "description": "Ear-training meditation — non-guitar meditation participants — instructions and/or worked examples, correction or recall guidance (source segments 120–121).",
+          "end": 748.6,
+          "start": 734.14
+        },
+        {
+          "description": "Ear-training meditation — non-guitar meditation participants — instructions and/or worked examples, correction or recall guidance, completion or progression guidance (source segments 123–131).",
+          "end": 812.06,
+          "start": 756.66
+        }
+      ],
+      "uncertainties": [
+        "No numeric singing tolerance or octave requirement is specified."
+      ]
+    },
+    "source_instructions": [
+      "Choose a tone, imagine its sound first, sing it, then check it on the instrument.",
+      "Attend to the tone rather than merely obtaining a correct answer; relative pitch is permitted."
+    ],
+    "uncertainties": [
+      "No numeric singing tolerance or octave requirement is specified."
+    ]
+  },
+  "6": {
+    "completion": {
+      "details": {
+        "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+      "Examples in the talk are not an exhaustive stimulus sequence.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner."
+      ],
+      "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "source_lesson_id": "master-class-08",
+      "source_windows": [
+        {
+          "description": "Melodic singles — team players — C-based collection — instructions and/or worked examples, completion or progression guidance (source segments 18–19).",
+          "end": 143.93,
+          "start": 132.09
+        },
+        {
+          "description": "Melodic singles — team players — C-based collection — instructions and/or worked examples (source segments 21).",
+          "end": 153.53,
+          "start": 149.31
+        },
+        {
+          "description": "Melodic singles — team players — C-based collection — instructions and/or worked examples (source segments 24–25).",
+          "end": 166.27,
+          "start": 157.15
+        },
+        {
+          "description": "Melodic singles — team players — C-based collection — instructions and/or worked examples, completion or progression guidance (source segments 133).",
+          "end": 837.7,
+          "start": 817.62
+        }
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+      ]
+    },
+    "source_instructions": [
+      "Continue partner pitch naming using the expanded collection.",
+      "Tester checks accuracy and counts; listener focuses on listening.",
+      "Use the established correction procedure, not a bare wrong/next trial."
+    ],
+    "uncertainties": [
+      "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+    ]
+  },
+  "7": {
+    "completion": {
+      "details": {
+        "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+      "Examples in the talk are not an exhaustive stimulus sequence.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner.",
+      "App adaptation: distinct means different absolute MIDI notes; octave duplications of a pitch class are allowed. Exact repeated notes within an example are excluded; source repeat-note policy is unspecified."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner.",
+        "App adaptation: distinct means different absolute MIDI notes; octave duplications of a pitch class are allowed. Exact repeated notes within an example are excluded; source repeat-note policy is unspecified."
+      ],
+      "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "source_lesson_id": "master-class-08",
+      "source_windows": [
+        {
+          "description": "Melodic doubles — team players — C-based collection — instructions and/or worked examples, completion or progression guidance (source segments 18–19).",
+          "end": 143.93,
+          "start": 132.09
+        },
+        {
+          "description": "Melodic doubles — team players — C-based collection — instructions and/or worked examples (source segments 21).",
+          "end": 153.53,
+          "start": 149.31
+        },
+        {
+          "description": "Melodic doubles — team players — C-based collection — instructions and/or worked examples (source segments 24–25).",
+          "end": 166.27,
+          "start": 157.15
+        },
+        {
+          "description": "Melodic doubles — team players — C-based collection — instructions and/or worked examples, completion or progression guidance (source segments 133).",
+          "end": 837.7,
+          "start": 817.62
+        }
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+      ]
+    },
+    "source_instructions": [
+      "Continue partner pitch naming using the expanded collection.",
+      "Tester checks accuracy and counts; listener focuses on listening.",
+      "Use the established correction procedure, not a bare wrong/next trial."
+    ],
+    "uncertainties": [
+      "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+    ]
+  },
+  "8": {
+    "completion": {
+      "details": {
+        "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+      "Examples in the talk are not an exhaustive stimulus sequence.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner.",
+      "App adaptation: distinct means different absolute MIDI notes; octave duplications of a pitch class are allowed. Exact repeated notes within an example are excluded; source repeat-note policy is unspecified."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner.",
+        "App adaptation: distinct means different absolute MIDI notes; octave duplications of a pitch class are allowed. Exact repeated notes within an example are excluded; source repeat-note policy is unspecified."
+      ],
+      "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "source_lesson_id": "master-class-08",
+      "source_windows": [
+        {
+          "description": "Harmonic doubles — team players — C-based collection — instructions and/or worked examples, completion or progression guidance (source segments 18–19).",
+          "end": 143.93,
+          "start": 132.09
+        },
+        {
+          "description": "Harmonic doubles — team players — C-based collection — instructions and/or worked examples (source segments 21).",
+          "end": 153.53,
+          "start": 149.31
+        },
+        {
+          "description": "Harmonic doubles — team players — C-based collection — instructions and/or worked examples (source segments 24–25).",
+          "end": 166.27,
+          "start": 157.15
+        },
+        {
+          "description": "Harmonic doubles — team players — C-based collection — instructions and/or worked examples, completion or progression guidance (source segments 133).",
+          "end": 837.7,
+          "start": 817.62
+        }
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+      ]
+    },
+    "source_instructions": [
+      "Continue partner pitch naming using the expanded collection.",
+      "Tester checks accuracy and counts; listener focuses on listening.",
+      "Use the established correction procedure, not a bare wrong/next trial."
+    ],
+    "uncertainties": [
+      "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+    ]
+  },
+  "9": {
+    "completion": {
+      "details": {
+        "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+      "Examples in the talk are not an exhaustive stimulus sequence.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner."
+      ],
+      "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "source_lesson_id": "master-class-08",
+      "source_windows": [
+        {
+          "description": "Melodic singles — team guitarists — A-based collection — instructions and/or worked examples, completion or progression guidance (source segments 18–19).",
+          "end": 143.93,
+          "start": 132.09
+        },
+        {
+          "description": "Melodic singles — team guitarists — A-based collection — instructions and/or worked examples (source segments 21).",
+          "end": 153.53,
+          "start": 149.31
+        },
+        {
+          "description": "Melodic singles — team guitarists — A-based collection — instructions and/or worked examples (source segments 24–25).",
+          "end": 166.27,
+          "start": 157.15
+        },
+        {
+          "description": "Melodic singles — team guitarists — A-based collection — instructions and/or worked examples, completion or progression guidance (source segments 133).",
+          "end": 837.7,
+          "start": 817.62
+        }
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+      ]
+    },
+    "source_instructions": [
+      "Continue partner pitch naming using the expanded collection.",
+      "Tester checks accuracy and counts; listener focuses on listening.",
+      "Use the established correction procedure, not a bare wrong/next trial."
+    ],
+    "uncertainties": [
+      "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+    ]
+  },
+  "10": {
+    "completion": {
+      "details": {
+        "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+      "Examples in the talk are not an exhaustive stimulus sequence.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner.",
+      "App adaptation: distinct means different absolute MIDI notes; octave duplications of a pitch class are allowed. Exact repeated notes within an example are excluded; source repeat-note policy is unspecified."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner.",
+        "App adaptation: distinct means different absolute MIDI notes; octave duplications of a pitch class are allowed. Exact repeated notes within an example are excluded; source repeat-note policy is unspecified."
+      ],
+      "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "source_lesson_id": "master-class-08",
+      "source_windows": [
+        {
+          "description": "Melodic doubles — team guitarists — A-based collection — instructions and/or worked examples, completion or progression guidance (source segments 18–19).",
+          "end": 143.93,
+          "start": 132.09
+        },
+        {
+          "description": "Melodic doubles — team guitarists — A-based collection — instructions and/or worked examples (source segments 21).",
+          "end": 153.53,
+          "start": 149.31
+        },
+        {
+          "description": "Melodic doubles — team guitarists — A-based collection — instructions and/or worked examples (source segments 24–25).",
+          "end": 166.27,
+          "start": 157.15
+        },
+        {
+          "description": "Melodic doubles — team guitarists — A-based collection — instructions and/or worked examples, completion or progression guidance (source segments 133).",
+          "end": 837.7,
+          "start": 817.62
+        }
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+      ]
+    },
+    "source_instructions": [
+      "Continue partner pitch naming using the expanded collection.",
+      "Tester checks accuracy and counts; listener focuses on listening.",
+      "Use the established correction procedure, not a bare wrong/next trial."
+    ],
+    "uncertainties": [
+      "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+    ]
+  },
+  "11": {
+    "completion": {
+      "details": {
+        "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+      "Examples in the talk are not an exhaustive stimulus sequence.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner.",
+      "App adaptation: distinct means different absolute MIDI notes; octave duplications of a pitch class are allowed. Exact repeated notes within an example are excluded; source repeat-note policy is unspecified."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "App adaptation: keyboard note-name entry and synthesized playback replace the physical instrument or partner.",
+        "App adaptation: distinct means different absolute MIDI notes; octave duplications of a pitch class are allowed. Exact repeated notes within an example are excluded; source repeat-note policy is unspecified."
+      ],
+      "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "source_lesson_id": "master-class-08",
+      "source_windows": [
+        {
+          "description": "Harmonic doubles — team guitarists — A-based collection — instructions and/or worked examples, completion or progression guidance (source segments 18–19).",
+          "end": 143.93,
+          "start": 132.09
+        },
+        {
+          "description": "Harmonic doubles — team guitarists — A-based collection — instructions and/or worked examples (source segments 21).",
+          "end": 153.53,
+          "start": 149.31
+        },
+        {
+          "description": "Harmonic doubles — team guitarists — A-based collection — instructions and/or worked examples (source segments 24–25).",
+          "end": 166.27,
+          "start": 157.15
+        },
+        {
+          "description": "Harmonic doubles — team guitarists — A-based collection — instructions and/or worked examples, completion or progression guidance (source segments 133).",
+          "end": 837.7,
+          "start": 817.62
+        }
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+      ]
+    },
+    "source_instructions": [
+      "Continue partner pitch naming using the expanded collection.",
+      "Tester checks accuracy and counts; listener focuses on listening.",
+      "Use the established correction procedure, not a bare wrong/next trial."
+    ],
+    "uncertainties": [
+      "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+    ]
+  },
+  "12": {
+    "completion": {
+      "details": "Recurring opening practice, not a passed round.",
+      "kind": null
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "Recall the named pitch before reference playback, then sing, check and self-report; no numeric vocal tolerance or octave-specific singing requirement is imposed."
+    ],
+    "info": {
+      "completion": {
+        "details": "Recurring opening practice, not a passed round.",
+        "kind": null
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "Recall the named pitch before reference playback, then sing, check and self-report; no numeric vocal tolerance or octave-specific singing requirement is imposed."
+      ],
+      "purpose": "Recall a pitch before reference playback. Before every ear-training session, think up the reference pitch, sing it, and check yourself.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+      "source_instructions": [
+        "Before every ear-training session, think up the reference pitch, sing it, and check yourself.",
+        "Do not expect immediate accuracy; keep recalling."
+      ],
+      "source_lesson_id": "master-class-08",
+      "source_windows": [
+        {
+          "description": "Session-opening reference recall — C — instructions and/or worked examples, correction or recall guidance (source segments 96–97).",
+          "end": 580.4,
+          "start": 562.4
+        }
+      ],
+      "uncertainties": [
+        "The explicit think/check explanation addresses guitarists; the C variant is a reminder that other groups sing C."
+      ]
+    },
+    "source_instructions": [
+      "Before every ear-training session, think up the reference pitch, sing it, and check yourself.",
+      "Do not expect immediate accuracy; keep recalling."
+    ],
+    "uncertainties": [
+      "The explicit think/check explanation addresses guitarists; the C variant is a reminder that other groups sing C."
+    ]
+  },
+  "13": {
+    "completion": {
+      "details": "Recurring opening practice, not a passed round.",
+      "kind": null
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "Recall the named pitch before reference playback, then sing, check and self-report; no numeric vocal tolerance or octave-specific singing requirement is imposed."
+    ],
+    "info": {
+      "completion": {
+        "details": "Recurring opening practice, not a passed round.",
+        "kind": null
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "Recall the named pitch before reference playback, then sing, check and self-report; no numeric vocal tolerance or octave-specific singing requirement is imposed."
+      ],
+      "purpose": "Recall a pitch before reference playback. Before every ear-training session, think up the reference pitch, sing it, and check yourself.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+      "source_instructions": [
+        "Before every ear-training session, think up the reference pitch, sing it, and check yourself.",
+        "Do not expect immediate accuracy; keep recalling."
+      ],
+      "source_lesson_id": "master-class-08",
+      "source_windows": [
+        {
+          "description": "Session-opening reference recall — A — instructions and/or worked examples, correction or recall guidance (source segments 95–101).",
+          "end": 603.2,
+          "start": 552.28
+        },
+        {
+          "description": "Session-opening reference recall — A — assignment context and practice guidance (source segments 111).",
+          "end": 670.7,
+          "start": 665.7
+        }
+      ],
+      "uncertainties": [
+        "The explicit think/check explanation addresses guitarists; the C variant is a reminder that other groups sing C."
+      ]
+    },
+    "source_instructions": [
+      "Before every ear-training session, think up the reference pitch, sing it, and check yourself.",
+      "Do not expect immediate accuracy; keep recalling."
+    ],
+    "uncertainties": [
+      "The explicit think/check explanation addresses guitarists; the C variant is a reminder that other groups sing C."
+    ]
+  },
+  "14": {
+    "completion": {
+      "details": {
+        "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+        "consecutive_correct_per_round": 20,
+        "restart_after_error": true,
+        "rounds": 1,
+        "time_limit": null
+      },
+      "kind": "verification_rounds"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "implementation_decisions": [
+      "Expanded tone collection only from the explicitly added tone and earlier collection; no register or pitch tolerance assigned.",
+      "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+      "Recall the named pitch before reference playback, then sing, check and self-report; no numeric vocal tolerance or octave-specific singing requirement is imposed."
+    ],
+    "info": {
+      "completion": {
+        "details": {
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "rounds": 1,
+          "time_limit": null
+        },
+        "kind": "verification_rounds"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "implementation_decisions": [
+        "Expanded tone collection only from the explicitly added tone and earlier collection; no register or pitch tolerance assigned.",
+        "App adaptation: MIDI 36–84 is a finite playback range, not a source-assigned octave requirement.",
+        "Recall the named pitch before reference playback, then sing, check and self-report; no numeric vocal tolerance or octave-specific singing requirement is imposed."
+      ],
+      "purpose": "Aural recall and conscious singing. Choose a tone, imagine its sound first, sing it, then check it on the instrument.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+      "source_instructions": [
+        "Choose a tone, imagine its sound first, sing it, then check it on the instrument.",
+        "Attend to the tone rather than merely obtaining a correct answer; relative pitch is permitted."
+      ],
+      "source_lesson_id": "master-class-08",
+      "source_windows": [
+        {
+          "description": "Ear-training meditation — guitar meditation participants — instructions and/or worked examples, correction or recall guidance, completion or progression guidance (source segments 115–118).",
+          "end": 727.82,
+          "start": 684.76
+        },
+        {
+          "description": "Ear-training meditation — guitar meditation participants — instructions and/or worked examples, correction or recall guidance (source segments 120–121).",
+          "end": 748.6,
+          "start": 734.14
+        },
+        {
+          "description": "Ear-training meditation — guitar meditation participants — instructions and/or worked examples, correction or recall guidance, completion or progression guidance (source segments 123–131).",
+          "end": 812.06,
+          "start": 756.66
+        }
+      ],
+      "uncertainties": [
+        "No numeric singing tolerance or octave requirement is specified."
+      ]
+    },
+    "source_instructions": [
+      "Choose a tone, imagine its sound first, sing it, then check it on the instrument.",
+      "Attend to the tone rather than merely obtaining a correct answer; relative pitch is permitted."
+    ],
+    "uncertainties": [
+      "No numeric singing tolerance or octave requirement is specified."
+    ]
+  },
+  "15": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "Physical guitar and capo required: arrange for the source E string to sound F, determine every other string pitch yourself, then repeat random singles and simultaneous pairs using the new sounding names. No exact capo fret, derived shifted tuning, full string inventory or MIDI mapping is invented. A helper is optional and source comfort has no verification round."
+    ],
+    "audience": [
+      "solo guitarists"
+    ],
+    "completion": {
+      "details": "No particular verification round; work until the strings feel known and comfortable. This no-round instruction is explicit for F and continued by the same-drills instruction for A.",
+      "kind": "subjective_familiarity"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "evidence": [
+      {
+        "end": 471.9,
+        "quote": "quantification drills. Now for solo guitarists, what I'd like you to do is capo your guitar",
+        "segment_id": 77,
+        "start": 464.32
+      },
+      {
+        "end": 482.2,
+        "quote": "up to F, like this, so that your E string now plays F. I'm playing here on synthesizer",
+        "segment_id": 78,
+        "start": 472.48
+      },
+      {
+        "end": 494.1,
+        "quote": "now plays an F. First, figure out what your tones are now for each of your strings.",
+        "segment_id": 80,
+        "start": 487.4
+      },
+      {
+        "end": 500.94,
+        "quote": "Now that you've got the capo on, then repeat the same drills you were doing with your open guitar strings.",
+        "segment_id": 81,
+        "start": 494.32
+      },
+      {
+        "end": 505.08,
+        "quote": "Just play a string at random and see if you know which one it is.",
+        "segment_id": 82,
+        "start": 501.18
+      },
+      {
+        "end": 506.98,
+        "quote": "But this time, call it the new pitch.",
+        "segment_id": 83,
+        "start": 505.2
+      },
+      {
+        "end": 510.74,
+        "quote": "Your E string is now going to be your F string, so you have to call it F.",
+        "segment_id": 84,
+        "start": 507.34
+      },
+      {
+        "end": 517.86,
+        "quote": "So go ahead and redo your guitar strings by ear with this new set of pitches.",
+        "segment_id": 85,
+        "start": 511.68
+      },
+      {
+        "end": 522.82,
+        "quote": "First, we'll do single strings, then two strings at once, just the same way we did it before.",
+        "segment_id": 86,
+        "start": 518.22
+      },
+      {
+        "end": 526.9,
+        "quote": "and you can even get someone else to help you at the end to test you",
+        "segment_id": 87,
+        "start": 522.82
+      },
+      {
+        "end": 528.68,
+        "quote": "to make sure you really know those strings.",
+        "segment_id": 88,
+        "start": 526.9
+      },
+      {
+        "end": 533.22,
+        "quote": "You don't have to pass any particular verification round.",
+        "segment_id": 89,
+        "start": 529.44
+      },
+      {
+        "end": 536.08,
+        "quote": "Just work with the strings until you feel you know them.",
+        "segment_id": 90,
+        "start": 533.4
+      }
+    ],
+    "implementation_decisions": [
+      "Do not infer an exact fret position or fill in the entire shifted tuning from guitar theory; lesson 9 explicitly supplies those names."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "Physical guitar and capo required: arrange for the source E string to sound F, determine every other string pitch yourself, then repeat random singles and simultaneous pairs using the new sounding names. No exact capo fret, derived shifted tuning, full string inventory or MIDI mapping is invented. A helper is optional and source comfort has no verification round."
+      ],
+      "audience": [
+        "solo guitarists"
+      ],
+      "completion": {
+        "details": "No particular verification round; work until the strings feel known and comfortable. This no-round instruction is explicit for F and continued by the same-drills instruction for A.",
+        "kind": "subjective_familiarity"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "evidence": [
+        {
+          "end": 471.9,
+          "quote": "quantification drills. Now for solo guitarists, what I'd like you to do is capo your guitar",
+          "segment_id": 77,
+          "start": 464.32
+        },
+        {
+          "end": 482.2,
+          "quote": "up to F, like this, so that your E string now plays F. I'm playing here on synthesizer",
+          "segment_id": 78,
+          "start": 472.48
+        },
+        {
+          "end": 494.1,
+          "quote": "now plays an F. First, figure out what your tones are now for each of your strings.",
+          "segment_id": 80,
+          "start": 487.4
+        },
+        {
+          "end": 500.94,
+          "quote": "Now that you've got the capo on, then repeat the same drills you were doing with your open guitar strings.",
+          "segment_id": 81,
+          "start": 494.32
+        },
+        {
+          "end": 505.08,
+          "quote": "Just play a string at random and see if you know which one it is.",
+          "segment_id": 82,
+          "start": 501.18
+        },
+        {
+          "end": 506.98,
+          "quote": "But this time, call it the new pitch.",
+          "segment_id": 83,
+          "start": 505.2
+        },
+        {
+          "end": 510.74,
+          "quote": "Your E string is now going to be your F string, so you have to call it F.",
+          "segment_id": 84,
+          "start": 507.34
+        },
+        {
+          "end": 517.86,
+          "quote": "So go ahead and redo your guitar strings by ear with this new set of pitches.",
+          "segment_id": 85,
+          "start": 511.68
+        },
+        {
+          "end": 522.82,
+          "quote": "First, we'll do single strings, then two strings at once, just the same way we did it before.",
+          "segment_id": 86,
+          "start": 518.22
+        },
+        {
+          "end": 526.9,
+          "quote": "and you can even get someone else to help you at the end to test you",
+          "segment_id": 87,
+          "start": 522.82
+        },
+        {
+          "end": 528.68,
+          "quote": "to make sure you really know those strings.",
+          "segment_id": 88,
+          "start": 526.9
+        },
+        {
+          "end": 533.22,
+          "quote": "You don't have to pass any particular verification round.",
+          "segment_id": 89,
+          "start": 529.44
+        },
+        {
+          "end": 536.08,
+          "quote": "Just work with the strings until you feel you know them.",
+          "segment_id": 90,
+          "start": 533.4
+        }
+      ],
+      "id": "master-class-08-p04",
+      "implementation_decisions": [
+        "Do not infer an exact fret position or fill in the entire shifted tuning from guitar theory; lesson 9 explicitly supplies those names."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "Capo so that the E string sounds the target pitch; determine the new pitch of every string.\n\nRepeat earlier string drills: random single strings first, then two strings at once.\n\nUse the new pitch names, not the original string names.\n\nSource presentation: Random open capoed strings, single then simultaneous pair; optional helper tests familiarity.\n\nSource response: Name the sounding pitch(es).\n\nSource correction: Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.\n\nSource completion (manual, not an app grade): {\"kind\": \"subjective_familiarity\", \"details\": \"No particular verification round; work until the strings feel known and comfortable. This no-round instruction is explicit for F and continued by the same-drills instruction for A.\"}\n\nSource uncertainty: Lesson 8 asks the learner to determine string pitches; it does not enumerate the whole tuning.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nPhysical guitar and capo required: arrange for the source E string to sound F, determine every other string pitch yourself, then repeat random singles and simultaneous pairs using the new sounding names. No exact capo fret, derived shifted tuning, full string inventory or MIDI mapping is invented. A helper is optional and source comfort has no verification round.",
+      "materials": {
+        "E_string_sounds": "F",
+        "all_string_pitches": null,
+        "instrument": "guitar with capo"
+      },
+      "name": "Capoed open-string naming — E string becomes F",
+      "prerequisites": [
+        "Earlier open-string drills; standard tuning is presumed by the discussion."
+      ],
+      "presentation": "Random open capoed strings, single then simultaneous pair; optional helper tests familiarity.",
+      "purpose": "Recognize strings at shifted pitches. Capo so that the E string sounds the target pitch; determine the new pitch of every string.",
+      "relationship": "modified",
+      "response": "Name the sounding pitch(es).",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Recognize strings at shifted pitches",
+      "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+      "source_instructions": [
+        "Capo so that the E string sounds the target pitch; determine the new pitch of every string.",
+        "Repeat earlier string drills: random single strings first, then two strings at once.",
+        "Use the new pitch names, not the original string names."
+      ],
+      "source_lesson_id": "master-class-08",
+      "source_order": 4,
+      "source_practice_group": "master-class-08-p04",
+      "source_practice_id": "master-class-08-p04",
+      "source_sha256": "8a0eb0387bb226c3706efc95d9908ad3ccb5013d708c98253e8aa3c4a4f91db9",
+      "source_windows": [
+        {
+          "description": "Capoed open-string naming — E string becomes F — instructions and/or worked examples (source segments 77–78).",
+          "end": 482.2,
+          "start": 464.32
+        },
+        {
+          "description": "Capoed open-string naming — E string becomes F — instructions and/or worked examples, completion or progression guidance (source segments 80–90).",
+          "end": 536.08,
+          "start": 487.4
+        }
+      ],
+      "uncertainties": [
+        "Lesson 8 asks the learner to determine string pitches; it does not enumerate the whole tuning."
+      ]
+    },
+    "instructions": "Capo so that the E string sounds the target pitch; determine the new pitch of every string.\n\nRepeat earlier string drills: random single strings first, then two strings at once.\n\nUse the new pitch names, not the original string names.\n\nSource presentation: Random open capoed strings, single then simultaneous pair; optional helper tests familiarity.\n\nSource response: Name the sounding pitch(es).\n\nSource correction: Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.\n\nSource completion (manual, not an app grade): {\"kind\": \"subjective_familiarity\", \"details\": \"No particular verification round; work until the strings feel known and comfortable. This no-round instruction is explicit for F and continued by the same-drills instruction for A.\"}\n\nSource uncertainty: Lesson 8 asks the learner to determine string pitches; it does not enumerate the whole tuning.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nPhysical guitar and capo required: arrange for the source E string to sound F, determine every other string pitch yourself, then repeat random singles and simultaneous pairs using the new sounding names. No exact capo fret, derived shifted tuning, full string inventory or MIDI mapping is invented. A helper is optional and source comfort has no verification round.",
+    "materials": {
+      "E_string_sounds": "F",
+      "all_string_pitches": null,
+      "instrument": "guitar with capo"
+    },
+    "name": "Capoed open-string naming — E string becomes F",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [
+      "Earlier open-string drills; standard tuning is presumed by the discussion."
+    ],
+    "presentation": "Random open capoed strings, single then simultaneous pair; optional helper tests familiarity.",
+    "relationship": "modified",
+    "response": "Name the sounding pitch(es).",
+    "skill": "Recognize strings at shifted pitches",
+    "sourceInfo": {
+      "purpose": "Recognize strings at shifted pitches. Capo so that the E string sounds the target pitch; determine the new pitch of every string.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+      "source_lesson_id": "master-class-08",
+      "source_windows": [
+        {
+          "description": "Capoed open-string naming — E string becomes F — instructions and/or worked examples (source segments 77–78).",
+          "end": 482.2,
+          "start": 464.32
+        },
+        {
+          "description": "Capoed open-string naming — E string becomes F — instructions and/or worked examples, completion or progression guidance (source segments 80–90).",
+          "end": 536.08,
+          "start": 487.4
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "Capo so that the E string sounds the target pitch; determine the new pitch of every string.",
+      "Repeat earlier string drills: random single strings first, then two strings at once.",
+      "Use the new pitch names, not the original string names."
+    ],
+    "source_order": 4,
+    "source_practice_group": "master-class-08-p04",
+    "source_sha256": "8a0eb0387bb226c3706efc95d9908ad3ccb5013d708c98253e8aa3c4a4f91db9",
+    "uncertainties": [
+      "Lesson 8 asks the learner to determine string pitches; it does not enumerate the whole tuning."
+    ]
+  },
+  "16": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "After comfort with the F position, physically capo so the source E string sounds A; determine the other string pitches yourself and repeat the same single/pair drills with new sounding names. Preserve the source reminder to sing A before the session starts. No fret position, derived tuning or numeric gate is invented; lesson 9’s explicit inventory is not silently imported here."
+    ],
+    "audience": [
+      "solo guitarists"
+    ],
+    "completion": {
+      "details": "No particular verification round; work until the strings feel known and comfortable. This no-round instruction is explicit for F and continued by the same-drills instruction for A.",
+      "kind": "subjective_familiarity"
+    },
+    "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+    "evidence": [
+      {
+        "end": 540.9,
+        "quote": "Then when you feel comfortable, capo up to A.",
+        "segment_id": 91,
+        "start": 537.02
+      },
+      {
+        "end": 545.18,
+        "quote": "So your E string now becomes A,",
+        "segment_id": 92,
+        "start": 542.94
+      },
+      {
+        "end": 547.8,
+        "quote": "and all your others are moved up accordingly.",
+        "segment_id": 93,
+        "start": 545.5
+      },
+      {
+        "end": 552.28,
+        "quote": "Work on your open guitar strings with this A tuning",
+        "segment_id": 94,
+        "start": 548.6
+      },
+      {
+        "end": 562.2,
+        "quote": "and do all the same drills again with the A tuning. And remember to sing your A every time just before you start your ear training session.",
+        "segment_id": 95,
+        "start": 552.28
+      }
+    ],
+    "implementation_decisions": [
+      "Do not infer an exact fret position or fill in the entire shifted tuning from guitar theory; lesson 9 explicitly supplies those names."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "After comfort with the F position, physically capo so the source E string sounds A; determine the other string pitches yourself and repeat the same single/pair drills with new sounding names. Preserve the source reminder to sing A before the session starts. No fret position, derived tuning or numeric gate is invented; lesson 9’s explicit inventory is not silently imported here."
+      ],
+      "audience": [
+        "solo guitarists"
+      ],
+      "completion": {
+        "details": "No particular verification round; work until the strings feel known and comfortable. This no-round instruction is explicit for F and continued by the same-drills instruction for A.",
+        "kind": "subjective_familiarity"
+      },
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "evidence": [
+        {
+          "end": 540.9,
+          "quote": "Then when you feel comfortable, capo up to A.",
+          "segment_id": 91,
+          "start": 537.02
+        },
+        {
+          "end": 545.18,
+          "quote": "So your E string now becomes A,",
+          "segment_id": 92,
+          "start": 542.94
+        },
+        {
+          "end": 547.8,
+          "quote": "and all your others are moved up accordingly.",
+          "segment_id": 93,
+          "start": 545.5
+        },
+        {
+          "end": 552.28,
+          "quote": "Work on your open guitar strings with this A tuning",
+          "segment_id": 94,
+          "start": 548.6
+        },
+        {
+          "end": 562.2,
+          "quote": "and do all the same drills again with the A tuning. And remember to sing your A every time just before you start your ear training session.",
+          "segment_id": 95,
+          "start": 552.28
+        }
+      ],
+      "id": "master-class-08-p05",
+      "implementation_decisions": [
+        "Do not infer an exact fret position or fill in the entire shifted tuning from guitar theory; lesson 9 explicitly supplies those names."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "Capo so that the E string sounds the target pitch; determine the new pitch of every string.\n\nRepeat earlier string drills: random single strings first, then two strings at once.\n\nUse the new pitch names, not the original string names.\n\nSource presentation: Random open capoed strings, single then simultaneous pair; optional helper tests familiarity.\n\nSource response: Name the sounding pitch(es).\n\nSource correction: Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.\n\nSource completion (manual, not an app grade): {\"kind\": \"subjective_familiarity\", \"details\": \"No particular verification round; work until the strings feel known and comfortable. This no-round instruction is explicit for F and continued by the same-drills instruction for A.\"}\n\nSource uncertainty: Lesson 8 asks the learner to determine string pitches; it does not enumerate the whole tuning.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nAfter comfort with the F position, physically capo so the source E string sounds A; determine the other string pitches yourself and repeat the same single/pair drills with new sounding names. Preserve the source reminder to sing A before the session starts. No fret position, derived tuning or numeric gate is invented; lesson 9’s explicit inventory is not silently imported here.",
+      "materials": {
+        "E_string_sounds": "A",
+        "all_string_pitches": null,
+        "instrument": "guitar with capo"
+      },
+      "name": "Capoed open-string naming — E string becomes A",
+      "prerequisites": [
+        "Earlier open-string drills; standard tuning is presumed by the discussion.",
+        "Feel comfortable with F capo position before moving to A (segment 91)."
+      ],
+      "presentation": "Random open capoed strings, single then simultaneous pair; optional helper tests familiarity.",
+      "purpose": "Recognize strings at shifted pitches. Capo so that the E string sounds the target pitch; determine the new pitch of every string.",
+      "relationship": "modified",
+      "response": "Name the sounding pitch(es).",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Recognize strings at shifted pitches",
+      "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+      "source_instructions": [
+        "Capo so that the E string sounds the target pitch; determine the new pitch of every string.",
+        "Repeat earlier string drills: random single strings first, then two strings at once.",
+        "Use the new pitch names, not the original string names."
+      ],
+      "source_lesson_id": "master-class-08",
+      "source_order": 5,
+      "source_practice_group": "master-class-08-p05",
+      "source_practice_id": "master-class-08-p05",
+      "source_sha256": "8a0eb0387bb226c3706efc95d9908ad3ccb5013d708c98253e8aa3c4a4f91db9",
+      "source_windows": [
+        {
+          "description": "Capoed open-string naming — E string becomes A — instructions and/or worked examples, completion or progression guidance (source segments 91–95).",
+          "end": 562.2,
+          "start": 537.02
+        }
+      ],
+      "uncertainties": [
+        "Lesson 8 asks the learner to determine string pitches; it does not enumerate the whole tuning."
+      ]
+    },
+    "instructions": "Capo so that the E string sounds the target pitch; determine the new pitch of every string.\n\nRepeat earlier string drills: random single strings first, then two strings at once.\n\nUse the new pitch names, not the original string names.\n\nSource presentation: Random open capoed strings, single then simultaneous pair; optional helper tests familiarity.\n\nSource response: Name the sounding pitch(es).\n\nSource correction: Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.\n\nSource completion (manual, not an app grade): {\"kind\": \"subjective_familiarity\", \"details\": \"No particular verification round; work until the strings feel known and comfortable. This no-round instruction is explicit for F and continued by the same-drills instruction for A.\"}\n\nSource uncertainty: Lesson 8 asks the learner to determine string pitches; it does not enumerate the whole tuning.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nAfter comfort with the F position, physically capo so the source E string sounds A; determine the other string pitches yourself and repeat the same single/pair drills with new sounding names. Preserve the source reminder to sing A before the session starts. No fret position, derived tuning or numeric gate is invented; lesson 9’s explicit inventory is not silently imported here.",
+    "materials": {
+      "E_string_sounds": "A",
+      "all_string_pitches": null,
+      "instrument": "guitar with capo"
+    },
+    "name": "Capoed open-string naming — E string becomes A",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [
+      "Earlier open-string drills; standard tuning is presumed by the discussion.",
+      "Feel comfortable with F capo position before moving to A (segment 91)."
+    ],
+    "presentation": "Random open capoed strings, single then simultaneous pair; optional helper tests familiarity.",
+    "relationship": "modified",
+    "response": "Name the sounding pitch(es).",
+    "skill": "Recognize strings at shifted pitches",
+    "sourceInfo": {
+      "purpose": "Recognize strings at shifted pitches. Capo so that the E string sounds the target pitch; determine the new pitch of every string.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+      "source_lesson_id": "master-class-08",
+      "source_windows": [
+        {
+          "description": "Capoed open-string naming — E string becomes A — instructions and/or worked examples, completion or progression guidance (source segments 91–95).",
+          "end": 562.2,
+          "start": 537.02
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "Capo so that the E string sounds the target pitch; determine the new pitch of every string.",
+      "Repeat earlier string drills: random single strings first, then two strings at once.",
+      "Use the new pitch names, not the original string names."
+    ],
+    "source_order": 5,
+    "source_practice_group": "master-class-08-p05",
+    "source_sha256": "8a0eb0387bb226c3706efc95d9908ad3ccb5013d708c98253e8aa3c4a4f91db9",
+    "uncertainties": [
+      "Lesson 8 asks the learner to determine string pitches; it does not enumerate the whole tuning."
+    ]
+  }
+}

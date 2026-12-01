@@ -1,0 +1,441 @@
+{
+  "description": "",
+  "id": 7,
+  "title": "Masterclass 7",
+  "schema_version": 1,
+  "entries": [
+    {
+      "section": "listen",
+      "id": 0
+    },
+    {
+      "section": "comments",
+      "id": 1
+    },
+    {
+      "section": "practices",
+      "id": 2
+    },
+    {
+      "section": "practices",
+      "id": 3
+    },
+    {
+      "section": "practices",
+      "id": 4
+    },
+    {
+      "section": "practices",
+      "id": 5
+    },
+    {
+      "section": "practices",
+      "id": 6
+    },
+    {
+      "section": "practices",
+      "id": 7
+    },
+    {
+      "section": "practices",
+      "id": 8
+    },
+    {
+      "section": "practices",
+      "id": 9
+    },
+    {
+      "section": "practices",
+      "id": 10
+    }
+  ],
+  "practices": [
+    {
+      "description": "Reach out and play any white tone anywhere on the keyboard and name it. We're using the C major scale so you would know the tones by relative pitch.",
+      "id": 2,
+      "maxHits": 20,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "target": 20
+      },
+      "source_practice_id": "master-class-07-p01",
+      "title": "Name any white tone",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "C, D and E. When ever we seat to practice we think of a C and sing it. We need to correct our error.",
+      "id": 3,
+      "maxHits": 0,
+      "session": {
+        "assessment": "self_report",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-07-p04",
+      "title": "C, D and E meditation",
+      "template": "MEDITATION",
+      "type": "meditation",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            2,
+            4
+          ],
+          "presentation": "simultaneous",
+          "response": "recall",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "C D and E. Melodic pitch indentification. Melodic doubles.",
+      "id": 4,
+      "maxHits": 20,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "target": 20
+      },
+      "source_practice_id": "master-class-07-p07",
+      "title": "Melodic doubles",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            4
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "C D and E. Harmonic pitch indentification. Harmonic doubles.",
+      "id": 5,
+      "maxHits": 20,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "target": 20
+      },
+      "source_practice_id": "master-class-07-p08",
+      "title": "Harmonic doubles",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            4
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Hear the components of a two-open-string sound. Use actual open guitar strings: sing/unlock a simultaneous pair before the separate naming exercise. No tuning, fixed pair list or twenty-correct sung gate is invented; preserve the source distinction between singing and string identification. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "id": 6,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-07-p02",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-07-p02",
+      "title": "Solo guitar: unlock two open strings by singing",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "practice_before_next_drill",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_extraction",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 2,
+          "exact_notes": [
+            40,
+            45,
+            50,
+            55,
+            59,
+            64
+          ],
+          "high": 72,
+          "instructions": "Play the sound. Sing its tones bottom-up, then Check to hear them separately. Judge your own attempt; no microphone is used.",
+          "interaction": "pitch_extraction",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Recognize two open strings while tolerating incidental finger knowledge. Identify actual open-string pairs with minimal looking; incidental finger clues are allowed and a buddy is optional, not a prerequisite. Preserve string identity rather than generic pitch-class scoring. Tuning and local order rule are not supplied; do not invent a fixed inventory, strict no-touch test or twenty-correct gate. Work toward source subjective comfort. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "id": 7,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-07-p03",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-07-p03",
+      "title": "Solo guitar: identify two open strings",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "comfort_and_knowledge",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_naming",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 2,
+          "exact_notes": [
+            40,
+            45,
+            50,
+            55,
+            59,
+            64
+          ],
+          "high": 72,
+          "instructions": "Play the example, then tap its note names: bottom-up for a chord, in played order for a melody. Check your answer before the next example.",
+          "interaction": "pitch_naming",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Attempt unreferenced initial recall without expecting mastery. At the very start of the physical practice session, before any sounded reference, attempt C (A for guitar), sing, then check/correct. This guidance does not automatically enforce app-wide session timing or play a starting pitch. Initial mistakes are expected, not a mastery prerequisite. The actual-team estimate/agree/disagree variant stays a variant, with no invented cents-based closest score. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "id": 8,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-07-p05",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-07-p05",
+      "title": "Session-opening recall before any tones",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "session_start_ritual_no_round",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Before hearing a starting tone, imagine and sing the displayed note. Check plays it; compare by ear and report your attempt.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            0
+          ],
+          "presentation": "simultaneous",
+          "silent_first": true
+        }
+      }
+    },
+    {
+      "description": "Name one of three heard pitches. Use an actual partner for single-tone naming from instrument C/D/E or the explicit guitar A/B/C-sharp pool. Correct by comparing mistaken and actual tones. Preserve twenty consecutive correct without clues as source manual verification; clue-assisted learning cannot earn source verification credit. Do not invent a pause-versus-reset policy for a non-error assisted attempt, register or timeout. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "id": 9,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-07-p06",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-07-p06",
+      "title": "Team: single-tone naming with three tones",
+      "verification": {
+        "basis": "Source completion / continued class-06 verification convention",
+        "completion_kind": "verification_round",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_naming",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Play the example, then tap its note names: bottom-up for a chord, in played order for a melody. Check your answer before the next example.",
+          "interaction": "pitch_naming",
+          "low": 48,
+          "pool": [
+            0,
+            2,
+            4
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Consciously sing a requested pitch, allowing relative pitch. Actual partner names a target after some identification work; the other sings and checks, then switch. Use instrument C/D/E or guitar A/B/C-sharp, allowing relative pitch. This is not the session-opening unreferenced recall or scored team naming. Source explicitly prescribes no verification round, order, exact repetitions, octave target or singing tolerance. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "id": 10,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-07-p09",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-07-p09",
+      "title": "Team: named-tone singing after identification work",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "comfort_no_verification_round",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Before hearing a starting tone, imagine and sing the displayed note. Check plays it; compare by ear and report your attempt.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            0,
+            2,
+            4
+          ],
+          "presentation": "simultaneous",
+          "silent_first": true
+        }
+      }
+    }
+  ],
+  "listen": [
+    {
+      "description": "Audio book player. Here you will listen to David Lucas Burge audio book.",
+      "id": 0,
+      "link": "https://www.youtube.com/watch?v=ndN0EsreAqw",
+      "maxHits": 1,
+      "title": "Listen to masterclass",
+      "template": "PLAYER"
+    }
+  ],
+  "comments": [
+    {
+      "description": "Comments on the masterclass.",
+      "id": 1,
+      "maxHits": 1,
+      "text": "[b]Keywords[/b]\nYou with perfect pitch will be able to play far more better by ear then you without.\nExercise\n\n[i]Solo keyboard[/i]\n[ul]Reach out and play any white tone anywhere on the keyboard and name it. We're using the C major scale so you would know the tones by relative pitch. At this point we don't have full color discrimination. So the ear needs something to latch on to in order to know the tone. And thats fine if you know the tone by relative pitch. Just name the pitch. Don't be to hasty with your pitch naming. Go slowly. Listen to the tone. Take an interest in the tone. Allow a tone to soak for a moment. Something else is happening inside. If you get it wrong then pause. Listen to both tones. And you can even listen to it in a relationship to the C. One verification round.[/ul]\n\n[i]Solo guitars[/i]\nTwo stings at a time and unlock them by ear. From the bottom up. Reach out and play any two open strings and indentify them. Don't worry about finger knowlidge.\n\n[i]Meditation[/i]\n[ul]C, D and E. When ever we seat to practice we think of a C and sing it. We need to correct our error.[/ul]\n\n[i]Team players[/i]\nC, D and E. Harmonic and melodic pitch indentification.\n[ul]Single. Single tone pitch nameing drill.\nMelodic doubles.\nHarmonic doubles.[/ul]\n\nCorrect the error. This is where the ear traning comes in. We need to get listening benefit. We listen again to open more and more.\nSing a C and check. Sing a E. Take you timer and be very present in the moment. No verification round.",
+      "title": "Comments",
+      "template": "COMMENTS"
+    }
+  ],
+  "settings": [],
+  "source_notes": "res://curriculum/notes/class-07.json"
+}

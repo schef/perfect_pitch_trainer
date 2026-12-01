@@ -1,0 +1,776 @@
+{
+  "description": "Phase 2 assignments: reduce keyboard white-tone scaffolding, expand guitar reference drills, combine two team diminished-seventh sets.",
+  "id": 20,
+  "title": "Masterclass 20",
+  "schema_version": 1,
+  "entries": [
+    {
+      "section": "listen",
+      "id": 0
+    },
+    {
+      "section": "comments",
+      "id": 1
+    },
+    {
+      "section": "practices",
+      "id": 2
+    },
+    {
+      "section": "practices",
+      "id": 3
+    },
+    {
+      "section": "practices",
+      "id": 4
+    },
+    {
+      "section": "practices",
+      "id": 5
+    },
+    {
+      "section": "practices",
+      "id": 6
+    },
+    {
+      "section": "practices",
+      "id": 7
+    },
+    {
+      "section": "practices",
+      "id": 8
+    },
+    {
+      "section": "practices",
+      "id": 9
+    },
+    {
+      "section": "practices",
+      "id": 10
+    },
+    {
+      "section": "practices",
+      "id": 11
+    },
+    {
+      "section": "practices",
+      "id": 12
+    },
+    {
+      "section": "practices",
+      "id": 13
+    },
+    {
+      "section": "practices",
+      "id": 14
+    }
+  ],
+  "practices": [
+    {
+      "description": "Check the reduced white-single scaffold and the nearby verification instruction; quota scope remains unresolved. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. Open practice: quota is absent or ambiguous; no inferred numeric verification gate. Source quota wording and uncertainty remain visible above.",
+      "id": 2,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-20-p01",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-20-p01",
+      "title": "Two white singles then one black single",
+      "template": "MIXED_PATTERN",
+      "type": "pitch_naming",
+      "generation": {
+        "mixed_pattern": {
+          "midi_max": 84,
+          "midi_min": 36,
+          "pattern_steps": [
+            {
+              "label": "white",
+              "note_count": 1,
+              "pitch_classes": [
+                0,
+                2,
+                4,
+                5,
+                7,
+                9,
+                11
+              ]
+            },
+            {
+              "label": "white",
+              "note_count": 1,
+              "pitch_classes": [
+                0,
+                2,
+                4,
+                5,
+                7,
+                9,
+                11
+              ]
+            },
+            {
+              "label": "black",
+              "note_count": 1,
+              "pitch_classes": [
+                1,
+                3,
+                6,
+                8,
+                10
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "description": "Check the balanced white/black single-tone sequence and its nearby verification instruction. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. Count complete patterns, not individual tones. Discard only the current pattern on wrong pitches; retaining earlier pattern/round totals is an app error policy, not locally restated source policy.",
+      "id": 3,
+      "implementation_status": "implemented",
+      "maxHits": 30,
+      "practice_uid": "master-class-20-p02",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "error_policy": "discard_current_pattern",
+        "kind": "patterns",
+        "patterns_per_round": 10,
+        "rounds": 3,
+        "target": 10
+      },
+      "source_practice_id": "master-class-20-p02",
+      "title": "Two white singles then two black singles",
+      "template": "MIXED_PATTERN",
+      "type": "pitch_naming",
+      "generation": {
+        "mixed_pattern": {
+          "midi_max": 84,
+          "midi_min": 36,
+          "pattern_steps": [
+            {
+              "label": "white",
+              "note_count": 1,
+              "pitch_classes": [
+                0,
+                2,
+                4,
+                5,
+                7,
+                9,
+                11
+              ]
+            },
+            {
+              "label": "white",
+              "note_count": 1,
+              "pitch_classes": [
+                0,
+                2,
+                4,
+                5,
+                7,
+                9,
+                11
+              ]
+            },
+            {
+              "label": "black",
+              "note_count": 1,
+              "pitch_classes": [
+                1,
+                3,
+                6,
+                8,
+                10
+              ]
+            },
+            {
+              "label": "black",
+              "note_count": 1,
+              "pitch_classes": [
+                1,
+                3,
+                6,
+                8,
+                10
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "description": "Check the harmonic-double group sequence without resolving the duplicated drill numbering. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. Open practice: quota is absent or ambiguous; no inferred numeric verification gate. Source quota wording and uncertainty remain visible above.",
+      "id": 4,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-20-p03",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-20-p03",
+      "title": "Two white harmonic doubles then one black double",
+      "template": "MIXED_PATTERN",
+      "type": "pitch_naming",
+      "generation": {
+        "mixed_pattern": {
+          "midi_max": 84,
+          "midi_min": 36,
+          "pattern_steps": [
+            {
+              "label": "white",
+              "note_count": 2,
+              "pitch_classes": [
+                0,
+                2,
+                4,
+                5,
+                7,
+                9,
+                11
+              ]
+            },
+            {
+              "label": "white",
+              "note_count": 2,
+              "pitch_classes": [
+                0,
+                2,
+                4,
+                5,
+                7,
+                9,
+                11
+              ]
+            },
+            {
+              "label": "black",
+              "note_count": 2,
+              "pitch_classes": [
+                1,
+                3,
+                6,
+                8,
+                10
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "description": "Check the second harmonic-double sequence and the assignment wording. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. Open practice: quota is absent or ambiguous; no inferred numeric verification gate. Source quota wording and uncertainty remain visible above.",
+      "id": 5,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-20-p04",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-20-p04",
+      "title": "Two white harmonic doubles then two black doubles",
+      "template": "MIXED_PATTERN",
+      "type": "pitch_naming",
+      "generation": {
+        "mixed_pattern": {
+          "midi_max": 84,
+          "midi_min": 36,
+          "pattern_steps": [
+            {
+              "label": "white",
+              "note_count": 2,
+              "pitch_classes": [
+                0,
+                2,
+                4,
+                5,
+                7,
+                9,
+                11
+              ]
+            },
+            {
+              "label": "white",
+              "note_count": 2,
+              "pitch_classes": [
+                0,
+                2,
+                4,
+                5,
+                7,
+                9,
+                11
+              ]
+            },
+            {
+              "label": "black",
+              "note_count": 2,
+              "pitch_classes": [
+                1,
+                3,
+                6,
+                8,
+                10
+              ]
+            },
+            {
+              "label": "black",
+              "note_count": 2,
+              "pitch_classes": [
+                1,
+                3,
+                6,
+                8,
+                10
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "description": "Check the melodic guitar reference sequence and the shared assignment quota wording. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 40–88 models a typical six-string guitar window including low E40 and pitches below A45/D50/G55. This finite upper limit and six-string tuning are app defaults, not a source-prescribed instrument or fret count. A45 is an app realization of the A-string cue. Cue precedes a target group of 2 notes, sequentially; answer in presentation order. Source quota scope is unknown: Two verification rounds of 20 are stated after the harmonic version; whether counted separately for each version is not explicit. Open app policy preserves this source assignment for manual interpretation rather than assigning separate per-mode quotas.",
+      "id": 6,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-20-p05",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-20-p05",
+      "title": "A-string reference then two tones melodically",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            45
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 88,
+          "midi_min": 40,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the harmonic guitar reference sequence and its nearby verification instruction. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 40–88 models a typical six-string guitar window including low E40 and pitches below A45/D50/G55. This finite upper limit and six-string tuning are app defaults, not a source-prescribed instrument or fret count. A45 is an app realization of the A-string cue. Cue precedes a target group of 2 notes, simultaneously; name bottom-up. Source quota scope is unknown: Two verification rounds of 20 are stated after the harmonic version; whether counted separately for each version is not explicit. Open app policy preserves this source assignment for manual interpretation rather than assigning separate per-mode quotas.",
+      "id": 7,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "practice_uid": "master-class-20-p06",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-20-p06",
+      "title": "A-string reference then two tones harmonically",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "cue_midi": [
+            45
+          ],
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 88,
+          "midi_min": 40,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the brief invitation to extend the existing meditation to triples. Experiment with triples using your established meditation technique. Pool and precise sequence are not defined here; audience beyond local solo-guitar placement is unclear. No generated collection or quota is invented. Manual acknowledgement logs review/participation only, not mastery, verified accuracy, or a passed verification round. No numeric readiness threshold, duration, microphone grading or invented pitch pool is imposed.",
+      "id": 8,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-20-p07",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-20-p07",
+      "title": "Experiment with meditation triples",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": null,
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 3,
+          "high": 72,
+          "instructions": "Listen, imagine the tones silently, sing if comfortable, then Check and compare. Take your own time.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Check the combined eight-tone team set and the recommended backtracking when it is difficult. Required partner continuation: combine the two earlier diminished sets, only their eight tones, and backtrack to familiar scales when needed. Role-specific form/simultaneity and completion quota are unknown. All eight means pool union, not a prescribed simultaneous eight-note chord. App reconstructed inherited pool is [0, 2, 3, 5, 6, 8, 9, 11]. Manual acknowledgement logs review/participation only, not mastery, verified accuracy, or a passed verification round. No numeric readiness threshold, duration, microphone grading or invented pitch pool is imposed.",
+      "id": 9,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-20-p08",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-20-p08",
+      "title": "Combine two diminished-seventh tone sets",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": null,
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_naming",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Play the example, then tap its note names: bottom-up for a chord, in played order for a melody. Check your answer before the next example.",
+          "interaction": "pitch_naming",
+          "low": 48,
+          "pool": [
+            0,
+            2,
+            3,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Check the combined eight-tone team set and the recommended backtracking when it is difficult. OPTIONAL app adaptation, excluded from class-completion gating. These five forms are convenient digital realizations, not newly source-prescribed forms; no verification quota is inferred. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 2, 3, 5, 6, 8, 9, 11]. Pool reconstructed by carrying forward the class-19 two-set union via class 20, not a freshly complete inventory in this source passage. Five open naming forms are app choices; no source quota, required ordering or chord-quality bank is inferred.",
+      "id": 10,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-20-p08-optional-single",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-20-p08",
+      "title": "OPTIONAL app naming — Combine two diminished-seventh tone sets — single",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            2,
+            3,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Check the combined eight-tone team set and the recommended backtracking when it is difficult. OPTIONAL app adaptation, excluded from class-completion gating. These five forms are convenient digital realizations, not newly source-prescribed forms; no verification quota is inferred. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 2, 3, 5, 6, 8, 9, 11]. Pool reconstructed by carrying forward the class-19 two-set union via class 20, not a freshly complete inventory in this source passage. Five open naming forms are app choices; no source quota, required ordering or chord-quality bank is inferred.",
+      "id": 11,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-20-p08-optional-melodic-double",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-20-p08",
+      "title": "OPTIONAL app naming — Combine two diminished-seventh tone sets — melodic-double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            3,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the combined eight-tone team set and the recommended backtracking when it is difficult. OPTIONAL app adaptation, excluded from class-completion gating. These five forms are convenient digital realizations, not newly source-prescribed forms; no verification quota is inferred. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 2, 3, 5, 6, 8, 9, 11]. Pool reconstructed by carrying forward the class-19 two-set union via class 20, not a freshly complete inventory in this source passage. Five open naming forms are app choices; no source quota, required ordering or chord-quality bank is inferred.",
+      "id": 12,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-20-p08-optional-melodic-triple",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-20-p08",
+      "title": "OPTIONAL app naming — Combine two diminished-seventh tone sets — melodic-triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            2,
+            3,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the combined eight-tone team set and the recommended backtracking when it is difficult. OPTIONAL app adaptation, excluded from class-completion gating. These five forms are convenient digital realizations, not newly source-prescribed forms; no verification quota is inferred. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 2, 3, 5, 6, 8, 9, 11]. Pool reconstructed by carrying forward the class-19 two-set union via class 20, not a freshly complete inventory in this source passage. Five open naming forms are app choices; no source quota, required ordering or chord-quality bank is inferred.",
+      "id": 13,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-20-p08-optional-harmonic-double",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-20-p08",
+      "title": "OPTIONAL app naming — Combine two diminished-seventh tone sets — harmonic-double",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            3,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Check the combined eight-tone team set and the recommended backtracking when it is difficult. OPTIONAL app adaptation, excluded from class-completion gating. These five forms are convenient digital realizations, not newly source-prescribed forms; no verification quota is inferred. Inherited MC9 app naming-order guidance: right pitches in the wrong harmonic order receive a silent Reorder hint and another bottom-up attempt without replay; preserve mixed-pattern validity. Actual wrong pitches invalidate the current pattern. Sequential answers retain presentation order. Inherited MC18 semitone assistance: unlimited requested up/down comparisons, selected component for multi-note targets, optional unchanged-original replay, MIDI 0–127 boundary without wrapping. Comparisons may leave the pool/range. Conservative app policy: assisted attempts earn no verification credit; retry unassisted while retaining earlier counts. Source does not prescribe this credit/boundary policy; open practice has no verification credit. App playback choice: MIDI 36–84, not a prescribed instrument register or vocal octave. Random distinct absolute notes within multi-note examples allow octave-duplicate pitch classes; span 0–48, ordering and synthesized playback are app choices. App pool [0, 2, 3, 5, 6, 8, 9, 11]. Pool reconstructed by carrying forward the class-19 two-set union via class 20, not a freshly complete inventory in this source passage. Five open naming forms are app choices; no source quota, required ordering or chord-quality bank is inferred.",
+      "id": 14,
+      "implementation_status": "optional_adaptation",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-20-p08-optional-harmonic-triple",
+      "semitone_assistance": true,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-20-p08",
+      "title": "OPTIONAL app naming — Combine two diminished-seventh tone sets — harmonic-triple",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            2,
+            3,
+            5,
+            6,
+            8,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    }
+  ],
+  "listen": [
+    {
+      "description": "Listen to the source lesson.",
+      "id": 0,
+      "link": "https://youtu.be/ROkVjvrjiFc",
+      "maxHits": 1,
+      "practice_uid": "master-class-20-player",
+      "title": "Listen to masterclass",
+      "template": "PLAYER"
+    }
+  ],
+  "comments": [
+    {
+      "description": "Source coverage and unresolved details.",
+      "id": 1,
+      "maxHits": 1,
+      "practice_uid": "master-class-20-comments",
+      "text": "8 source activities. Exact explicit keyboard step lists preserve all four sequences. Three rounds of ten are stated after p02: p02 uses that quota; p01 remains open because wider scope is ambiguous. Harmonic quotas are not supplied. Guitar melodic/harmonic doubles retain the stated shared two-rounds-of-twenty assignment in Info/instructions, but remain open because separate-mode scope is unknown. Meditation triples and combined-eight team work retain required manual guidance. Five combined-eight naming forms are OPTIONAL, open app realizations, not prescribed forms or a completion gate. Source status: text_supported_audio_unverified. MIDI spelling uses pitch classes: h/B means B-natural (11), b/B-flat means 10; enharmonic names are not extra tones. Keyboard assessment, finite playback registers, ordering, assistance credit and sampling policies are explicit app adaptations; no physical-instrument or vocal-accuracy grading is claimed. Optional practice never gates class completion.",
+      "title": "Coverage, source status and app adaptations",
+      "template": "COMMENTS"
+    }
+  ],
+  "settings": [],
+  "source_notes": "res://curriculum/notes/class-20.json"
+}

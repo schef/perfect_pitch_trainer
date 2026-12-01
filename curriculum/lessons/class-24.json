@@ -1,0 +1,613 @@
+{
+  "description": "Phase 3 polishing and optional advanced challenges; universal timbre work and final aural-recall verification assignment.",
+  "id": 24,
+  "title": "Masterclass 24",
+  "schema_version": 1,
+  "entries": [
+    {
+      "section": "listen",
+      "id": 0
+    },
+    {
+      "section": "comments",
+      "id": 1
+    },
+    {
+      "section": "practices",
+      "id": 2
+    },
+    {
+      "section": "practices",
+      "id": 3
+    },
+    {
+      "section": "practices",
+      "id": 4
+    },
+    {
+      "section": "practices",
+      "id": 5
+    },
+    {
+      "section": "practices",
+      "id": 6
+    },
+    {
+      "section": "practices",
+      "id": 7
+    },
+    {
+      "section": "practices",
+      "id": 8
+    },
+    {
+      "section": "practices",
+      "id": 9
+    },
+    {
+      "section": "practices",
+      "id": 10
+    },
+    {
+      "section": "practices",
+      "id": 11
+    },
+    {
+      "section": "practices",
+      "id": 12
+    },
+    {
+      "section": "practices",
+      "id": 13
+    }
+  ],
+  "practices": [
+    {
+      "description": "Write all twelve tone names on cards and draw one from a hat/box, or point to a piano key without playing it. Sing the selected pitch before playing it; play to check. For an error, compare the sung pitch with the intended pitch live, then gently think of each color inwardly. Do not strain to imagine vivid colors.",
+      "excluded_from_mastery": false,
+      "id": 2,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": false,
+      "practice_uid": "master-class-24-p01",
+      "semitone_assistance": false,
+      "session": {
+        "assessment": "self_report",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-24-p01",
+      "title": "Solo aural recall with a selected target",
+      "template": "MEDITATION",
+      "type": "meditation",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "recall",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Optionally expand to higher and lower octaves. Optionally try four- and five-note chords. Choose according to your instrument and interests. Optional only: choose register expansion and four-/five-note chord work on your own instrument. The current formula engine supports at most four notes; no executable five-note bank, compulsory full range or fabricated chord bank is supplied.",
+      "excluded_from_mastery": true,
+      "id": 3,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "optional": true,
+      "practice_uid": "master-class-24-p02",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-24-p02",
+      "title": "Optional register and chord-size expansion",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": null,
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_extraction",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 4,
+          "high": 84,
+          "instructions": "Play the sound. Sing its tones bottom-up, then Check to hear them separately. Judge your own attempt; no microphone is used.",
+          "interaction": "pitch_extraction",
+          "low": 36,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Use a whole C-major scale with one tone omitted. Find its root and mentally climb the scale to find the absent tone. Whole-tone scales are another option. Work live rather than attempting to decode the recorded example.",
+      "excluded_from_mastery": true,
+      "id": 4,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-24-p03",
+      "semitone_assistance": false,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-24-p03",
+      "title": "Missing tone in a scale",
+      "template": "MISSING_TONE",
+      "type": "pitch_naming",
+      "generation": {
+        "missing_tone": {
+          "mode": "major_scale",
+          "root_midi": 60
+        }
+      }
+    },
+    {
+      "description": "Present chromatic tones as one cluster with one tone left out. Listen for the bottom and top tones, then climb chromatically inward to locate the omission. Take time to listen rather than expecting a quick answer.",
+      "excluded_from_mastery": true,
+      "id": 5,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-24-p04",
+      "semitone_assistance": false,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-24-p04",
+      "title": "Missing tone in a chromatic cluster",
+      "template": "MISSING_TONE",
+      "type": "pitch_naming",
+      "generation": {
+        "missing_tone": {
+          "cluster_high": 72,
+          "cluster_low": 60,
+          "mode": "chromatic_cluster"
+        }
+      }
+    },
+    {
+      "description": "Tune the A string by finding where A is. After settling on A, check with a tuning fork or tuner. Use an actual guitar: tune the A string from remembered pitch, settle on your choice, then check with a tuning fork or tuner. The app does not tune, measure cents or grade this action.",
+      "excluded_from_mastery": false,
+      "id": 6,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "optional": false,
+      "practice_uid": "master-class-24-p05",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-24-p05",
+      "title": "Tune the guitar A string from pitch feeling",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": null,
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_adjustment",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Tune the phone's simulated A string by ear. Listen and adjust without hearing a reference first; Check then compares it with A. This trains tuning judgment, not physical guitar technique.",
+          "interaction": "pitch_adjustment",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "target_midi": 45
+        }
+      }
+    },
+    {
+      "description": "Use a guitar and do the same A-string tuning drill to work with a new timbre. As a non-guitarist, use an actual unfamiliar guitar for the same A-string tuning-before-checking exercise; obtain appropriate help handling it. The app supplies no fake tuning or cents measurement.",
+      "excluded_from_mastery": false,
+      "id": 7,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "optional": false,
+      "practice_uid": "master-class-24-p06",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-24-p06",
+      "title": "Unfamiliar-guitar A-string tuning",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": null,
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_adjustment",
+      "generation": {
+        "phone": {
+          "choose_timbre": true,
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Tune the phone's simulated A string by ear. Listen and adjust without hearing a reference first; Check then compares it with A. This trains tuning judgment, not physical guitar technique.",
+          "interaction": "pitch_adjustment",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "target_midi": 45
+        }
+      }
+    },
+    {
+      "description": "Sing tones and listen to whether they are sharp or flat. Sing and personally judge whether your voice is sharp or flat. Target selection and external checking are unspecified here. No microphone assessment or numeric tolerance is supplied.",
+      "excluded_from_mastery": false,
+      "id": 8,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "optional": false,
+      "practice_uid": "master-class-24-p07",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-24-p07",
+      "title": "Judge sung pitches for sharpness or flatness",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": null,
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "listening_judgment",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Listen to a reference followed by a simulated sung tone. Judge whether the second tone is flat, in tune, or sharp. This is listening practice, not microphone grading.",
+          "interaction": "listening_judgment",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "target_midi": 69
+        }
+      }
+    },
+    {
+      "description": "Change the synthesizer sound to a very different feeling and rework the tones. Manually change to a substantially different sound using the app’s existing instrument settings or your synthesizer settings, then rework familiar tone exercises. The app does not switch timbre automatically or certify universal recognition. Initial difficulty with an unfamiliar timbre is not failure.",
+      "excluded_from_mastery": false,
+      "id": 9,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "optional": false,
+      "practice_uid": "master-class-24-p08",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-24-p08",
+      "title": "Change synthesizer timbre and rework tones",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": null,
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "choose_timbre": true,
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Choose another installed instrument sound. Listen and imagine its tones, then Check separately. The phone substitutes available sampled sounds; it does not claim to reproduce a plucked piano string.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "The instructor suggests plucking piano strings as another timbre. Optional source example only, NOT executable instrument-care instructions. DO NOT access piano strings or modify an instrument based on app instructions. The source gives no safe access or care procedure. Consult a qualified piano technician for a safe alternative; use a suitable existing instrument/synthesizer sound instead.",
+      "excluded_from_mastery": true,
+      "id": 10,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "optional": true,
+      "practice_uid": "master-class-24-p09",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-24-p09",
+      "title": "Plucked piano-string timbre example",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": null,
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "choose_timbre": true,
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Choose another installed instrument sound. Listen and imagine its tones, then Check separately. The phone substitutes available sampled sounds; it does not claim to reproduce a plucked piano string.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Continue imagining tones through the existing ear-training meditation. Read a musical score very slowly in the mind and feel each pitch inwardly. Continue the earlier gentle tone-imagination meditation. If you already read music, use an available score and imagine each pitch very slowly. No referenced handbook score, ear teaser, duration or notation is reconstructed here.",
+      "excluded_from_mastery": false,
+      "id": 11,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "optional": false,
+      "practice_uid": "master-class-24-p10",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-24-p10",
+      "title": "Continue meditation and slowly imagine a score",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": null,
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 4,
+          "high": 72,
+          "instructions": "Read the generated note sequence silently and imagine each pitch. When ready, Check plays the sequence. Advance at your own pace; this is phone notation practice, not the original score.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "stimulus": "note_sequence"
+        }
+      }
+    },
+    {
+      "description": "From time to time, sing ONE tone from memory, then check with a sounding reference before reporting correct/incorrect. Final verification requires TWENTY CORRECT IN A ROW, not ten, nor twenty eventually. Progress persists across days. Log one attempt and close; return at leisure, without an arbitrary minimum interval.",
+      "excluded_from_mastery": false,
+      "id": 12,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "optional": false,
+      "practice_uid": "master-class-24-p11",
+      "semitone_assistance": false,
+      "session": {
+        "assessment": "self_report",
+        "kind": "spaced_recall",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-24-p11",
+      "title": "Final spaced single-tone recall verification",
+      "template": "SPACED_RECALL",
+      "type": "meditation",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "recall",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Optional whole-tone version: identify the omitted note from a simultaneous generated scale. Excluded from mastery; no quota.",
+      "excluded_from_mastery": true,
+      "id": 13,
+      "implementation_status": "implemented",
+      "maxHits": 0,
+      "optional": true,
+      "practice_uid": "master-class-24-p03--whole_tone",
+      "semitone_assistance": false,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-24-p03",
+      "title": "Optional — missing tone in a whole-tone scale",
+      "template": "MISSING_TONE",
+      "type": "pitch_naming",
+      "generation": {
+        "missing_tone": {
+          "mode": "whole_tone",
+          "root_midi": 60
+        }
+      }
+    }
+  ],
+  "listen": [
+    {
+      "description": "Original source recording.",
+      "id": 0,
+      "link": "https://www.youtube.com/watch?v=YaPVo0VHGs8",
+      "maxHits": 1,
+      "practice_uid": "master-class-24--player",
+      "title": "Listen to masterclass",
+      "template": "PLAYER"
+    }
+  ],
+  "comments": [
+    {
+      "description": "Source and adaptation notes.",
+      "id": 1,
+      "maxHits": 1,
+      "practice_uid": "master-class-24--comments",
+      "text": "Source review: text_supported_audio_unverified. Source instructions and app adaptations are separated in Practice info / source. Optional practices are excluded from mastery. Manual logs do not establish correctness. See docs/CLASSES_22_24.md.",
+      "title": "Comments",
+      "template": "COMMENTS"
+    }
+  ],
+  "settings": [],
+  "source_notes": "res://curriculum/notes/class-24.json"
+}

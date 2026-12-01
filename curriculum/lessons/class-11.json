@@ -1,0 +1,1204 @@
+{
+  "description": "Phase 1: keyboard doubles/triples across hands and spacing; guitar single-A cue and C#/D# major chords; full-scale meditation/team work, harmonic double verification, and optional speed practice.",
+  "id": 11,
+  "title": "Masterclass 11",
+  "schema_version": 1,
+  "entries": [
+    {
+      "section": "listen",
+      "id": 0
+    },
+    {
+      "section": "comments",
+      "id": 1
+    },
+    {
+      "section": "practices",
+      "id": 2
+    },
+    {
+      "section": "practices",
+      "id": 3
+    },
+    {
+      "section": "practices",
+      "id": 4
+    },
+    {
+      "section": "practices",
+      "id": 5
+    },
+    {
+      "section": "practices",
+      "id": 6
+    },
+    {
+      "section": "practices",
+      "id": 7
+    },
+    {
+      "section": "practices",
+      "id": 8
+    },
+    {
+      "section": "practices",
+      "id": 9
+    },
+    {
+      "section": "practices",
+      "id": 10
+    },
+    {
+      "section": "practices",
+      "id": 11
+    },
+    {
+      "section": "practices",
+      "id": 12
+    },
+    {
+      "section": "practices",
+      "id": 13
+    },
+    {
+      "section": "practices",
+      "id": 14
+    },
+    {
+      "section": "practices",
+      "id": 15
+    },
+    {
+      "section": "practices",
+      "id": 16
+    },
+    {
+      "section": "practices",
+      "id": 17
+    },
+    {
+      "section": "practices",
+      "id": 18
+    },
+    {
+      "section": "practices",
+      "id": 19
+    },
+    {
+      "section": "practices",
+      "id": 20
+    },
+    {
+      "section": "practices",
+      "id": 21
+    },
+    {
+      "section": "practices",
+      "id": 22
+    },
+    {
+      "section": "practices",
+      "id": 23
+    },
+    {
+      "section": "practices",
+      "id": 24
+    },
+    {
+      "section": "practices",
+      "id": 25
+    },
+    {
+      "section": "practices",
+      "id": 26
+    },
+    {
+      "section": "practices",
+      "id": 27
+    }
+  ],
+  "practices": [
+    {
+      "description": "Identify white-key pitch combinations. Play and name tones using the assigned hand/spacing arrangement. Listen and name, not sing. Complete 1 separately tracked round(s) of twenty consecutive correct examples; an error resets the current round. Name bottom-up; correct pitch classes in the wrong order may be reordered after a hint. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-assigned register or octave-specific vocal requirement. App adaptation: synthesized playback and keyboard note-name entry replace instrument/partner actions; naming is listening and naming, not singing. App adaptation: distinct selects different absolute MIDI notes, allows octave duplicates of pitch classes, and excludes exact repeated notes within an example. Source repeat-note policy and randomization distribution are unspecified. App adaptation: physical one-/two-hand placement, fingering, hand reach and guitar technique are not assessed or simulated. A numeric span does not guarantee an individual can physically play an example; use a comfortable reach on the real instrument. App adaptation: span 0–48 includes close and wide white doubles, as the source explicitly allows closer spacing; there is no mandatory wide cutoff. App adaptation: sequential examples are answered in played order; unspecified melodic ordering is sampled randomly. Simultaneous harmonic examples are named bottom-up. App adaptation: allow a right-pitch-classes/wrong-order hint and reordering before marking an error; harmonic naming still requires bottom-up order (master-class-09 segments 3–8).",
+      "id": 2,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-11-p01",
+      "title": "Wide white harmonic doubles",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Identify white-key pitch combinations. Play and name tones using the assigned hand/spacing arrangement. Listen and name, not sing. Complete 1 separately tracked round(s) of twenty consecutive correct examples; an error resets the current round. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-assigned register or octave-specific vocal requirement. App adaptation: synthesized playback and keyboard note-name entry replace instrument/partner actions; naming is listening and naming, not singing. App adaptation: distinct selects different absolute MIDI notes, allows octave duplicates of pitch classes, and excludes exact repeated notes within an example. Source repeat-note policy and randomization distribution are unspecified. App adaptation: physical one-/two-hand placement, fingering, hand reach and guitar technique are not assessed or simulated. A numeric span does not guarantee an individual can physically play an example; use a comfortable reach on the real instrument. App adaptation: span 0–48 includes close and wide white doubles, as the source explicitly allows closer spacing; there is no mandatory wide cutoff. App adaptation: sequential examples are answered in played order; unspecified melodic ordering is sampled randomly. Simultaneous harmonic examples are named bottom-up.",
+      "id": 3,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-11-p02",
+      "title": "Wide white ascending melodic doubles",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Identify white-key pitch combinations. Play and name tones using the assigned hand/spacing arrangement. Listen and name, not sing. Complete 1 separately tracked round(s) of twenty consecutive correct examples; an error resets the current round. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-assigned register or octave-specific vocal requirement. App adaptation: synthesized playback and keyboard note-name entry replace instrument/partner actions; naming is listening and naming, not singing. App adaptation: distinct selects different absolute MIDI notes, allows octave duplicates of pitch classes, and excludes exact repeated notes within an example. Source repeat-note policy and randomization distribution are unspecified. App adaptation: physical one-/two-hand placement, fingering, hand reach and guitar technique are not assessed or simulated. A numeric span does not guarantee an individual can physically play an example; use a comfortable reach on the real instrument. App adaptation: span 0–48 includes close and wide white doubles, as the source explicitly allows closer spacing; there is no mandatory wide cutoff. App adaptation: sequential examples are answered in played order; unspecified melodic ordering is sampled randomly. Simultaneous harmonic examples are named bottom-up.",
+      "id": 4,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-11-p03",
+      "title": "Wide white descending melodic doubles",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "descending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Identify white-key pitch combinations. Play and name tones using the assigned hand/spacing arrangement. Listen and name, not sing. Complete 1 separately tracked round(s) of twenty consecutive correct examples; an error resets the current round. Name bottom-up; correct pitch classes in the wrong order may be reordered after a hint. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-assigned register or octave-specific vocal requirement. App adaptation: synthesized playback and keyboard note-name entry replace instrument/partner actions; naming is listening and naming, not singing. App adaptation: distinct selects different absolute MIDI notes, allows octave duplicates of pitch classes, and excludes exact repeated notes within an example. Source repeat-note policy and randomization distribution are unspecified. App adaptation: physical one-/two-hand placement, fingering, hand reach and guitar technique are not assessed or simulated. A numeric span does not guarantee an individual can physically play an example; use a comfortable reach on the real instrument. App adaptation: the one-hand maximum span of 12 semitones approximates physical reach; the source does not state an exact numerical hand limit, and comfortable reach varies by person and fingering. App adaptation: sequential examples are answered in played order; unspecified melodic ordering is sampled randomly. Simultaneous harmonic examples are named bottom-up. App adaptation: allow a right-pitch-classes/wrong-order hint and reordering before marking an error; harmonic naming still requires bottom-up order (master-class-09 segments 3–8).",
+      "id": 5,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-11-p04",
+      "title": "One-hand white harmonic triples",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 12,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Identify white-key pitch combinations. Play and name tones using the assigned hand/spacing arrangement. Listen and name, not sing. Complete 1 separately tracked round(s) of twenty consecutive correct examples; an error resets the current round. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-assigned register or octave-specific vocal requirement. App adaptation: synthesized playback and keyboard note-name entry replace instrument/partner actions; naming is listening and naming, not singing. App adaptation: distinct selects different absolute MIDI notes, allows octave duplicates of pitch classes, and excludes exact repeated notes within an example. Source repeat-note policy and randomization distribution are unspecified. App adaptation: physical one-/two-hand placement, fingering, hand reach and guitar technique are not assessed or simulated. A numeric span does not guarantee an individual can physically play an example; use a comfortable reach on the real instrument. App adaptation: the one-hand maximum span of 12 semitones approximates physical reach; the source does not state an exact numerical hand limit, and comfortable reach varies by person and fingering. App adaptation: sequential examples are answered in played order; unspecified melodic ordering is sampled randomly. Simultaneous harmonic examples are named bottom-up.",
+      "id": 6,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-11-p05",
+      "title": "One-hand white melodic triples",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 12,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Identify white-key pitch combinations. Play and name tones using the assigned hand/spacing arrangement. Listen and name, not sing. Complete 1 separately tracked round(s) of twenty consecutive correct examples; an error resets the current round. Name bottom-up; correct pitch classes in the wrong order may be reordered after a hint. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-assigned register or octave-specific vocal requirement. App adaptation: synthesized playback and keyboard note-name entry replace instrument/partner actions; naming is listening and naming, not singing. App adaptation: distinct selects different absolute MIDI notes, allows octave duplicates of pitch classes, and excludes exact repeated notes within an example. Source repeat-note policy and randomization distribution are unspecified. App adaptation: physical one-/two-hand placement, fingering, hand reach and guitar technique are not assessed or simulated. A numeric span does not guarantee an individual can physically play an example; use a comfortable reach on the real instrument. App adaptation: two-hand triples use broad span 0–48; hand allocation and a mandatory wide cutoff are not specified, so no minimum is invented. App adaptation: sequential examples are answered in played order; unspecified melodic ordering is sampled randomly. Simultaneous harmonic examples are named bottom-up. App adaptation: allow a right-pitch-classes/wrong-order hint and reordering before marking an error; harmonic naming still requires bottom-up order (master-class-09 segments 3–8).",
+      "id": 7,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-11-p06",
+      "title": "Two-hand white harmonic triples",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Identify white-key pitch combinations. Play and name tones using the assigned hand/spacing arrangement. Listen and name, not sing. Complete 1 separately tracked round(s) of twenty consecutive correct examples; an error resets the current round. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-assigned register or octave-specific vocal requirement. App adaptation: synthesized playback and keyboard note-name entry replace instrument/partner actions; naming is listening and naming, not singing. App adaptation: distinct selects different absolute MIDI notes, allows octave duplicates of pitch classes, and excludes exact repeated notes within an example. Source repeat-note policy and randomization distribution are unspecified. App adaptation: physical one-/two-hand placement, fingering, hand reach and guitar technique are not assessed or simulated. A numeric span does not guarantee an individual can physically play an example; use a comfortable reach on the real instrument. App adaptation: two-hand triples use broad span 0–48; hand allocation and a mandatory wide cutoff are not specified, so no minimum is invented. App adaptation: sequential examples are answered in played order; unspecified melodic ordering is sampled randomly. Simultaneous harmonic examples are named bottom-up.",
+      "id": 8,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-11-p07",
+      "title": "Two-hand white melodic triples",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Identify chromatic targets with a changed reference cue. Play the cue, then a random target and identify it; repeat the same earlier drill. Listen and name, not sing. Complete 2 separately tracked round(s) of twenty consecutive correct examples; an error resets the current round. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-assigned register or octave-specific vocal requirement. App adaptation: synthesized playback and keyboard note-name entry replace instrument/partner actions; naming is listening and naming, not singing. App adaptation: distinct selects different absolute MIDI notes, allows octave duplicates of pitch classes, and excludes exact repeated notes within an example. Source repeat-note policy and randomization distribution are unspecified. App adaptation: physical one-/two-hand placement, fingering, hand reach and guitar technique are not assessed or simulated. A numeric span does not guarantee an individual can physically play an example; use a comfortable reach on the real instrument. App adaptation: repeat the synthesized cue before every random chromatic target. Two verification rounds are inherited from the preceding assignment, not explicitly restated in this lesson; each round has its own twenty-correct streak. App adaptation: cue MIDI 45 is a synthesized single A string reference, not a real guitar-string recording or physical string-recognition assessment; the fixed octave is an app choice. App adaptation: sequential examples are answered in played order; unspecified melodic ordering is sampled randomly. Simultaneous harmonic examples are named bottom-up.",
+      "id": 9,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 2,
+        "target": 20
+      },
+      "source_practice_id": "master-class-11-p08",
+      "title": "Single a string then any tone",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            45
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Identify chromatic targets with a changed reference cue. Play the cue, then a random target and identify it; repeat the same earlier drill. Listen and name, not sing. Complete 2 separately tracked round(s) of twenty consecutive correct examples; an error resets the current round. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-assigned register or octave-specific vocal requirement. App adaptation: synthesized playback and keyboard note-name entry replace instrument/partner actions; naming is listening and naming, not singing. App adaptation: distinct selects different absolute MIDI notes, allows octave duplicates of pitch classes, and excludes exact repeated notes within an example. Source repeat-note policy and randomization distribution are unspecified. App adaptation: physical one-/two-hand placement, fingering, hand reach and guitar technique are not assessed or simulated. A numeric span does not guarantee an individual can physically play an example; use a comfortable reach on the real instrument. App adaptation: repeat the synthesized cue before every random chromatic target. Two verification rounds are inherited from the preceding assignment, not explicitly restated in this lesson; each round has its own twenty-correct streak. App adaptation: C#-major chord cue MIDI [61, 65, 68] is a close-position synthesized major triad, not a source-prescribed guitar voicing. Enharmonic app note names represent the same pitches, not a copied legacy minor chord. App adaptation: sequential examples are answered in played order; unspecified melodic ordering is sampled randomly. Simultaneous harmonic examples are named bottom-up.",
+      "id": 10,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 2,
+        "target": 20
+      },
+      "source_practice_id": "master-class-11-p09",
+      "title": "C#-major chord then any tone",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            61,
+            65,
+            68
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Identify chromatic targets with a changed reference cue. Play the cue, then a random target and identify it; repeat the same earlier drill. Listen and name, not sing. Complete 2 separately tracked round(s) of twenty consecutive correct examples; an error resets the current round. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-assigned register or octave-specific vocal requirement. App adaptation: synthesized playback and keyboard note-name entry replace instrument/partner actions; naming is listening and naming, not singing. App adaptation: distinct selects different absolute MIDI notes, allows octave duplicates of pitch classes, and excludes exact repeated notes within an example. Source repeat-note policy and randomization distribution are unspecified. App adaptation: physical one-/two-hand placement, fingering, hand reach and guitar technique are not assessed or simulated. A numeric span does not guarantee an individual can physically play an example; use a comfortable reach on the real instrument. App adaptation: repeat the synthesized cue before every random chromatic target. Two verification rounds are inherited from the preceding assignment, not explicitly restated in this lesson; each round has its own twenty-correct streak. App adaptation: D#-major chord cue MIDI [63, 67, 70] is a close-position synthesized major triad, not a source-prescribed guitar voicing. Enharmonic app note names represent the same pitches, not a copied legacy minor chord. App adaptation: sequential examples are answered in played order; unspecified melodic ordering is sampled randomly. Simultaneous harmonic examples are named bottom-up.",
+      "id": 11,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 2,
+        "target": 20
+      },
+      "source_practice_id": "master-class-11-p10",
+      "title": "D#-major chord then any tone",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "cue_midi": [
+            63,
+            67,
+            70
+          ],
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Aural recall and conscious singing. Choose a tone, imagine its sound first, sing it, then check it on the instrument. Imagine before sounding, sing, check and self-report; no automatic singing verification. Complete 1 separately tracked round(s) of twenty consecutive correct examples; an error resets the current round. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-assigned register or octave-specific vocal requirement. App adaptation: synthesized playback and keyboard note-name entry replace instrument/partner actions; naming is listening and naming, not singing. App adaptation: distinct selects different absolute MIDI notes, allows octave duplicates of pitch classes, and excludes exact repeated notes within an example. Source repeat-note policy and randomization distribution are unspecified. App adaptation: physical one-/two-hand placement, fingering, hand reach and guitar technique are not assessed or simulated. A numeric span does not guarantee an individual can physically play an example; use a comfortable reach on the real instrument. App adaptation: show a named target silently; imagine first, sing, then play the reference and self-report accuracy. No microphone verification, numeric singing tolerance or octave-specific vocal pass threshold is implemented.",
+      "id": 12,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "session": {
+        "assessment": "self_report",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-11-p11",
+      "title": "Ear-training meditation — non-guitar meditation participants",
+      "template": "MEDITATION",
+      "type": "meditation",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "recall",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Aural recall and conscious singing. Choose a tone, imagine its sound first, sing it, then check it on the instrument. Imagine before sounding, sing, check and self-report; no automatic singing verification. Complete 1 separately tracked round(s) of twenty consecutive correct examples; an error resets the current round. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-assigned register or octave-specific vocal requirement. App adaptation: synthesized playback and keyboard note-name entry replace instrument/partner actions; naming is listening and naming, not singing. App adaptation: distinct selects different absolute MIDI notes, allows octave duplicates of pitch classes, and excludes exact repeated notes within an example. Source repeat-note policy and randomization distribution are unspecified. App adaptation: physical one-/two-hand placement, fingering, hand reach and guitar technique are not assessed or simulated. A numeric span does not guarantee an individual can physically play an example; use a comfortable reach on the real instrument. App adaptation: show a named target silently; imagine first, sing, then play the reference and self-report accuracy. No microphone verification, numeric singing tolerance or octave-specific vocal pass threshold is implemented.",
+      "id": 13,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "session": {
+        "assessment": "self_report",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-11-p12",
+      "title": "Ear-training meditation — guitar meditation participants",
+      "template": "MEDITATION",
+      "type": "meditation",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            9,
+            11,
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          "presentation": "simultaneous",
+          "response": "recall",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection. Listen and name, not sing. Complete 1 separately tracked round(s) of twenty consecutive correct examples; an error resets the current round. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-assigned register or octave-specific vocal requirement. App adaptation: synthesized playback and keyboard note-name entry replace instrument/partner actions; naming is listening and naming, not singing. App adaptation: distinct selects different absolute MIDI notes, allows octave duplicates of pitch classes, and excludes exact repeated notes within an example. Source repeat-note policy and randomization distribution are unspecified. App adaptation: physical one-/two-hand placement, fingering, hand reach and guitar technique are not assessed or simulated. A numeric span does not guarantee an individual can physically play an example; use a comfortable reach on the real instrument. App adaptation: sequential examples are answered in played order; unspecified melodic ordering is sampled randomly. Simultaneous harmonic examples are named bottom-up.",
+      "id": 14,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-11-p13",
+      "title": "Melodic singles — team players — C-based collection",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection. Listen and name, not sing. Complete 1 separately tracked round(s) of twenty consecutive correct examples; an error resets the current round. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-assigned register or octave-specific vocal requirement. App adaptation: synthesized playback and keyboard note-name entry replace instrument/partner actions; naming is listening and naming, not singing. App adaptation: distinct selects different absolute MIDI notes, allows octave duplicates of pitch classes, and excludes exact repeated notes within an example. Source repeat-note policy and randomization distribution are unspecified. App adaptation: physical one-/two-hand placement, fingering, hand reach and guitar technique are not assessed or simulated. A numeric span does not guarantee an individual can physically play an example; use a comfortable reach on the real instrument. App adaptation: sequential examples are answered in played order; unspecified melodic ordering is sampled randomly. Simultaneous harmonic examples are named bottom-up.",
+      "id": 15,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-11-p14",
+      "title": "Melodic doubles — team players — C-based collection",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection. Listen and name, not sing. Complete 2 separately tracked round(s) of twenty consecutive correct examples; an error resets the current round. Name bottom-up; correct pitch classes in the wrong order may be reordered after a hint. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-assigned register or octave-specific vocal requirement. App adaptation: synthesized playback and keyboard note-name entry replace instrument/partner actions; naming is listening and naming, not singing. App adaptation: distinct selects different absolute MIDI notes, allows octave duplicates of pitch classes, and excludes exact repeated notes within an example. Source repeat-note policy and randomization distribution are unspecified. App adaptation: physical one-/two-hand placement, fingering, hand reach and guitar technique are not assessed or simulated. A numeric span does not guarantee an individual can physically play an example; use a comfortable reach on the real instrument. App adaptation: sequential examples are answered in played order; unspecified melodic ordering is sampled randomly. Simultaneous harmonic examples are named bottom-up. App adaptation: allow a right-pitch-classes/wrong-order hint and reordering before marking an error; harmonic naming still requires bottom-up order (master-class-09 segments 3–8).",
+      "id": 16,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 2,
+        "target": 20
+      },
+      "source_practice_id": "master-class-11-p15",
+      "title": "Harmonic doubles — team players — C-based collection",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection. Listen and name, not sing. Complete 1 separately tracked round(s) of twenty consecutive correct examples; an error resets the current round. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-assigned register or octave-specific vocal requirement. App adaptation: synthesized playback and keyboard note-name entry replace instrument/partner actions; naming is listening and naming, not singing. App adaptation: distinct selects different absolute MIDI notes, allows octave duplicates of pitch classes, and excludes exact repeated notes within an example. Source repeat-note policy and randomization distribution are unspecified. App adaptation: physical one-/two-hand placement, fingering, hand reach and guitar technique are not assessed or simulated. A numeric span does not guarantee an individual can physically play an example; use a comfortable reach on the real instrument. App adaptation: sequential examples are answered in played order; unspecified melodic ordering is sampled randomly. Simultaneous harmonic examples are named bottom-up.",
+      "id": 17,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-11-p16",
+      "title": "Melodic triples — team players — C-based collection",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection. Listen and name, not sing. Complete 2 separately tracked round(s) of twenty consecutive correct examples; an error resets the current round. Name bottom-up; correct pitch classes in the wrong order may be reordered after a hint. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-assigned register or octave-specific vocal requirement. App adaptation: synthesized playback and keyboard note-name entry replace instrument/partner actions; naming is listening and naming, not singing. App adaptation: distinct selects different absolute MIDI notes, allows octave duplicates of pitch classes, and excludes exact repeated notes within an example. Source repeat-note policy and randomization distribution are unspecified. App adaptation: physical one-/two-hand placement, fingering, hand reach and guitar technique are not assessed or simulated. A numeric span does not guarantee an individual can physically play an example; use a comfortable reach on the real instrument. App adaptation: sequential examples are answered in played order; unspecified melodic ordering is sampled randomly. Simultaneous harmonic examples are named bottom-up. App adaptation: allow a right-pitch-classes/wrong-order hint and reordering before marking an error; harmonic naming still requires bottom-up order (master-class-09 segments 3–8).",
+      "id": 18,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 2,
+        "target": 20
+      },
+      "source_practice_id": "master-class-11-p17",
+      "title": "Harmonic triples — team players — C-based collection",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection. Listen and name, not sing. Complete 1 separately tracked round(s) of twenty consecutive correct examples; an error resets the current round. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-assigned register or octave-specific vocal requirement. App adaptation: synthesized playback and keyboard note-name entry replace instrument/partner actions; naming is listening and naming, not singing. App adaptation: distinct selects different absolute MIDI notes, allows octave duplicates of pitch classes, and excludes exact repeated notes within an example. Source repeat-note policy and randomization distribution are unspecified. App adaptation: physical one-/two-hand placement, fingering, hand reach and guitar technique are not assessed or simulated. A numeric span does not guarantee an individual can physically play an example; use a comfortable reach on the real instrument. App adaptation: sequential examples are answered in played order; unspecified melodic ordering is sampled randomly. Simultaneous harmonic examples are named bottom-up.",
+      "id": 19,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-11-p18",
+      "title": "Melodic singles — team guitarists — A-based collection",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 1,
+          "pitch_classes": [
+            9,
+            11,
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "single"
+        }
+      }
+    },
+    {
+      "description": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection. Listen and name, not sing. Complete 1 separately tracked round(s) of twenty consecutive correct examples; an error resets the current round. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-assigned register or octave-specific vocal requirement. App adaptation: synthesized playback and keyboard note-name entry replace instrument/partner actions; naming is listening and naming, not singing. App adaptation: distinct selects different absolute MIDI notes, allows octave duplicates of pitch classes, and excludes exact repeated notes within an example. Source repeat-note policy and randomization distribution are unspecified. App adaptation: physical one-/two-hand placement, fingering, hand reach and guitar technique are not assessed or simulated. A numeric span does not guarantee an individual can physically play an example; use a comfortable reach on the real instrument. App adaptation: sequential examples are answered in played order; unspecified melodic ordering is sampled randomly. Simultaneous harmonic examples are named bottom-up.",
+      "id": 20,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-11-p19",
+      "title": "Melodic doubles — team guitarists — A-based collection",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            9,
+            11,
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection. Listen and name, not sing. Complete 2 separately tracked round(s) of twenty consecutive correct examples; an error resets the current round. Name bottom-up; correct pitch classes in the wrong order may be reordered after a hint. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-assigned register or octave-specific vocal requirement. App adaptation: synthesized playback and keyboard note-name entry replace instrument/partner actions; naming is listening and naming, not singing. App adaptation: distinct selects different absolute MIDI notes, allows octave duplicates of pitch classes, and excludes exact repeated notes within an example. Source repeat-note policy and randomization distribution are unspecified. App adaptation: physical one-/two-hand placement, fingering, hand reach and guitar technique are not assessed or simulated. A numeric span does not guarantee an individual can physically play an example; use a comfortable reach on the real instrument. App adaptation: sequential examples are answered in played order; unspecified melodic ordering is sampled randomly. Simultaneous harmonic examples are named bottom-up. App adaptation: allow a right-pitch-classes/wrong-order hint and reordering before marking an error; harmonic naming still requires bottom-up order (master-class-09 segments 3–8).",
+      "id": 21,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 2,
+        "target": 20
+      },
+      "source_practice_id": "master-class-11-p20",
+      "title": "Harmonic doubles — team guitarists — A-based collection",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            9,
+            11,
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection. Listen and name, not sing. Complete 1 separately tracked round(s) of twenty consecutive correct examples; an error resets the current round. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-assigned register or octave-specific vocal requirement. App adaptation: synthesized playback and keyboard note-name entry replace instrument/partner actions; naming is listening and naming, not singing. App adaptation: distinct selects different absolute MIDI notes, allows octave duplicates of pitch classes, and excludes exact repeated notes within an example. Source repeat-note policy and randomization distribution are unspecified. App adaptation: physical one-/two-hand placement, fingering, hand reach and guitar technique are not assessed or simulated. A numeric span does not guarantee an individual can physically play an example; use a comfortable reach on the real instrument. App adaptation: sequential examples are answered in played order; unspecified melodic ordering is sampled randomly. Simultaneous harmonic examples are named bottom-up.",
+      "id": 22,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "session": {
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "source_practice_id": "master-class-11-p21",
+      "title": "Melodic triples — team guitarists — A-based collection",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "presentation_order",
+          "direction": "random",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            9,
+            11,
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          "presentation": "sequential",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection. Listen and name, not sing. Complete 2 separately tracked round(s) of twenty consecutive correct examples; an error resets the current round. Name bottom-up; correct pitch classes in the wrong order may be reordered after a hint. App adaptation: MIDI 36–84 is a finite synthesized playback range, not a source-assigned register or octave-specific vocal requirement. App adaptation: synthesized playback and keyboard note-name entry replace instrument/partner actions; naming is listening and naming, not singing. App adaptation: distinct selects different absolute MIDI notes, allows octave duplicates of pitch classes, and excludes exact repeated notes within an example. Source repeat-note policy and randomization distribution are unspecified. App adaptation: physical one-/two-hand placement, fingering, hand reach and guitar technique are not assessed or simulated. A numeric span does not guarantee an individual can physically play an example; use a comfortable reach on the real instrument. App adaptation: sequential examples are answered in played order; unspecified melodic ordering is sampled randomly. Simultaneous harmonic examples are named bottom-up. App adaptation: allow a right-pitch-classes/wrong-order hint and reordering before marking an error; harmonic naming still requires bottom-up order (master-class-09 segments 3–8).",
+      "id": 23,
+      "implementation_status": "implemented",
+      "maxHits": 20,
+      "session": {
+        "allow_harmonic_reordering": true,
+        "assessment": "keyboard",
+        "kind": "consecutive",
+        "rounds": 2,
+        "target": 20
+      },
+      "source_practice_id": "master-class-11-p22",
+      "title": "Harmonic triples — team guitarists — A-based collection",
+      "template": "PITCH_NAMING_DRILL",
+      "type": "pitch_naming",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            9,
+            11,
+            1,
+            2,
+            4,
+            6,
+            8
+          ],
+          "presentation": "simultaneous",
+          "response": "name",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Identify pitches with varied exposure duration. Use medium instrument pressure/dynamic. Manual partner variation: use the current working collection and medium instrument dynamic, with long sustaining tones. Let the listener take as long as needed to identify and compare errors with the played tones. No numerical duration or response deadline is specified. Acknowledge only that you reviewed/practised this guidance; acknowledgement is not verification, a passed round or mastery.",
+      "id": 24,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-11-p23",
+      "title": "Partner tone-duration variation — long sustaining",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": null,
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_naming",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "duration": 1800,
+          "high": 72,
+          "instructions": "Play the example, then tap its note names: bottom-up for a chord, in played order for a melody. Check your answer before the next example.",
+          "interaction": "pitch_naming",
+          "low": 48,
+          "pool": [
+            0,
+            2,
+            4,
+            7
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Identify pitches with varied exposure duration. Use medium instrument pressure/dynamic. Manual partner variation: use the current working collection and medium instrument dynamic, with short sounding tones. Let the listener take as long as needed to identify and compare errors with the played tones. No numerical duration or response deadline is specified. Acknowledge only that you reviewed/practised this guidance; acknowledgement is not verification, a passed round or mastery.",
+      "id": 25,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-11-p24",
+      "title": "Partner tone-duration variation — short sounding",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": null,
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_naming",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "duration": 250,
+          "high": 72,
+          "instructions": "Play the example, then tap its note names: bottom-up for a chord, in played order for a melody. Check your answer before the next example.",
+          "interaction": "pitch_naming",
+          "low": 48,
+          "pool": [
+            0,
+            2,
+            4,
+            7
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Quick pitch naming at an uninterrupted pace. Use all tones currently being studied. Manual constant-speed practice: use all currently studied tones; keep a quick constant pace without stopping or slowing for missed answers. Name what you hear or say “don’t know” and continue. Do not use ordinary stop-and-correct sequencing during this uninterrupted run. Numeric BPM, trial count and pass threshold are unspecified; six tones is only an example. Acknowledge only that you reviewed/practised this guidance; acknowledgement is not verification, a passed round or mastery.",
+      "id": 26,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-11-p25",
+      "title": "Constant-speed pitch recognition",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": null,
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_naming",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Start the steady stream. Tap the note name or Don't know. The next tone arrives without waiting; choose a comfortable pace before starting.",
+          "interaction": "pitch_naming",
+          "low": 48,
+          "pool": [
+            0,
+            2,
+            4,
+            7
+          ],
+          "presentation": "simultaneous",
+          "timing": "continuous"
+        }
+      }
+    },
+    {
+      "description": "Apply attentive listening to normal music practice. Whenever possible, play your instrument immediately after ear training. Manual follow-up: whenever possible, play your instrument normally immediately after ear training. Do not force identification of particular tones in real-world music during this preparatory phase. No minimum playing duration is specified. Acknowledge only that you reviewed/practised this guidance; acknowledgement is not verification, a passed round or mastery.",
+      "id": 27,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-11-p26",
+      "title": "Play the instrument after ear training",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": null,
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "instrument_exploration",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Play music on the phone keyboard after ear training. Toggle chord mode to build and play chords. No external instrument is needed.",
+          "interaction": "instrument_exploration",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    }
+  ],
+  "listen": [
+    {
+      "description": "Source lesson player; no audio is bundled.",
+      "id": 0,
+      "link": "https://www.youtube.com/watch?v=QyUw1yNwZBs",
+      "maxHits": 1,
+      "title": "Listen to masterclass",
+      "template": "PLAYER"
+    }
+  ],
+  "comments": [
+    {
+      "description": "Read exact coverage, source limitations, manual/deferred status and completion rules.",
+      "id": 1,
+      "maxHits": 1,
+      "text": "All 26 source assignments are individually exposed: 22 executable formulas (p01–p22) and four manual-guidance entries (p23–p26), plus player 0 and comments 1, for 28 practices total. White doubles allow close as well as wide spacing; their span is unrestricted within MIDI 36–84. One-hand white triples use a disclosed maximum of 12 semitones, an app approximation rather than a universal physical hand limit. Two-hand triples use span 0–48: no mandatory wide cutoff is stated.\n\nThe A-string cue is synthesized MIDI 45, not a recording or verification of a real guitar string. C#-major [61,65,68] and D#-major [63,67,70] follow the transcript names, which remain uncertain pending audio review; these close-position app voicings are not prescribed guitar voicings. Each cue precedes every new chromatic target; two rounds of twenty are inherited from the preceding assignment, not restated here.\n\nMeditation includes the complete C-major collection including B, or the complete A-major collection including G#. Imagine the named tone before reference playback, sing, check and self-report; no microphone grading, cents tolerance or octave-specific vocal threshold is claimed. Team collections retain source counts: melodic one round, harmonic doubles/triples two rounds. Each round needs twenty consecutive correct examples; an error resets only the current round. Harmonic naming is bottom-up and allows a right-pitches/wrong-order reordering hint.\n\nManual long/short tone variations allow unlimited identification time; no seconds are specified. Constant-speed practice continues without stopping for errors; no numerical BPM is recoverable from the text. Subsequent ordinary instrument playing has no minimum duration. A manual acknowledgement records only that guidance was reviewed/practised, not a verification round or mastery.\n\nSource status: text_supported_audio_unverified. Source windows and quotes are evidence references, not independently verified audio. MIDI 36–84, random sampling, synthesized playback and keyboard entry are app adaptations, not source timing, distribution, register or voicing requirements. Distinct excludes exact repeated MIDI notes but permits octave duplicates; source repeat policy is unspecified. Simultaneous-tone assignments require an appropriate instrument; the continued single-tone-instrument accommodation permits omitting harmonic examples. Digital playback does not establish physical one-/two-hand technique or a universal hand-span model.",
+      "title": "Coverage, source status and app adaptations",
+      "template": "COMMENTS"
+    }
+  ],
+  "settings": [],
+  "source_notes": "res://curriculum/notes/class-11.json"
+}

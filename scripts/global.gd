@@ -1,6 +1,6 @@
 extends Node
 
-const VERSION = "2.0.0"
+const VERSION = "2.2.0"
 
 var root
 var rng
@@ -10,47 +10,15 @@ const FILE_PATH = "user://perfectpitchtrainer.data"
 var file_data = {}
 var practice_owners = {}
 var phone_progress_persistence = true
+# Session-only navigation state, separate from saved practice progress.
+var menu_scroll_positions: Dictionary = {}
 
 var color_finished = Color("578754")
 
 func load_root():
-	root = JSON.parse_string(FileAccess.get_file_as_string("res://masterclasses.json"))
-	for path in root.get("external_masterclasses", []):
-		if not str(path).begins_with("res://curriculum/") or not FileAccess.file_exists(path):
-			push_error("Missing curriculum file: " + str(path))
-			continue
-		var lesson = JSON.parse_string(FileAccess.get_file_as_string(path))
-		if not lesson is Dictionary or not lesson.has("id") or not lesson.get("practices") is Array:
-			push_error("Invalid curriculum file: " + str(path))
-			continue
-		if get_masterclass_by_id(lesson.id) != null:
-			push_error("Duplicate curriculum ID: " + str(lesson.id))
-			continue
-		var insert_at = root.masterclasses.size()
-		for index in root.masterclasses.size():
-			if root.masterclasses[index].id == 255:
-				insert_at = index
-				break
-		root.masterclasses.insert(insert_at, lesson)
-	for path in root.get("external_practice_supplements", []):
-		if not str(path).begins_with("res://curriculum/") or not FileAccess.file_exists(path):
-			push_error("Missing practice supplement: " + str(path))
-			continue
-		var supplement = JSON.parse_string(FileAccess.get_file_as_string(path))
-		if not supplement is Dictionary or not supplement.get("extensions") is Array:
-			push_error("Invalid practice supplement: " + str(path))
-			continue
-		for extension in supplement.extensions:
-			var lesson = get_masterclass_by_id(extension.masterclass_id)
-			if lesson == null:
-				push_error("Supplement references missing class: " + str(extension.masterclass_id))
-				continue
-			for practice in extension.practices:
-				if get_practice_by_id(extension.masterclass_id, practice.id) != null:
-					push_error("Duplicate supplemental practice: " + str(practice.id))
-					continue
-				lesson.practices.append(practice)
-	preload("res://scripts/phone_practice_catalog.gd").apply(root)
+	root = preload("res://scripts/curriculum_loader.gd").load_root()
+	preload("res://scripts/practice_test_catalog.gd").apply(root)
+	preload("res://scripts/practice_interaction.gd").apply(root)
 	# Source metadata is substantial; avoid repeated deep-dictionary comparisons
 	# across the full course when reading/writing formula progress.
 	practice_owners.clear()
@@ -140,10 +108,16 @@ func get_random_number_in_range(minNum: int, maxNum: int):
 	return rng.randi_range(minNum, maxNum)
 
 func get_random_practice_batch():
+	if get_practice().has("example_rule"):
+		var rule = get_field("example_rule")
+		var generated = preload("res://scripts/practice_formula.gd").generate(rule.formula, rng)
+		if rule.has("answer_limit") and generated.has("anwser"):
+			generated.anwser = [generated.anwser[0].slice(0, int(rule.answer_limit))]
+		return generated
 	if get_practice().has("formula"):
 		return preload("res://scripts/practice_formula.gd").generate(get_field("formula"), rng)
-	var batch = get_field("practiceBatch")
-	return batch[Global.get_random_number_in_range(0, len(batch) - 1)]
+	push_error("Practice has no runtime question generator")
+	return {}
 
 func get_flat_pitch_list(pitch_list):
 	var flat_list = []
@@ -206,6 +180,10 @@ func get_practice_by_id(masterclass_id, practice_id) -> Variant:
 func is_practice_finished(masterclass_id, practice_id):
 	var practice = get_practice_by_id(masterclass_id, practice_id)
 	if practice.has("phone"):
+		var policy = preload("res://scripts/verification_policy.gd").for_practice(practice)
+		if policy.get("kind") == "consecutive":
+			var state = get_phone_verification_state(practice, practice.phone, policy)
+			return preload("res://scripts/verification_policy.gd").passed(state, policy)
 		return file_data.get("phone_progress", {}).get(phone_progress_key(practice), {}).get("attempts", 0) > 0
 	if practice.get("implementation_status", "") == "deferred":
 		return false
@@ -226,7 +204,11 @@ func is_practice_finished(masterclass_id, practice_id):
 func phone_progress_key(practice: Dictionary) -> String:
 	return "%s:%s:phone-v1" % [get_masterclass_id_for_practice(practice), practice.id]
 
-func record_phone_attempt(result: String, details: Dictionary = {}, persist: bool = true):
+func get_phone_verification_state(practice: Dictionary, profile: Dictionary, policy: Dictionary) -> Dictionary:
+	var key = preload("res://scripts/verification_policy.gd").configuration_key(profile, policy)
+	return file_data.get("phone_progress", {}).get(phone_progress_key(practice), {}).get("verification", {}).get(key, {})
+
+func record_phone_attempt(result: String, details: Dictionary = {}, persist: bool = true, profile: Dictionary = {}):
 	if not file_data.has("phone_progress"):
 		file_data.phone_progress = {}
 	var key = phone_progress_key(get_practice())
@@ -235,6 +217,12 @@ func record_phone_attempt(result: String, details: Dictionary = {}, persist: boo
 	if result == "correct":
 		progress.correct += 1
 	progress.history.append({"result": result, "details": details.duplicate(true), "time": Time.get_unix_time_from_system()})
+	var policy = preload("res://scripts/verification_policy.gd").for_practice(get_practice())
+	if policy.get("kind") == "consecutive" and not profile.is_empty():
+		var config_key = preload("res://scripts/verification_policy.gd").configuration_key(profile, policy)
+		if not progress.has("verification"):
+			progress.verification = {}
+		progress.verification[config_key] = preload("res://scripts/verification_policy.gd").advance(progress.verification.get(config_key, {}), result, policy)
 	# Bound local history without discarding aggregate counters or the chart.
 	if progress.history.size() > 200:
 		progress.history.pop_front()

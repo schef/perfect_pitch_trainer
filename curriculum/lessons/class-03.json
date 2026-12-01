@@ -1,0 +1,237 @@
+{
+  "description": "",
+  "id": 3,
+  "title": "Masterclass 3",
+  "schema_version": 1,
+  "entries": [
+    {
+      "section": "listen",
+      "id": 0
+    },
+    {
+      "section": "comments",
+      "id": 1
+    },
+    {
+      "section": "practices",
+      "id": 2
+    },
+    {
+      "section": "practices",
+      "id": 3
+    },
+    {
+      "section": "practices",
+      "id": 4
+    },
+    {
+      "section": "practices",
+      "id": 5
+    }
+  ],
+  "practices": [
+    {
+      "description": "Listen within individual tones gently, recognizing subtle qualities across register. Live-instrument exploration only: begin in the center, try an octave higher, and listen gently. Discussed notes are not an automatically randomized recognition pool. Preserve the first listening before the assigned reading. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "id": 2,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-03-p01",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-03-p01",
+      "title": "Return to pitch-quality listening, including octave exploration",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "exploratory_assignment",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 84,
+          "instructions": "Play, listen, and imagine the tone. Replay whenever you need.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            3,
+            6,
+            8
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Notice intrinsic differences between similarly structured major chords. Play and compare F-sharp-major/E-flat-major on your own chord-capable instrument. This is subtle listening, not a chord-naming test. The related A-flat-major demonstration is not promoted to an extra compulsory assignment; no voicing, register or automatic playback is invented. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "id": 3,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-03-p02",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-03-p02",
+      "title": "Explore pitch qualities in major chords",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "exploratory_assignment",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "chord_qualities": {
+            "Diminished seventh": [
+              0,
+              3,
+              6,
+              9
+            ],
+            "Dominant seventh": [
+              0,
+              4,
+              7,
+              10
+            ],
+            "Fourth": [
+              0,
+              5
+            ],
+            "Major": [
+              0,
+              4,
+              7
+            ],
+            "Minor": [
+              0,
+              3,
+              7
+            ]
+          },
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Choose a chord quality. Listen, imagine the chord and its individual tones, then Check to hear them separately.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            3,
+            6
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Review the concepts between live listening sessions. External material required: the original historical Perfect Pitch handbook is not bundled here. You need access to your own original assigned handbook to carry out the reading assignment. Generated transcription-based handbook material is not claimed identical to that original and is not substituted for it. No pages, edition, reading reconstruction or fabricated excerpt are supplied. Reviewing this guidance does not certify that you possess or have read the original. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "id": 4,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-03-p03",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-03-p03",
+      "title": "Read the Perfect Pitch handbook",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "assignment_done",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Phone listening guide: listen gently rather than forcing a color label. Imagine the tone before replaying it; compare F-sharp and E-flat. This short guide does not reproduce or replace the original handbook.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            3,
+            6
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Revisit subtle tone qualities after conceptual review. Return to the live instrument after reading the original assigned handbook; preserve listen–read–listen order. Access to the original reading material is not established here. No generated transcription document is silently substituted and no new note pool or timed round is added. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "id": 5,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-03-p04",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-03-p04",
+      "title": "Listen again after reading",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "assignment_done",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Play, listen, and imagine the tone. Replay whenever you need.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            3,
+            6
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    }
+  ],
+  "listen": [
+    {
+      "description": "Audio book player. Here you will listen to David Lucas Burge audio book.",
+      "id": 0,
+      "link": "https://www.youtube.com/watch?v=ycBcUX6jcRk",
+      "maxHits": 1,
+      "title": "Listen to masterclass",
+      "template": "PLAYER"
+    }
+  ],
+  "comments": [
+    {
+      "description": "Comments on the masterclass.",
+      "id": 1,
+      "maxHits": 1,
+      "text": "About the tones. I didn't hear color as he said but I started to hear tones in space. I'm aware now that each tone has its own place in space.\n\np.s. don't force yourself.\n\n[b]Keywords[/b]\nWe learn to distinguish these colors between the very fine variations that there are the tones.\nBut they become very clear. We get to know this sound colors.\nWe have to get it out of that habit (listening horizontally) and into the habit of listening inside the tones.\nComposers have used variates keys and chords in different ways for different reasons even unconsciously.\nAbsolute pitch training is a effortless training. What we don't wanna do is practice perfect pitch training with this idea that your gonna get in there and force your ear and wipe it and shape. If you strain the ear will not hear. Ear will only feel when it feels comfortable and relaxed and you just let it listen.\nAs we do listen our color discrimination grows.\n\n3. level of perfect pitch: Refined color discrimination (you can tell if tone is sharp or flat to standard concert pitch)\n\nSome people think if you have perfect pitch that you have mental barometer in your brain witch just register [i]BOING[/i] and tells you exactly how high or low the pitch is.\n\nFirstly you can here this colors on your own instrument, but as soon as somebody plays it on some other instrument we have no idea, your completely lost. Now this is a common experience. This is perfect pitch but it's just one level of it. We can refine our hearing even more so that we can here it on all instruments. This would be called [b]Universal color discrimination[/b]. When the ear can here this colors clearly and recognized them in all the universal variety of pitches whether is our own instrument on piano, guitar, oboe, violin, bassoon, bells, little glasses of water, whistle or birds, voices.\nThe ear has to learn the distinction between pitch colors (pitch itself) and tone color (of the instrument). Spectral discrimination.\nIt's a human perception.\n\n4. level: aural recall (not raw memorising, it's hearing a color)\n\nWhen you want to sing Ab you don't judge how high or low the tone is. What you do you think up is the color sound. What does it sounds like.\n\n[b]Exercise[/b]\n[ul]Try F# ( 1 3 5 8 ) and Eb chords and listen to the difference. Were are not listening to a clear difference, it's a saddle thing. It's a feeling that when you play the F# chord and you move to the Eb something has changed.\nListen a little more for yourself.\nRead you perfect pitch handbook.\nAnother listen to the tones. Listen gently and easily to the tones.\n[/ul]",
+      "title": "Comments",
+      "template": "COMMENTS"
+    }
+  ],
+  "settings": [],
+  "source_notes": "res://curriculum/notes/class-03.json"
+}

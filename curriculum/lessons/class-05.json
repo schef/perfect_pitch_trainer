@@ -1,0 +1,239 @@
+{
+  "description": "Just follow the method. Step by step.",
+  "id": 5,
+  "title": "Masterclass 5",
+  "schema_version": 1,
+  "entries": [
+    {
+      "section": "listen",
+      "id": 0
+    },
+    {
+      "section": "comments",
+      "id": 1
+    },
+    {
+      "section": "practices",
+      "id": 2
+    },
+    {
+      "section": "practices",
+      "id": 3
+    },
+    {
+      "section": "practices",
+      "id": 4
+    },
+    {
+      "section": "practices",
+      "id": 5
+    }
+  ],
+  "practices": [
+    {
+      "description": "Any two white tones separated by one. Sing both tones from bottom to top.",
+      "id": 2,
+      "maxHits": 0,
+      "session": {
+        "assessment": "self_report",
+        "kind": "open",
+        "target": 0
+      },
+      "source_practice_id": "master-class-05-p01",
+      "title": "Listen and sing",
+      "template": "PITCH_IDENTIFY_DRILL",
+      "type": "pitch_extraction",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "sing",
+          "selection": "white_third"
+        }
+      }
+    },
+    {
+      "description": "Know the guitar's open strings by ear. Use your actual six open guitar strings and identify string identity by ear, with minimal peeking and relative-pitch clues allowed. Tuning is unspecified here; no standard/alternate tuning, MIDI inventory or strict no-touch test is invented. No numeric verification threshold is added. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "id": 3,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-05-p02",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-05-p02",
+      "title": "Solo guitar: recognize the six open strings",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "ability_demonstrated",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_naming",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "exact_notes": [
+            40,
+            45,
+            50,
+            55,
+            59,
+            64
+          ],
+          "high": 72,
+          "instructions": "Play the example, then tap its note names: bottom-up for a chord, in played order for a melody. Check your answer before the next example.",
+          "interaction": "pitch_naming",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Separate and sing two simultaneously sounding guitar tones. Conditional live-guitar thirds exercise for players who can form them: sound two pitches together on different strings and sing bottom-up. Four/three semitones describe major/minor-third pitch distance, not a required same-string performance fingering. No exact fingering, tuning, white-key pool, required note pairs or separate course purchase is inferred. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "id": 4,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-05-p03",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-05-p03",
+      "title": "Solo guitar: unlock major and minor thirds",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "ability_demonstrated",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_extraction",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 2,
+          "high": 72,
+          "instructions": "Play the sound. Sing its tones bottom-up, then Check to hear them separately. Judge your own attempt; no microphone is used.",
+          "interaction": "pitch_extraction",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "spans": [
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "description": "Conscious listening and inner hearing before matching a pitch vocally. This is an available instrumental meditation technique, not a compulsory extra exercise for every keyboardist/guitarist. Preserve reference-first order: hear instrument C, imagine, sing, hear/check again, then D. These are the player’s instrument-relative C/D, not necessarily concert C/D. Preserve the source clarinet/trumpet example without deriving any written/concert mapping, octave or tolerance. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "id": 5,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-05-p04",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-05-p04",
+      "title": "Instrumentalist meditation: listen, imagine, sing C and D",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "practice_assignment",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Listen, imagine the tones silently, sing if comfortable, then Check and compare. Take your own time.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            0,
+            2
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    }
+  ],
+  "listen": [
+    {
+      "description": "Audio book player. Here you will listen to David Lucas Burge audio book.",
+      "id": 0,
+      "link": "https://www.youtube.com/watch?v=yIICRXtdnac",
+      "maxHits": 1,
+      "title": "Listen to masterclass",
+      "template": "PLAYER"
+    }
+  ],
+  "comments": [
+    {
+      "description": "Comments on the masterclass.",
+      "id": 1,
+      "maxHits": 1,
+      "text": "[b]Keywords[/b]\n[ul][i]Phase 1[/i] - prep the ear\n[i]Phase 2[/i] - all the color become clear at the same time.\n[i]Phase 3[/i] - polish it even more[/ul]\n\nWere in a big class room.\nThe foundation on music is hearing.\nYou just follow the method. Step by step.\nWhen you do know how to listen and progress step by step it becomes simplified.\nYou need to take the time to listen. You can't rush it.\nListen to each session all the way through including the parts that may on may not apply to you.\n\nYou go to the next masterclass after you have successfully finished all exercises.\n\nWhat instrument to use.\nThe result will be faster if you use the instrument you play most. \nThe instrument that your ear is most familiar with.\nYou can use that training on any instrument. But you have to get used to the sound first.\nYou can't do chords on a flute. But you can have flute chords on synthesiser.\nUse that one sound for all your ear training practice all the way up until we get to phase 3.\nRelative pitch is a different story.\n\nWe wanna do about two octave bellow middle C and two octave above.\nStart up using a medium range of tones on your instrument at first.\n\nSome of the exercises that were going to do are hearing exercises and some are singing exercises.\nWhen your doing a hearing exercises you just listen, you don't sing the tone. We don't wanna start judging pitches with our voice. We wanna learn the pitch by hearing.\n\nWere going to divide our exercises into three main categories:\n\n[ol]solo keyboards\nsolo guitar\nteams of two (additional drill methods)[/ol]\n\nEar training meditation technique.\nIt is important to clearly understand the theory behind perfect pitch and how perfect pitch becomes cultured into the ear.\nWe want to listen to each masterclasse one at the time. We never wanna do more then one masterclass in a day.\nTake as long as you need to practice the exercises. Maybe you'll need even three weeks on one particular homework assignment from a masterclass.\nWe don't rush ourself. We go at our own pace.\nWe don't wanna be left behind on any step. This is a crucial secret to perfect pitch development.\nWe don't practice for a long time each day. The short ear training session is all it takes. Actually your ear will go faster if you just give it a short session but you do it daily.\n\nFor our solo practises we just wanna listen for about 10 or 15 minutes. Don't think you have to go on, and on, and on. Sometimes when people train their ear to much then they find they can't hear anything. Has this ever happen to you? It's like you can take a shower for 10 minutes or 30 minutes. But 10 minutes is plane.\n\nThe same for teams.\nProgress to the next masterclass when you feel ready. And if by chance you ever get stuck anywhere in your practice....\n\n[b]Exercise - Phase 1 - Color hearing:[/b]\n\n[b]Solo keyboards[/b]\nReach to your keyboard and play any two white tones that are separated by one white tone like E and G. Were just using the white tones only. Now we listen carefully to sound of these two tones. Listen individually so that you can hear each of the two tones. Usually we may only hear the top tone. So we have to listen little more closely to the bottom tone. Let your ear get inside to hear the bottom tone as well as the top tone. Now to prove that you really are hearing these tones we sing them (from the bottom up). When you can sing the tones then you have proved that you really have heard both tones. You didn't just hear the top one. If you can't hear the bottom tone than play it. Listen to it separately. Then play the two tones together again and see if you can now hear the bottom tone. Just work with your ear like this. Take your time. Work with this drill until you can any two tones separate by one white tone. You don't have to name the pitch. Were just singing the tones.\n\n[b]Solo guitar[/b]\nJust play a string at random and just try to tell which it is. Learn your string.\n\n[b]Solo instrumentalist[/b]\nEvan easter. Just listen carefully to C and D (regardless of your instrument, if your Bb instrument your C will sound Bb) and sing them very concisely like a meditation. Here is how we do it. Listen to C on your instrument. Gently hear the tone. Let it sock into your ear. Then here the pitch in your own mind. Imagine the pitch then sing the pitch (Laaa) and then sing the pitch again. Were just using C and D right now. We don't have to worry about any other tones. And were using it on our own instrument.\n\nHave fun!\n",
+      "title": "Comments",
+      "template": "COMMENTS"
+    }
+  ],
+  "settings": [],
+  "source_notes": "res://curriculum/notes/class-05.json"
+}

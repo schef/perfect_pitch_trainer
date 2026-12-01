@@ -1,0 +1,82 @@
+{
+  "description": "",
+  "id": 2,
+  "title": "Masterclass 2",
+  "schema_version": 1,
+  "entries": [
+    {
+      "section": "listen",
+      "id": 0
+    },
+    {
+      "section": "comments",
+      "id": 1
+    },
+    {
+      "section": "practices",
+      "id": 2
+    }
+  ],
+  "practices": [
+    {
+      "description": "Explore intrinsic pitch qualities rather than merely higher/lower relationships or instrumental timbre. Use your own familiar live instrument for concert F-sharp/E-flat listening. The source explicitly gives B-flat trumpet written G-sharp/F as an example; this entry preserves that example but does not derive a transposition table or guess any other instrument mapping or register. Descriptive qualities are instructor listening hints, not graded universal sensations. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "id": 2,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-02-p01",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-02-p01",
+      "title": "Listen for F-sharp and E-flat pitch qualities on your own instrument",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "exploratory_assignment",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Play, listen, and imagine the tone. Replay whenever you need.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            3,
+            6
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    }
+  ],
+  "listen": [
+    {
+      "description": "Audio book player. Here you will listen to David Lucas Burge audio book.",
+      "id": 0,
+      "link": "https://www.youtube.com/watch?v=l4CBhHD2kOM",
+      "maxHits": 1,
+      "title": "Listen to masterclass",
+      "template": "PLAYER"
+    }
+  ],
+  "comments": [
+    {
+      "description": "Comments on the masterclass.",
+      "id": 1,
+      "maxHits": 1,
+      "text": "I'm a Double bass player. Now I remembered that I couldn't decide on which instrument to practice the exercises. He says that you should be on your live, own instrument but on the other hand that people with no musical experience can both learn perfect pitch. I'm a [code]python[/code] programming hobbyist and I will try to write all the practices.\n\n[b]Keywords[/b]\nRelative and perfect pitch are both important.\nRelative pitch help us to say that the chord is [i]dominant:9[/i] and perfect pitch is helping us to hear that it is on tone [b]d[/b].\nAbsolute means non changing. [b]A[/b] has always the same sound. It is absolute.\n\n[b]Different levels:[/b]\n[ul]color awareness\ncolor discrimination (12 chromatic pitch colors) - quality of sound\n[/ul]\n\n[b]Exercise[/b]\no to your own instrument and have a listen, here for yourself that this color sounds do exist.\n",
+      "title": "Comments",
+      "template": "COMMENTS"
+    }
+  ],
+  "settings": [],
+  "source_notes": "res://curriculum/notes/class-02.json"
+}

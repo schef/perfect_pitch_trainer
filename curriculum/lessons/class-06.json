@@ -1,0 +1,706 @@
+{
+  "description": "The little experience of joy or happiness as an experience of the depth of perception which music has to offer.",
+  "id": 6,
+  "title": "Masterclass 6",
+  "schema_version": 1,
+  "entries": [
+    {
+      "section": "listen",
+      "id": 0
+    },
+    {
+      "section": "comments",
+      "id": 1
+    },
+    {
+      "section": "practices",
+      "id": 2
+    },
+    {
+      "section": "practices",
+      "id": 3
+    },
+    {
+      "section": "practices",
+      "id": 4
+    },
+    {
+      "section": "practices",
+      "id": 5
+    },
+    {
+      "section": "practices",
+      "id": 6
+    },
+    {
+      "section": "practices",
+      "id": 7
+    },
+    {
+      "section": "practices",
+      "id": 8
+    },
+    {
+      "section": "practices",
+      "id": 9
+    },
+    {
+      "section": "practices",
+      "id": 10
+    },
+    {
+      "section": "practices",
+      "id": 11
+    },
+    {
+      "section": "practices",
+      "id": 12
+    },
+    {
+      "section": "practices",
+      "id": 13
+    },
+    {
+      "section": "practices",
+      "id": 14
+    },
+    {
+      "section": "practices",
+      "id": 15
+    }
+  ],
+  "practices": [
+    {
+      "description": "Major and minor seconds (harmonicly, only white tones). And were singing it from the bottom up (melodicly). A little bit of an ear teaser for you to sort out the top tone from the bottom tone. As you continue they clearify. When you can sing it then your ear has open up that much more.",
+      "id": 2,
+      "maxHits": 20,
+      "session": {
+        "assessment": "self_report",
+        "kind": "consecutive",
+        "target": 20
+      },
+      "source_practice_id": "master-class-06-p01",
+      "title": "SK seconds",
+      "template": "PITCH_IDENTIFY_DRILL",
+      "type": "pitch_extraction",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "sing",
+          "selection": "white_second"
+        }
+      }
+    },
+    {
+      "description": "Play two black or white keys together within an app-defined one-octave span; listen, sing bottom-up, and self-check.",
+      "id": 3,
+      "maxHits": 20,
+      "session": {
+        "assessment": "self_report",
+        "kind": "consecutive",
+        "target": 20
+      },
+      "source_practice_id": "master-class-06-p03",
+      "title": "SK unlock 2 close",
+      "template": "PITCH_IDENTIFY_DRILL",
+      "type": "pitch_extraction",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 12,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "sing",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Unlock wide tones. This means we play our tones wide. We reach out with two hands and play tones that are more spaced out ( bigger then one octave ) and we sing them from the bottom up. The octave is not important. Were listening them in whatever the octave they are and were singing them in what ever range voice we can sing them.",
+      "id": 4,
+      "maxHits": 20,
+      "session": {
+        "assessment": "self_report",
+        "kind": "consecutive",
+        "target": 20
+      },
+      "source_practice_id": "master-class-06-p05",
+      "title": "SK unlock 2 wide",
+      "template": "PITCH_IDENTIFY_DRILL",
+      "type": "pitch_extraction",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 13,
+          "note_count": 2,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "sing",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Do three tones close. Reach out play any three tones one handed. We listen, we unlock the sounds with our ears so we here each note discretly and then we sing them from the bottom up. And we check ourselfs.",
+      "id": 5,
+      "maxHits": 20,
+      "session": {
+        "assessment": "self_report",
+        "kind": "consecutive",
+        "target": 20
+      },
+      "source_practice_id": "master-class-06-p07",
+      "title": "SK unlock 3 close",
+      "template": "PITCH_IDENTIFY_DRILL",
+      "type": "pitch_extraction",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 12,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 0,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "sing",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Three tones wide. Reach out, play two tones in one hand and one tone in the other hand.",
+      "id": 6,
+      "maxHits": 20,
+      "session": {
+        "assessment": "self_report",
+        "kind": "consecutive",
+        "target": 20
+      },
+      "source_practice_id": "master-class-06-p09",
+      "title": "SK unlock 3 wide",
+      "template": "PITCH_IDENTIFY_DRILL",
+      "type": "pitch_extraction",
+      "generation": {
+        "formula": {
+          "answer_order": "ascending_pitch",
+          "direction": "ascending",
+          "max_span": 48,
+          "midi_max": 84,
+          "midi_min": 36,
+          "min_span": 13,
+          "note_count": 3,
+          "pitch_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "response": "sing",
+          "selection": "distinct"
+        }
+      }
+    },
+    {
+      "description": "Separate dissonant simultaneous guitar pitches. Use an actual guitar: whole-step/half-step pairs on different strings sound together, then sing bottom-up and check. Do not import keyboard white-key restrictions or invent tuning, fingerings or register bounds. Source one-round/twenty-consecutive/error-reset instructions remain manual learner practice instructions, not this app’s one-click grade. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "id": 7,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-06-p02",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-06-p02",
+      "title": "Solo guitar: unlock major and minor seconds",
+      "verification": {
+        "basis": "Source completion / continued class-06 verification convention",
+        "completion_kind": "verification_round",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_extraction",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 2,
+          "high": 72,
+          "instructions": "Play the sound. Sing its tones bottom-up, then Check to hear them separately. Judge your own attempt; no microphone is used.",
+          "interaction": "pitch_extraction",
+          "low": 48,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous",
+          "spans": [
+            1,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "description": "Separate arbitrary nearby guitar pitches. Live-guitar two-close unlocking: preserve “generally within an octave” and the learner’s spacing judgment, not a strict generated semitone cutoff. No fingerings, tuning, repeated-note policy or octave-pair rule is invented. Carry out the source verification process manually if applicable. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "id": 8,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-06-p04",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-06-p04",
+      "title": "Solo guitar: unlock any two tones close",
+      "verification": {
+        "basis": "Source completion / continued class-06 verification convention",
+        "completion_kind": "verification_round",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_extraction",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 2,
+          "high": 72,
+          "instructions": "Play the sound. Sing its tones bottom-up, then Check to hear them separately. Judge your own attempt; no microphone is used.",
+          "interaction": "pitch_extraction",
+          "low": 40,
+          "max_span": 12,
+          "min_span": 1,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Separate widely spaced simultaneous pitches. Live-guitar two-wide unlocking: preserve “generally larger than an octave,” bottom-up checking and vocal-octave flexibility. No keyboard two-hand placement, exact guitar range, tuning or fingering is imposed. Source verification remains manual. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "id": 9,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-06-p06",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-06-p06",
+      "title": "Solo guitar: unlock two tones wide",
+      "verification": {
+        "basis": "Source completion / continued class-06 verification convention",
+        "completion_kind": "verification_round",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_extraction",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 2,
+          "high": 72,
+          "instructions": "Play the sound. Sing its tones bottom-up, then Check to hear them separately. Judge your own attempt; no microphone is used.",
+          "interaction": "pitch_extraction",
+          "low": 40,
+          "max_span": 24,
+          "min_span": 13,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Hear three simultaneous close pitches individually. Live-guitar three-close unlocking: “within an octave or so” remains approximate. Sing components bottom-up and check manually. No exact cutoff, fingering, tuning or octave-duplication policy is inferred; source twenty-consecutive round is not an automatic app score. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "id": 10,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-06-p08",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-06-p08",
+      "title": "Solo guitar: unlock three tones close",
+      "verification": {
+        "basis": "Source completion / continued class-06 verification convention",
+        "completion_kind": "verification_round",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_extraction",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 3,
+          "high": 72,
+          "instructions": "Play the sound. Sing its tones bottom-up, then Check to hear them separately. Judge your own attempt; no microphone is used.",
+          "interaction": "pitch_extraction",
+          "low": 40,
+          "max_span": 12,
+          "min_span": 1,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Separate widely distributed three-tone guitar sounds. Live-guitar three-wide unlocking reaches toward more extreme fretboard ranges with the established singing/checking technique. No independent numeric span, tuning or keyboard-hand placement is invented. The source verification count follows session convention and is not locally repeated in this guitar sentence; preserve that distinction and perform checking manually. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "id": 11,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-06-p10",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-06-p10",
+      "title": "Solo guitar: unlock three tones wide",
+      "verification": {
+        "basis": "Source completion / continued class-06 verification convention",
+        "completion_kind": "verification_round_by_session_convention",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_extraction",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 3,
+          "high": 72,
+          "instructions": "Play the sound. Sing its tones bottom-up, then Check to hear them separately. Judge your own attempt; no microphone is used.",
+          "interaction": "pitch_extraction",
+          "low": 40,
+          "max_span": 24,
+          "min_span": 13,
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Begin recall before an external reference while allowing relative pitch afterward. Instrument-relative C/D meditation is recall-first, unlike class 5: imagine and sing before the first sounded reference, then check, compare the actually sung wrong pitch with the intended pitch if needed, and alternate slowly. No reference tone is automatically played first, no twenty-hit meter or cents criterion is introduced. The source explicitly has no verification round; do not silently substitute guitar A/B from the later team paragraph. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "id": 12,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-06-p11",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-06-p11",
+      "title": "Meditation: think C/D before singing and checking",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "comfort_no_verification_round",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "meditation",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Before hearing a starting tone, imagine and sing the displayed note. Check plays it; compare by ear and report your attempt.",
+          "interaction": "meditation",
+          "low": 48,
+          "pool": [
+            0,
+            2
+          ],
+          "presentation": "simultaneous",
+          "silent_first": true
+        }
+      }
+    },
+    {
+      "description": "Identify one heard pitch by name without singing the answer. Actual partner naming, not solo singing or a digital partner: use instrument-relative C/D, with the explicitly stated A/B substitution for guitar teams. No concert/written mapping or register is computed. Preserve source short turns, role switching and twenty-consecutive verification as manual partner instructions, not app-verified outcomes. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "id": 13,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-06-p12",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-06-p12",
+      "title": "Team: single-tone pitch naming with two tones",
+      "verification": {
+        "basis": "Source completion / continued class-06 verification convention",
+        "completion_kind": "verification_round",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_naming",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Play the example, then tap its note names: bottom-up for a chord, in played order for a melody. Check your answer before the next example.",
+          "interaction": "pitch_naming",
+          "low": 48,
+          "pool": [
+            0,
+            2
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Identify both simultaneous tones bottom-up. Actual partner presents simultaneous pairs on a chord-capable instrument; listener names bottom-up, not sings. Preserve instrument C/D versus guitar A/B and close-or-wide allowance. No repeated-class policy, register or transposition mapping is invented. Verification is inherited source/session convention, not automatically assessed. Single-tone instruments use the melodic alternative instead. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "id": 14,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-06-p13",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-06-p13",
+      "title": "Team: harmonic double pitch naming with two tones",
+      "verification": {
+        "basis": "Source completion / continued class-06 verification convention",
+        "completion_kind": "verification_round_by_session_convention",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_naming",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 2,
+          "high": 72,
+          "instructions": "Play the example, then tap its note names: bottom-up for a chord, in played order for a melody. Check your answer before the next example.",
+          "interaction": "pitch_naming",
+          "low": 48,
+          "pool": [
+            0,
+            2
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    },
+    {
+      "description": "Identify a two-note sequence in presentation order. Actual-partner melodic alternative for a single-tone instrument: play two notes one after the other, then name them in presentation order, not bottom-up. This is an alternative to simultaneous pairs, not an additional mandatory double drill for every team. Preserve instrument C/D or applicable guitar A/B without guessed transposition, timing or register; verification is manual. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "id": 15,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-06-p14",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-06-p14",
+      "title": "Team: melodic double naming alternative",
+      "verification": {
+        "basis": "Source completion / continued class-06 verification convention",
+        "completion_kind": "verification_round_by_session_convention",
+        "kind": "consecutive",
+        "rounds": 1,
+        "target": 20
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "pitch_naming",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 2,
+          "high": 72,
+          "instructions": "Play the example, then tap its note names: bottom-up for a chord, in played order for a melody. Check your answer before the next example.",
+          "interaction": "pitch_naming",
+          "low": 48,
+          "pool": [
+            0,
+            2
+          ],
+          "presentation": "sequential"
+        }
+      }
+    }
+  ],
+  "listen": [
+    {
+      "description": "Audio book player. Here you will listen to David Lucas Burge audio book.",
+      "id": 0,
+      "link": "https://www.youtube.com/watch?v=Au0ns633Yps",
+      "maxHits": 1,
+      "title": "Listen to masterclass",
+      "template": "PLAYER"
+    }
+  ],
+  "comments": [
+    {
+      "description": "Comments on the masterclass.",
+      "id": 1,
+      "maxHits": 1,
+      "text": "[b]Keywords[/b]\nThe little experiance of joy or happynes as an experiance of the depth of perception which music has to offer.\n\n[b]Unlocking tehnique with major and minor secodns.[/b]\nWe go deeper into our color tehnique exercisses. Right now were getting our ear to zoom in on our tones to unlock them. So that were able to hear each tone discretly. Now were gana make it a little trickier. Were ganna do the same things with major and minor seconds.\n\n[i]Solo keyboards[/i]\n[ol]1. Major and minor seconds (harmonicly, only white tones). And were singing it from the bottom up (melodicly).\nA little bit of an ear teaser for you to sort out the top tone from the bottom tone. As you continue they clearify. When you can sing it then your ear has open up that much more.\n2. Unlock any two tones using one hand only (octave) and sing them from the bottom up.\n3. Unlock wide tones. This means we play our tones wide. We reach out with two hands and play tones that are more spaced out ( bigger then one octave ) and we sing them from the bottom up. The octave is not important. Were listening them in whatever the octave they are and were singing them in what ever range voice we can sing them\n[/ol]\n\n[i]Last unlocking solo drills.[/i]\n[ol]4. Do three tones close. Reach out play any three tones one handed. We listen , we unlock the sounds with our ears so we here each note discretly and then we sing them from the bottom up. And we check ourselfs.\n5. Three tones wide. Reach out, play two tones in one hand and one tone in the other hand.\n[/ol]\n\nRemember, go slow on this drills. We listen with great intrest. Remember, its the listening that is opening our ear. So evan if we can do this drill easily we still need to take time to listen. This is the key to development of perfect pitch. If you for example can't hear the middle tone in drill 4. Listen again, and play separatly. And then play the problem chord again. Allow you ear to relax. Don't strain or force you ear in any way. Any time you find that a chord is trickie it just go to proof that you ear was not hearing thise things all along. The ear was sleeping. It just shows we need ear traning. Keep working on our ear and youl find that it will cooperate and it will begin to hear this things. The magic formula is: keep listening, keep listening, keep listening and listen gently.\n\n[b]Meditation tehnique for this session[/b]\n[i]All instrumentalist[/i]\nWe play a tone, we think of it, and we sing it again.\nWe think the tone before we sing it. This is the diference.\nWe always correct our mistakes. We never just move on. We always take the time to hear the wrong note and the right note.\nDo it like a meditation. Slow, queit, easy and relaxed.\n\n[i]Solo guitar[/i]\nThe same as solo keyboards.\n\nWe'll considure to have pass that drill when we can do one verification round.\nA verification round means that you pass tweny examples in a row all corectly without a mistake.\nIf you didn't do it right you have to correct your error. If you make a mistake you have to go all over again. When you do one verification round then you have masterd this drill.\n15 minutes a day on the solo drills until your confortable with them.\n\n[i]Team drills[/i]\nMelodic and Harmonic pitch indentification. C and D exacept guitarist. Guitarist A and B(H).\n[ul]1. One person plays evan C or D and the other person names it. One verification round.\n2. Were ganna play two tones together. We indetify from the bottom up. Close or wide. When we play melodicly we always indentifie in the order that they were played.\n[/ul]\nDon't skip a drill if you think that they are easy.\n",
+      "title": "Comments",
+      "template": "COMMENTS"
+    }
+  ],
+  "settings": [],
+  "source_notes": "res://curriculum/notes/class-06.json"
+}

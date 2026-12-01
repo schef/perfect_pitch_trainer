@@ -1,0 +1,107 @@
+{
+  "description": "",
+  "id": 4,
+  "title": "Masterclass 4",
+  "schema_version": 1,
+  "entries": [
+    {
+      "section": "listen",
+      "id": 0
+    },
+    {
+      "section": "comments",
+      "id": 1
+    },
+    {
+      "section": "practices",
+      "id": 2
+    }
+  ],
+  "practices": [
+    {
+      "description": "Free, childlike attention to subtle differences in individual tones; an introductory analogy, not a permanent visual-color code. Create your own offline drawing with white paper and colored art materials while listening chromatically from C through the next C: 13 tone occurrences, including both Cs, not 13 distinct pitch classes. No image, chart or color answers are generated or graded by the app. This is an introductory personal analogy, not a universal or permanent tone-to-color code. Starting octave and written-versus-concert rule for this assignment remain unspecified; no mapping is guessed. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "id": 2,
+      "implementation_status": "phone_adaptation",
+      "maxHits": 1,
+      "practice_uid": "master-class-04-p01",
+      "session": {
+        "assessment": "self_report",
+        "kind": "manual",
+        "target": 1
+      },
+      "source_practice_id": "master-class-04-p01",
+      "title": "Draw a personal color chart while listening C to C",
+      "verification": {
+        "basis": "No resolved numerical verification requirement",
+        "completion_kind": "artifact_created",
+        "kind": "open",
+        "rounds": 0,
+        "target": 0
+      },
+      "template": "PHONE_PRACTICE",
+      "type": "personal_association",
+      "generation": {
+        "phone": {
+          "configurable": true,
+          "count": 1,
+          "high": 72,
+          "instructions": "Listen to each tone from C to the next C. Choose your own color for each occurrence; the two Cs can have different colors.",
+          "interaction": "personal_association",
+          "low": 48,
+          "occurrences": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72
+          ],
+          "pool": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "presentation": "simultaneous"
+        }
+      }
+    }
+  ],
+  "listen": [
+    {
+      "description": "Audio book player. Here you will listen to David Lucas Burge audio book.",
+      "id": 0,
+      "link": "https://www.youtube.com/watch?v=ZJhC8WnwpKk",
+      "maxHits": 1,
+      "title": "Listen to masterclass",
+      "template": "PLAYER"
+    }
+  ],
+  "comments": [
+    {
+      "description": "Comments on the masterclass.",
+      "id": 1,
+      "maxHits": 1,
+      "text": "[b]Q&A[/b]\nListen if your are interested.\n\n[b]Exercise[/b]\nBe creative and be a child for a while. Listen to all chromatic tones on your instrument. From c to c and try to find a color which best matches what you feel then draw it. Colored notes or rainbow. We don't wanna miss the start. Draw your own color chart.\n(Do the practice. It allows you to listen to the sounds creatively.)\n",
+      "title": "Comments",
+      "template": "COMMENTS"
+    }
+  ],
+  "settings": [],
+  "source_notes": "res://curriculum/notes/class-04.json"
+}

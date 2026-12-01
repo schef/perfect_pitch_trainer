@@ -30,7 +30,10 @@ sticky mouse-hover/focus highlights; the chosen instrument remains selected.
 Swipes can start on a button: dragging scrolls the page without activating the
 button, while a normal tap still selects it. Touch feedback waits 100 ms to avoid
 flashing during a swipe. A confirmed quick tap gets a short tint (64 ms) followed
-by a 120 ms fade; click actions are not delayed for the animation. A later scroll
+by a 120 ms fade. Navigation taps keep the old page visible for about 96 ms so
+quick taps show feedback before the screen changes; audio and answer actions
+remain immediate. Main and lesson menus remember their individual scroll
+positions for the current app session. A later scroll
 cancels feedback, and selected instruments keep their highlight. Coverage,
 guidance and Practice Info text also pass swipes through to the full-page scroller.
 The practice keyboard resizes when switching between desktop and phone widths;
@@ -60,6 +63,7 @@ godot --headless --path . --script res://tests/progress_file.gd
 godot --headless --path . --script res://tests/navigation.gd
 godot --headless --path . --script res://tests/touch_scroll.gd
 godot --headless --path . --script res://tests/responsive_keyboard.gd
+godot --headless --path . --script res://tests/menu_navigation.gd
 ```
 
 The smoke test opens every practice, checks keyboard answers, and exercises
@@ -176,12 +180,13 @@ manual-only/pending delivery statements are superseded by phone adaptations.
 
 ### Complete numbered course
 
-All numbered classes **1–24** are loaded. New classes 19–24 live separately under
-`curriculum/`, referenced by `external_masterclasses` in `masterclasses.json`.
-`external_practice_supplements` adds source-linked live-instrument, drawing,
-reading, and partner assignments that earlier classes previously mentioned only
-in comments. Manual entries are explicit guidance, not automated assessments.
-Existing numeric IDs and saved legacy records are retained.
+All numbered classes **1–24** are loaded from `curriculum/index.json` and one
+definition file per menu under `curriculum/lessons/`. Each lesson separates
+listening, comments, settings, and practice definitions; source documentation
+lives under `curriculum/notes/`. Phone adaptations are explicit JSON configuration,
+not source-ID branches in application code. Existing numeric IDs, menu order,
+verification rules, and saved legacy records are retained. See
+[the curriculum definition format](docs/CURRICULUM_FORMAT.md).
 
 Later lessons include separate diminished collections, explicit mixed-color
 patterns, color-constrained triples, and generated missing-tone scale/cluster
@@ -267,7 +272,7 @@ and configure signing locally. To build an installable debug APK:
 
 ```sh
 godot --headless --editor --path . --quit
-godot --headless --path . --export-debug Android apk/perfect_pitch_trainer_2.1.0-debug.apk
+godot --headless --path . --export-debug Android apk/perfect_pitch_trainer_2.2.0-debug.apk
 ```
 
 The debug APK has been built with Godot 4.7.2 and checked for valid signing,
@@ -287,8 +292,8 @@ godot --headless --path . --export-release "Linux x86_64"
 godot --headless --path . --export-release "Windows x86_64"
 ```
 
-- Linux: `builds/linux-x86_64/perfect_pitch_trainer_2.1.0.x86_64`
-- Windows: `builds/windows-x86_64/perfect_pitch_trainer_2.1.0.exe`
+- Linux: `builds/linux-x86_64/perfect_pitch_trainer_2.2.0.x86_64`
+- Windows: `builds/windows-x86_64/perfect_pitch_trainer_2.2.0.exe`
 
 Linux startup is tested locally; Windows startup is tested under Wine, not on
 a native Windows machine. The Windows executable is unsigned. Check the
@@ -299,7 +304,11 @@ The `builds/` directory is ignored by Git and excluded from all exports.
 
 - `addons/midi/`: vendored GDScript SoundFont player and its license.
 - `assets/`, `components/`, `scenes/`, `scripts/`: application resources and code.
-- `masterclasses.json`: lesson content; `generator/` contains its batch-generation tools.
+- `curriculum/index.json`: application curriculum index.
+- `curriculum/lessons/`: per-masterclass content and runtime generator definitions.
+- `curriculum/notes/`: source evidence and Practice Info, separate from exercise rules.
+- `scripts/curriculum_loader.gd`: definition validation and compatibility with existing screen/save contracts.
+- `generator/`: historical batch-generation tools; not used by the application.
 - `tests/`: headless regression checks.
 - `neovim_python_plugins/`: optional JSON-editing helper, not part of the app.
 - `keystore/`: existing local signing material; preserved and excluded from exports.

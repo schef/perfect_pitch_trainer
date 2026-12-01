@@ -1,105 +1,139 @@
-"""Audit app coverage against a local, independently maintained source curriculum."""
+"""Read-only inventory for the definition-driven curriculum migration.
 
+This audits stored definitions, not the additional runtime Tests fixtures or
+derived renderer classifications. It does not certify source interpretation.
+"""
 import argparse
-from collections import Counter
+from collections import Counter, defaultdict
 import json
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+
+def read_json(path):
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
-def load_lessons():
-    root = json.loads((ROOT / "masterclasses.json").read_text())
-    lessons = root["masterclasses"]
-    for resource in root.get("external_masterclasses", []):
-        lessons.append(json.loads((ROOT / resource.removeprefix("res://")).read_text()))
-    for resource in root.get("external_practice_supplements", []):
-        supplement = json.loads((ROOT / resource.removeprefix("res://")).read_text())
-        for extension in supplement["extensions"]:
-            lesson = next(c for c in lessons if c["id"] == extension["masterclass_id"])
-            lesson["practices"].extend(extension["practices"])
+def resource_path(root, resource):
+    if not resource.startswith("res://curriculum/"):
+        raise ValueError(f"Unsupported curriculum resource: {resource}")
+    path = (root / resource.removeprefix("res://")).resolve()
+    if not path.is_relative_to((root / "curriculum").resolve()):
+        raise ValueError(f"Resource escapes curriculum: {resource}")
+    return path
+
+
+def load_lessons(root):
+    if (root / "curriculum/index.json").exists():
+        return load_split_lessons(root)
+    index = read_json(root / "masterclasses.json")
+    lessons = index["masterclasses"]
+    for resource in index.get("external_masterclasses", []):
+        lessons.append(read_json(resource_path(root, resource)))
+    by_id = {}
+    for lesson in lessons:
+        if lesson["id"] in by_id:
+            raise ValueError(f"Duplicate masterclass ID: {lesson['id']}")
+        by_id[lesson["id"]] = lesson
+    for resource in index.get("external_practice_supplements", []):
+        for extension in read_json(resource_path(root, resource))["extensions"]:
+            by_id[extension["masterclass_id"]]["practices"].extend(extension["practices"])
+    for lesson in lessons:
+        ids = [practice["id"] for practice in lesson["practices"]]
+        if len(ids) != len(set(ids)):
+            raise ValueError(f"Duplicate practice ID in class {lesson['id']}")
     return lessons
+
+
+def load_split_lessons(root):
+    index = read_json(root / "curriculum/index.json")
+    if index.get("schema_version") != 1:
+        raise ValueError("Unsupported curriculum schema")
+    lessons = []
+    seen = set()
+    for reference in index["masterclasses"]:
+        lesson = read_json(resource_path(root, reference["file"]))
+        if lesson["id"] != reference["id"] or lesson["id"] in seen:
+            raise ValueError("Invalid or duplicate masterclass ID")
+        seen.add(lesson["id"])
+        notes = read_json(resource_path(root, lesson["source_notes"]))
+        definitions = {}
+        for section in ("listen", "comments", "settings", "practices"):
+            for definition in lesson[section]:
+                practice = dict(definition)
+                if practice["id"] in definitions:
+                    raise ValueError("Duplicate practice ID")
+                practice["practiceType"] = practice.pop("template")
+                practice.pop("type", None)
+                practice.update(practice.pop("generation", {}))
+                for key, value in notes.get(str(practice["id"]), {}).items():
+                    practice.setdefault(key, value)
+                definitions[practice["id"]] = (section, practice)
+        ordered = []
+        for entry in lesson["entries"]:
+            section, practice = definitions.pop(entry["id"])
+            if section != entry["section"]:
+                raise ValueError("Wrong menu section")
+            ordered.append(practice)
+        if definitions:
+            raise ValueError("Unlisted definitions")
+        lesson["practices"] = ordered
+        lessons.append(lesson)
+    return lessons
+
+
+def audit(root, source):
+    assignments = {}
+    for path in sorted((source / "sources/specifications").glob("*.json")):
+        for practice in read_json(path).get("practices", []):
+            uid = practice["id"]
+            if uid in assignments:
+                raise ValueError(f"Duplicate source assignment: {uid}")
+            assignments[uid] = practice
+    if not assignments:
+        raise ValueError("No source assignments found")
+    mapping = defaultdict(list)
+    types = Counter()
+    generators = Counter()
+    batches = []
+    unmapped = []
+    entries = 0
+    for lesson in load_lessons(root):
+        for practice in lesson["practices"]:
+            entries += 1
+            types[practice["practiceType"]] += 1
+            ref = {"masterclass_id": lesson["id"], "practice_id": practice["id"],
+                   "practice_uid": practice.get("practice_uid"), "type": practice["practiceType"]}
+            source_id = practice.get("source_practice_id")
+            if source_id:
+                mapping[source_id].append(ref)
+            else:
+                unmapped.append(ref)
+            for key in ("formula", "mixed_pattern", "reference_pattern", "missing_tone", "meditation", "phone", "example_rule"):
+                if key in practice:
+                    generators[key] += 1
+            if "practiceBatch" in practice:
+                batches.append(ref)
+    return {
+        "scope": "Stored definitions before runtime overlays; mapping is not semantic verification",
+        "index_bytes": (root / ("curriculum/index.json" if (root / "curriculum/index.json").exists() else "masterclasses.json")).stat().st_size,
+        "source_assignments": len(assignments),
+        "stored_entries": entries,
+        "stored_screen_types": dict(sorted(types.items())),
+        "generator_fields": dict(sorted(generators.items())),
+        "precomputed_batches": batches,
+        "without_source_id": unmapped,
+        "missing_source_assignments": sorted(set(assignments) - set(mapping)),
+        "unknown_source_ids": sorted(set(mapping) - set(assignments)),
+        "source_mapping": dict(sorted(mapping.items())),
+    }
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--source-dir", type=Path, required=True)
-    parser.add_argument("--write", action="store_true")
+    parser.add_argument("--trainer", type=Path, default=Path(__file__).resolve().parents[1])
+    parser.add_argument("--source", type=Path, required=True)
     args = parser.parse_args()
-    lessons = load_lessons()
-    errors, missing, deferred, rows, uids = [], [], [], [], set()
-    class_ids = [c["id"] for c in lessons]
-    if len(class_ids) != len(set(class_ids)):
-        errors.append("Duplicate masterclass IDs")
-    for number in range(1, 25):
-        source = json.loads((args.source_dir / f"master-class-{number:02d}.json").read_text())
-        expected = {p["id"]: p for p in source["practices"]}
-        matches = [c for c in lessons if c["id"] == number]
-        if len(matches) != 1:
-            errors.append(f"Expected exactly one class {number}")
-            continue
-        activities = matches[0]["practices"]
-        ids = [p["id"] for p in activities]
-        if len(ids) != len(set(ids)):
-            errors.append(f"Class {number}: duplicate numeric practice IDs")
-        found, counts = set(), Counter()
-        for practice in activities:
-            source_id = practice.get("source_practice_id")
-            if not source_id:
-                continue
-            if source_id not in expected:
-                errors.append(f"Class {number}: unknown/misplaced source assignment {source_id}")
-                continue
-            found.add(source_id)
-            uid = practice.get("practice_uid", source_id)
-            if uid in uids:
-                errors.append(f"Duplicate activity UID: {uid}")
-            uids.add(uid)
-            for field, value in expected[source_id]["info"].items():
-                if practice.get("info", {}).get(field) != value:
-                    errors.append(f"{uid}: mismatched source Info field {field}")
-            if practice.get("implementation_status") == "deferred":
-                deferred.append(uid)
-                counts["deferred"] += 1
-            elif practice.get("optional", False):
-                counts["optional"] += 1
-            elif practice["practiceType"] == "GUIDED_PRACTICE":
-                counts["manual"] += 1
-            else:
-                counts["interactive"] += 1
-        absent = sorted(set(expected) - found)
-        missing.extend(absent)
-        rows.append({"masterclass": number, "source_assignments": len(expected),
-                     "represented": len(found), "missing": absent,
-                     "activity_counts": dict(counts), "entries": len(activities)})
-    result = {"notice": "Coverage and exact source citations only; not audio verification or automatic assessment of manual work.",
-              "classes": rows, "source_assignments": sum(r["source_assignments"] for r in rows),
-              "represented": sum(r["represented"] for r in rows), "missing": missing,
-              "deferred": deferred, "errors": errors,
-              "total_app_entries_including_tests_utilities": sum(len(c["practices"]) for c in lessons)}
-    if args.write:
-        destination = ROOT / "docs/CURRICULUM_COVERAGE.json"
-        destination.write_text(json.dumps(result, indent=2) + "\n")
-        lines = ["# Numbered-course coverage audit", "", result["notice"], "",
-                 f"Represented: **{result['represented']}/{result['source_assignments']} source assignments**.",
-                 f"Missing: **{len(missing)}**. Explicitly deferred: **{len(deferred)}**. Validation errors: **{len(errors)}**.",
-                 "", "Multiple app variants can refer to one source assignment. Optional adaptations are not source requirements and do not block completion.",
-                 "", "| Class | Source coverage | Interactive | Manual | Optional | Pending |", "| --- | --- | ---: | ---: | ---: | ---: |"]
-        for row in rows:
-            count = row["activity_counts"]
-            lines.append(f"| {row['masterclass']:02d} | {row['represented']}/{row['source_assignments']} | "
-                         f"{count.get('interactive', 0)} | {count.get('manual', 0)} | {count.get('optional', 0)} | {count.get('deferred', 0)} |")
-        if deferred:
-            lines += ["", "## Still unresolved", ""] + [f"- `{uid}`" for uid in deferred]
-            lines += ["", "These class-12 guitar-team variants have no settled source note collection. They are shown as pending, not generated from guessed pitches."]
-        if missing:
-            lines += ["", "## Missing source assignments", ""] + [f"- `{uid}`" for uid in missing]
-        if errors:
-            lines += ["", "## Validation errors", ""] + [f"- {message}" for message in errors]
-        lines += ["", "Manual logs record participation, not verified correctness. Final recall is checked self-report, not microphone grading. All source interpretations remain text-supported/audio-unverified."]
-        (ROOT / "docs/CURRICULUM_COVERAGE.md").write_text("\n".join(lines) + "\n")
-    print(json.dumps(result, indent=2))
-    raise SystemExit(1 if missing or errors else 0)
+    print(json.dumps(audit(args.trainer, args.source), indent=2))
 
 
 if __name__ == "__main__":

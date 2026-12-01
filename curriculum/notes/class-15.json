@@ -1,0 +1,236 @@
+{
+  "2": {
+    "app_adaptations": [
+      "App adaptation: manual acknowledgement records only review/practice of this guidance, not a scored response, passed verification round, health assessment or proof of pitch mastery.",
+      "Readiness guidance only: be rested and alert for ordinary practice. No medical test, drug mechanism, recovery interval, lifestyle schedule or eligibility criterion is inferred, and no earlier drill set is automatically reissued."
+    ],
+    "audience": [
+      "all learners"
+    ],
+    "completion": {
+      "details": null,
+      "kind": "ongoing"
+    },
+    "correction": null,
+    "evidence": [
+      {
+        "end": 720.65,
+        "quote": " We have to be properly rested.",
+        "segment_id": 131,
+        "start": 717.49
+      },
+      {
+        "end": 723.29,
+        "quote": " I said earlier, if you want to practice best,",
+        "segment_id": 132,
+        "start": 720.75
+      },
+      {
+        "end": 724.51,
+        "quote": " you have to be alert.",
+        "segment_id": 133,
+        "start": 723.51
+      },
+      {
+        "end": 726.43,
+        "quote": " You can't sit there and be half falling asleep",
+        "segment_id": 134,
+        "start": 724.69
+      },
+      {
+        "end": 728.75,
+        "quote": " and expect that you're going to train your ear",
+        "segment_id": 135,
+        "start": 726.43
+      },
+      {
+        "end": 731.35,
+        "quote": " because the ear just won't hear if it's sleepy.",
+        "segment_id": 136,
+        "start": 728.75
+      },
+      {
+        "end": 735.11,
+        "quote": " We have to be properly nourished.",
+        "segment_id": 137,
+        "start": 732.17
+      },
+      {
+        "end": 742.19,
+        "quote": " We have to have proper exercise, proper recreation, relaxation, meditation, anything that helps",
+        "segment_id": 138,
+        "start": 735.11
+      },
+      {
+        "end": 751.03,
+        "quote": " in improving the awareness of the musician as a whole will improve the awareness of pitch,",
+        "segment_id": 139,
+        "start": 743.03
+      },
+      {
+        "end": 757.17,
+        "quote": " the awareness of musical processes, and everything that has to do with music.",
+        "segment_id": 140,
+        "start": 752.05
+      }
+    ],
+    "implementation_decisions": [
+      "Represent readiness guidance, not the lecture’s drug mechanism claims, as the usable task.",
+      "App adaptation: manual acknowledgement records only review/practice of this guidance, not a scored response, passed verification round, health assessment or proof of pitch mastery.",
+      "Readiness guidance only: be rested and alert for ordinary practice. No medical test, drug mechanism, recovery interval, lifestyle schedule or eligibility criterion is inferred, and no earlier drill set is automatically reissued."
+    ],
+    "info": {
+      "app_adaptations": [
+        "App adaptation: manual acknowledgement records only review/practice of this guidance, not a scored response, passed verification round, health assessment or proof of pitch mastery.",
+        "Readiness guidance only: be rested and alert for ordinary practice. No medical test, drug mechanism, recovery interval, lifestyle schedule or eligibility criterion is inferred, and no earlier drill set is automatically reissued."
+      ],
+      "audience": [
+        "all learners"
+      ],
+      "completion": {
+        "details": null,
+        "kind": "ongoing"
+      },
+      "correction": null,
+      "evidence": [
+        {
+          "end": 720.65,
+          "quote": " We have to be properly rested.",
+          "segment_id": 131,
+          "start": 717.49
+        },
+        {
+          "end": 723.29,
+          "quote": " I said earlier, if you want to practice best,",
+          "segment_id": 132,
+          "start": 720.75
+        },
+        {
+          "end": 724.51,
+          "quote": " you have to be alert.",
+          "segment_id": 133,
+          "start": 723.51
+        },
+        {
+          "end": 726.43,
+          "quote": " You can't sit there and be half falling asleep",
+          "segment_id": 134,
+          "start": 724.69
+        },
+        {
+          "end": 728.75,
+          "quote": " and expect that you're going to train your ear",
+          "segment_id": 135,
+          "start": 726.43
+        },
+        {
+          "end": 731.35,
+          "quote": " because the ear just won't hear if it's sleepy.",
+          "segment_id": 136,
+          "start": 728.75
+        },
+        {
+          "end": 735.11,
+          "quote": " We have to be properly nourished.",
+          "segment_id": 137,
+          "start": 732.17
+        },
+        {
+          "end": 742.19,
+          "quote": " We have to have proper exercise, proper recreation, relaxation, meditation, anything that helps",
+          "segment_id": 138,
+          "start": 735.11
+        },
+        {
+          "end": 751.03,
+          "quote": " in improving the awareness of the musician as a whole will improve the awareness of pitch,",
+          "segment_id": 139,
+          "start": 743.03
+        },
+        {
+          "end": 757.17,
+          "quote": " the awareness of musical processes, and everything that has to do with music.",
+          "segment_id": 140,
+          "start": 752.05
+        }
+      ],
+      "implementation_decisions": [
+        "Represent readiness guidance, not the lecture’s drug mechanism claims, as the usable task.",
+        "App adaptation: manual acknowledgement records only review/practice of this guidance, not a scored response, passed verification round, health assessment or proof of pitch mastery.",
+        "Readiness guidance only: be rested and alert for ordinary practice. No medical test, drug mechanism, recovery interval, lifestyle schedule or eligibility criterion is inferred, and no earlier drill set is automatically reissued."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "Be properly rested and alert rather than half falling asleep during ear training.\nThe instructor also encourages nourishment, exercise, recreation, relaxation and meditation as whole-musician support, without a prescribed regimen.\n\nApp adaptation: manual acknowledgement records only review/practice of this guidance, not a scored response, passed verification round, health assessment or proof of pitch mastery.\n\nReadiness guidance only: be rested and alert for ordinary practice. No medical test, drug mechanism, recovery interval, lifestyle schedule or eligibility criterion is inferred, and no earlier drill set is automatically reissued.",
+      "materials": {},
+      "prerequisites": [],
+      "presentation": "Preparation for ordinary practice, not a note-identification trial.",
+      "purpose": "Find the practical readiness guidance, separately from the lecture's medical and drug-related claims.",
+      "relationship": "continued",
+      "response": "Approach practice alert; no response is scored.",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Practice readiness",
+      "source_audio": "David Lucas Burge - Master Class 15 - The Perfect Pitch Ear Training SuperCourse Unlisted [sxJDC_P1TQE].mp3",
+      "source_instructions": [
+        "Be properly rested and alert rather than half falling asleep during ear training.",
+        "The instructor also encourages nourishment, exercise, recreation, relaxation and meditation as whole-musician support, without a prescribed regimen."
+      ],
+      "source_lesson_id": "master-class-15",
+      "source_order": 1,
+      "source_practice_group": "master-class-15-p01",
+      "source_practice_id": "master-class-15-p01",
+      "source_sha256": "871edce1a80858b31abaf8462969991aa1d1717b74ba9227a1b2558c11c63610",
+      "source_windows": [
+        {
+          "description": "Be rested and alert rather than falling asleep during practice.",
+          "end": 731.35,
+          "start": 717.49
+        },
+        {
+          "description": "General nourishment, exercise, recreation, relaxation and meditation guidance; no prescribed regimen.",
+          "end": 757.17,
+          "start": 732.17
+        }
+      ],
+      "uncertainties": [
+        "No readiness test, timing prescription or pass criterion is supplied."
+      ]
+    },
+    "instructions": "Be properly rested and alert rather than half falling asleep during ear training.\nThe instructor also encourages nourishment, exercise, recreation, relaxation and meditation as whole-musician support, without a prescribed regimen.\n\nApp adaptation: manual acknowledgement records only review/practice of this guidance, not a scored response, passed verification round, health assessment or proof of pitch mastery.\n\nReadiness guidance only: be rested and alert for ordinary practice. No medical test, drug mechanism, recovery interval, lifestyle schedule or eligibility criterion is inferred, and no earlier drill set is automatically reissued.",
+    "materials": {},
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [],
+    "presentation": "Preparation for ordinary practice, not a note-identification trial.",
+    "relationship": "continued",
+    "response": "Approach practice alert; no response is scored.",
+    "skill": "Practice readiness",
+    "sourceInfo": {
+      "purpose": "Find the practical readiness guidance, separately from the lecture's medical and drug-related claims.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 15 - The Perfect Pitch Ear Training SuperCourse Unlisted [sxJDC_P1TQE].mp3",
+      "source_lesson_id": "master-class-15",
+      "source_windows": [
+        {
+          "description": "Be rested and alert rather than falling asleep during practice.",
+          "end": 731.35,
+          "start": 717.49
+        },
+        {
+          "description": "General nourishment, exercise, recreation, relaxation and meditation guidance; no prescribed regimen.",
+          "end": 757.17,
+          "start": 732.17
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "Be properly rested and alert rather than half falling asleep during ear training.",
+      "The instructor also encourages nourishment, exercise, recreation, relaxation and meditation as whole-musician support, without a prescribed regimen."
+    ],
+    "source_order": 1,
+    "source_practice_group": "master-class-15-p01",
+    "source_sha256": "871edce1a80858b31abaf8462969991aa1d1717b74ba9227a1b2558c11c63610",
+    "uncertainties": [
+      "No readiness test, timing prescription or pass criterion is supplied."
+    ]
+  }
+}

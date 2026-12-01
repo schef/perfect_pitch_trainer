@@ -1,0 +1,650 @@
+{
+  "2": {
+    "completion": {
+      "details": "Be able to sing any qualifying pair bottom-up. No 20-consecutive verification round is assigned in this lesson.",
+      "kind": "ability_demonstrated"
+    },
+    "correction": "If the bottom tone cannot be heard, play it separately, then play both together and listen for it again.",
+    "implementation_decisions": [
+      "Preserve self-checking singing. A Next click cannot establish correctness.",
+      "Do not back-port the class-06 verification rule into this introductory assignment."
+    ],
+    "info": {
+      "completion": {
+        "details": "Be able to sing any qualifying pair bottom-up. No 20-consecutive verification round is assigned in this lesson.",
+        "kind": "ability_demonstrated"
+      },
+      "correction": "If the bottom tone cannot be heard, play it separately, then play both together and listen for it again.",
+      "implementation_decisions": [
+        "Preserve self-checking singing. A Next click cannot establish correctness.",
+        "Do not back-port the class-06 verification rule into this introductory assignment."
+      ],
+      "purpose": "Hear both components of a simultaneous two-tone sound.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 05 - The Perfect Pitch Ear Training SuperCourse Unlisted [yIICRXtdnac].mp3",
+      "source_instructions": [
+        "Play together any two white keys separated by one intervening white key, for example E/G, F/A or G/B.",
+        "Listen to each component, including the easily missed bottom tone, then sing both from bottom to top.",
+        "Do not name the notes at this stage; take your time and work until you can sing any such pair."
+      ],
+      "source_lesson_id": "master-class-05",
+      "source_windows": [
+        {
+          "description": "White-key thirds, harmonic presentation, bottom-up singing and isolated-bottom correction.",
+          "end": 2276.01,
+          "start": 2149.42
+        }
+      ],
+      "uncertainties": [
+        "No exact MIDI bounds, random distribution, tempo, cents tolerance or fixed pass count is prescribed.",
+        "The approximate middle-range guidance is not a hard note-pool formula."
+      ]
+    },
+    "source_instructions": [
+      "Play together any two white keys separated by one intervening white key, for example E/G, F/A or G/B.",
+      "Listen to each component, including the easily missed bottom tone, then sing both from bottom to top.",
+      "Do not name the notes at this stage; take your time and work until you can sing any such pair."
+    ],
+    "uncertainties": [
+      "No exact MIDI bounds, random distribution, tempo, cents tolerance or fixed pass count is prescribed.",
+      "The approximate middle-range guidance is not a hard note-pool formula."
+    ]
+  },
+  "3": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "Use your actual six open guitar strings and identify string identity by ear, with minimal peeking and relative-pitch clues allowed. Tuning is unspecified here; no standard/alternate tuning, MIDI inventory or strict no-touch test is invented. No numeric verification threshold is added."
+    ],
+    "audience": [
+      "solo guitarists"
+    ],
+    "completion": {
+      "details": "Know the six strings by ear; no numerical round specified.",
+      "kind": "ability_demonstrated"
+    },
+    "correction": null,
+    "evidence": [
+      {
+        "end": 2327.45,
+        "quote": "just learn the strings on",
+        "segment_id": 390,
+        "start": 2321.93
+      },
+      {
+        "end": 2334.09,
+        "quote": "your guitar by ear. Just the six open strings. That's all.",
+        "segment_id": 391,
+        "start": 2327.45
+      },
+      {
+        "end": 2338.95,
+        "quote": "Without peaking too much, just play a string at random and see if you",
+        "segment_id": 392,
+        "start": 2334.09
+      },
+      {
+        "end": 2343.77,
+        "quote": "can tell which one it is.",
+        "segment_id": 393,
+        "start": 2338.95
+      },
+      {
+        "end": 2365.53,
+        "quote": "and say that you're naming the strings by relative pitch. Don't worry",
+        "segment_id": 397,
+        "start": 2359.73
+      },
+      {
+        "end": 2378.37,
+        "quote": "All that is absolutely fine. Just learn your strings plain",
+        "segment_id": 399,
+        "start": 2371.41
+      }
+    ],
+    "implementation_decisions": [
+      "Specify string recognition rather than inventing a chromatic keyboard pool or a strict no-touch test.",
+      "Do not infer an alternate tuning policy or force a numeric pass count."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "Use your actual six open guitar strings and identify string identity by ear, with minimal peeking and relative-pitch clues allowed. Tuning is unspecified here; no standard/alternate tuning, MIDI inventory or strict no-touch test is invented. No numeric verification threshold is added."
+      ],
+      "audience": [
+        "solo guitarists"
+      ],
+      "completion": {
+        "details": "Know the six strings by ear; no numerical round specified.",
+        "kind": "ability_demonstrated"
+      },
+      "correction": null,
+      "evidence": [
+        {
+          "end": 2327.45,
+          "quote": "just learn the strings on",
+          "segment_id": 390,
+          "start": 2321.93
+        },
+        {
+          "end": 2334.09,
+          "quote": "your guitar by ear. Just the six open strings. That's all.",
+          "segment_id": 391,
+          "start": 2327.45
+        },
+        {
+          "end": 2338.95,
+          "quote": "Without peaking too much, just play a string at random and see if you",
+          "segment_id": 392,
+          "start": 2334.09
+        },
+        {
+          "end": 2343.77,
+          "quote": "can tell which one it is.",
+          "segment_id": 393,
+          "start": 2338.95
+        },
+        {
+          "end": 2365.53,
+          "quote": "and say that you're naming the strings by relative pitch. Don't worry",
+          "segment_id": 397,
+          "start": 2359.73
+        },
+        {
+          "end": 2378.37,
+          "quote": "All that is absolutely fine. Just learn your strings plain",
+          "segment_id": 399,
+          "start": 2371.41
+        }
+      ],
+      "id": "master-class-05-p02",
+      "implementation_decisions": [
+        "Specify string recognition rather than inventing a chromatic keyboard pool or a strict no-touch test.",
+        "Do not infer an alternate tuning policy or force a numeric pass count."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "Without peeking too much, play an open string at random and identify which string it is.\n\nLearn all six open strings; relative pitch or a familiar pattern to their sound is acceptable.\n\nSource presentation: One randomly chosen open string, self-played with minimal looking.\n\nSource response: Identify the string by ear.\n\nSource completion (manual, not an app grade): {\"kind\": \"ability_demonstrated\", \"details\": \"Know the six strings by ear; no numerical round specified.\"}\n\nSource uncertainty: Standard tuning is not explicitly prescribed here; source names D and G as examples.\n\nSource uncertainty: No correction procedure or precise completion test is stated for this exercise.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nUse your actual six open guitar strings and identify string identity by ear, with minimal peeking and relative-pitch clues allowed. Tuning is unspecified here; no standard/alternate tuning, MIDI inventory or strict no-touch test is invented. No numeric verification threshold is added.",
+      "materials": {
+        "instrument": "guitar",
+        "note_pool": "the learner's six open strings",
+        "tuning": null
+      },
+      "name": "Solo guitar: recognize the six open strings",
+      "prerequisites": [],
+      "presentation": "One randomly chosen open string, self-played with minimal looking.",
+      "purpose": "Know the guitar's open strings by ear.",
+      "relationship": "introduced",
+      "response": "Identify the string by ear.",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Know the guitar's open strings by ear.",
+      "source_audio": "David Lucas Burge - Master Class 05 - The Perfect Pitch Ear Training SuperCourse Unlisted [yIICRXtdnac].mp3",
+      "source_instructions": [
+        "Without peeking too much, play an open string at random and identify which string it is.",
+        "Learn all six open strings; relative pitch or a familiar pattern to their sound is acceptable."
+      ],
+      "source_lesson_id": "master-class-05",
+      "source_order": 2,
+      "source_practice_group": "master-class-05-p02",
+      "source_practice_id": "master-class-05-p02",
+      "source_sha256": "ffd9790b76043e2886e98c6c126bc7c8c5dd882bb1fa31f04fa23c5a51240a85",
+      "source_windows": [
+        {
+          "description": "Learn six open strings by ear with minimal peeking; relative pitch is fine.",
+          "end": 2383.37,
+          "start": 2321.93
+        }
+      ],
+      "uncertainties": [
+        "Standard tuning is not explicitly prescribed here; source names D and G as examples.",
+        "No correction procedure or precise completion test is stated for this exercise."
+      ]
+    },
+    "instructions": "Without peeking too much, play an open string at random and identify which string it is.\n\nLearn all six open strings; relative pitch or a familiar pattern to their sound is acceptable.\n\nSource presentation: One randomly chosen open string, self-played with minimal looking.\n\nSource response: Identify the string by ear.\n\nSource completion (manual, not an app grade): {\"kind\": \"ability_demonstrated\", \"details\": \"Know the six strings by ear; no numerical round specified.\"}\n\nSource uncertainty: Standard tuning is not explicitly prescribed here; source names D and G as examples.\n\nSource uncertainty: No correction procedure or precise completion test is stated for this exercise.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nUse your actual six open guitar strings and identify string identity by ear, with minimal peeking and relative-pitch clues allowed. Tuning is unspecified here; no standard/alternate tuning, MIDI inventory or strict no-touch test is invented. No numeric verification threshold is added.",
+    "materials": {
+      "instrument": "guitar",
+      "note_pool": "the learner's six open strings",
+      "tuning": null
+    },
+    "name": "Solo guitar: recognize the six open strings",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [],
+    "presentation": "One randomly chosen open string, self-played with minimal looking.",
+    "relationship": "introduced",
+    "response": "Identify the string by ear.",
+    "skill": "Know the guitar's open strings by ear.",
+    "sourceInfo": {
+      "purpose": "Know the guitar's open strings by ear.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 05 - The Perfect Pitch Ear Training SuperCourse Unlisted [yIICRXtdnac].mp3",
+      "source_lesson_id": "master-class-05",
+      "source_windows": [
+        {
+          "description": "Learn six open strings by ear with minimal peeking; relative pitch is fine.",
+          "end": 2383.37,
+          "start": 2321.93
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "Without peeking too much, play an open string at random and identify which string it is.",
+      "Learn all six open strings; relative pitch or a familiar pattern to their sound is acceptable."
+    ],
+    "source_order": 2,
+    "source_practice_group": "master-class-05-p02",
+    "source_sha256": "ffd9790b76043e2886e98c6c126bc7c8c5dd882bb1fa31f04fa23c5a51240a85",
+    "uncertainties": [
+      "Standard tuning is not explicitly prescribed here; source names D and G as examples.",
+      "No correction procedure or precise completion test is stated for this exercise."
+    ]
+  },
+  "4": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "Conditional live-guitar thirds exercise for players who can form them: sound two pitches together on different strings and sing bottom-up. Four/three semitones describe major/minor-third pitch distance, not a required same-string performance fingering. No exact fingering, tuning, white-key pool, required note pairs or separate course purchase is inferred."
+    ],
+    "audience": [
+      "solo guitarists able to form thirds"
+    ],
+    "completion": {
+      "details": "Do the referenced thirds-unlocking exercise; no separate numerical threshold is given.",
+      "kind": "ability_demonstrated"
+    },
+    "correction": "As the referenced keyboard exercise: isolate a hard-to-hear component, then listen to the combined sound again.",
+    "evidence": [
+      {
+        "end": 2388.51,
+        "quote": "if you've had some relative pitch training, then you know how to play major and minor",
+        "segment_id": 401,
+        "start": 2383.99
+      },
+      {
+        "end": 2394.11,
+        "quote": "thirds like we're doing here. You can do the same thing on your guitar.",
+        "segment_id": 402,
+        "start": 2388.51
+      },
+      {
+        "end": 2413.55,
+        "quote": "when you have two tones separated by four frets,",
+        "segment_id": 406,
+        "start": 2410.55
+      },
+      {
+        "end": 2417.75,
+        "quote": "when you have two tones separated by three frets,",
+        "segment_id": 408,
+        "start": 2414.67
+      },
+      {
+        "end": 2425.45,
+        "quote": "on one string and another tone on another string,",
+        "segment_id": 412,
+        "start": 2423.09
+      },
+      {
+        "end": 2427.47,
+        "quote": "because I want you to hear your tones together.",
+        "segment_id": 413,
+        "start": 2425.59
+      },
+      {
+        "end": 2431.11,
+        "quote": "And then sing from the bottom up.",
+        "segment_id": 415,
+        "start": 2429.39
+      }
+    ],
+    "implementation_decisions": [
+      "Do not copy the keyboard white-key restriction into this guitar variant.",
+      "The same-string fret explanation defines pitch distance, not the simultaneous performance fingering."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "Conditional live-guitar thirds exercise for players who can form them: sound two pitches together on different strings and sing bottom-up. Four/three semitones describe major/minor-third pitch distance, not a required same-string performance fingering. No exact fingering, tuning, white-key pool, required note pairs or separate course purchase is inferred."
+      ],
+      "audience": [
+        "solo guitarists able to form thirds"
+      ],
+      "completion": {
+        "details": "Do the referenced thirds-unlocking exercise; no separate numerical threshold is given.",
+        "kind": "ability_demonstrated"
+      },
+      "correction": "As the referenced keyboard exercise: isolate a hard-to-hear component, then listen to the combined sound again.",
+      "evidence": [
+        {
+          "end": 2388.51,
+          "quote": "if you've had some relative pitch training, then you know how to play major and minor",
+          "segment_id": 401,
+          "start": 2383.99
+        },
+        {
+          "end": 2394.11,
+          "quote": "thirds like we're doing here. You can do the same thing on your guitar.",
+          "segment_id": 402,
+          "start": 2388.51
+        },
+        {
+          "end": 2413.55,
+          "quote": "when you have two tones separated by four frets,",
+          "segment_id": 406,
+          "start": 2410.55
+        },
+        {
+          "end": 2417.75,
+          "quote": "when you have two tones separated by three frets,",
+          "segment_id": 408,
+          "start": 2414.67
+        },
+        {
+          "end": 2425.45,
+          "quote": "on one string and another tone on another string,",
+          "segment_id": 412,
+          "start": 2423.09
+        },
+        {
+          "end": 2427.47,
+          "quote": "because I want you to hear your tones together.",
+          "segment_id": 413,
+          "start": 2425.59
+        },
+        {
+          "end": 2431.11,
+          "quote": "And then sing from the bottom up.",
+          "segment_id": 415,
+          "start": 2429.39
+        }
+      ],
+      "id": "master-class-05-p03",
+      "implementation_decisions": [
+        "Do not copy the keyboard white-key restriction into this guitar variant.",
+        "The same-string fret explanation defines pitch distance, not the simultaneous performance fingering."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "If you know how to form major and minor thirds, do the same unlocking exercise on guitar.\n\nMajor thirds span four frets in pitch and minor thirds three; sound the two pitches on separate strings so they occur together.\n\nSing from the bottom up.\n\nSource presentation: Two tones simultaneously on different strings.\n\nSource response: Sing lower then upper.\n\nSource correction: As the referenced keyboard exercise: isolate a hard-to-hear component, then listen to the combined sound again.\n\nSource completion (manual, not an app grade): {\"kind\": \"ability_demonstrated\", \"details\": \"Do the referenced thirds-unlocking exercise; no separate numerical threshold is given.\"}\n\nSource uncertainty: No compulsory specific fingerings or note pairs are supplied.\n\nSource uncertainty: The passage is conditional on knowing thirds, not an instruction to buy or complete the separate Relative Pitch Course.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nConditional live-guitar thirds exercise for players who can form them: sound two pitches together on different strings and sing bottom-up. Four/three semitones describe major/minor-third pitch distance, not a required same-string performance fingering. No exact fingering, tuning, white-key pool, required note pairs or separate course purchase is inferred.",
+      "materials": {
+        "instrument": "guitar",
+        "intervals": [
+          "major third (four semitones)",
+          "minor third (three semitones)"
+        ],
+        "note_pool": "not restricted to keyboard white keys",
+        "register": "medium first; guitar range may quickly expand to the whole fretboard"
+      },
+      "name": "Solo guitar: unlock major and minor thirds",
+      "prerequisites": [
+        "ability to form major and minor thirds on separate guitar strings"
+      ],
+      "presentation": "Two tones simultaneously on different strings.",
+      "purpose": "Separate and sing two simultaneously sounding guitar tones.",
+      "relationship": "introduced",
+      "response": "Sing lower then upper.",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Separate and sing two simultaneously sounding guitar tones.",
+      "source_audio": "David Lucas Burge - Master Class 05 - The Perfect Pitch Ear Training SuperCourse Unlisted [yIICRXtdnac].mp3",
+      "source_instructions": [
+        "If you know how to form major and minor thirds, do the same unlocking exercise on guitar.",
+        "Major thirds span four frets in pitch and minor thirds three; sound the two pitches on separate strings so they occur together.",
+        "Sing from the bottom up."
+      ],
+      "source_lesson_id": "master-class-05",
+      "source_order": 3,
+      "source_practice_group": "master-class-05-p03",
+      "source_practice_id": "master-class-05-p03",
+      "source_sha256": "ffd9790b76043e2886e98c6c126bc7c8c5dd882bb1fa31f04fa23c5a51240a85",
+      "source_windows": [
+        {
+          "description": "Guitar thirds span three/four semitones, sounding on separate strings; sing bottom-up.",
+          "end": 2431.11,
+          "start": 2383.99
+        }
+      ],
+      "uncertainties": [
+        "No compulsory specific fingerings or note pairs are supplied.",
+        "The passage is conditional on knowing thirds, not an instruction to buy or complete the separate Relative Pitch Course."
+      ]
+    },
+    "instructions": "If you know how to form major and minor thirds, do the same unlocking exercise on guitar.\n\nMajor thirds span four frets in pitch and minor thirds three; sound the two pitches on separate strings so they occur together.\n\nSing from the bottom up.\n\nSource presentation: Two tones simultaneously on different strings.\n\nSource response: Sing lower then upper.\n\nSource correction: As the referenced keyboard exercise: isolate a hard-to-hear component, then listen to the combined sound again.\n\nSource completion (manual, not an app grade): {\"kind\": \"ability_demonstrated\", \"details\": \"Do the referenced thirds-unlocking exercise; no separate numerical threshold is given.\"}\n\nSource uncertainty: No compulsory specific fingerings or note pairs are supplied.\n\nSource uncertainty: The passage is conditional on knowing thirds, not an instruction to buy or complete the separate Relative Pitch Course.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nConditional live-guitar thirds exercise for players who can form them: sound two pitches together on different strings and sing bottom-up. Four/three semitones describe major/minor-third pitch distance, not a required same-string performance fingering. No exact fingering, tuning, white-key pool, required note pairs or separate course purchase is inferred.",
+    "materials": {
+      "instrument": "guitar",
+      "intervals": [
+        "major third (four semitones)",
+        "minor third (three semitones)"
+      ],
+      "note_pool": "not restricted to keyboard white keys",
+      "register": "medium first; guitar range may quickly expand to the whole fretboard"
+    },
+    "name": "Solo guitar: unlock major and minor thirds",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [
+      "ability to form major and minor thirds on separate guitar strings"
+    ],
+    "presentation": "Two tones simultaneously on different strings.",
+    "relationship": "introduced",
+    "response": "Sing lower then upper.",
+    "skill": "Separate and sing two simultaneously sounding guitar tones.",
+    "sourceInfo": {
+      "purpose": "Separate and sing two simultaneously sounding guitar tones.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 05 - The Perfect Pitch Ear Training SuperCourse Unlisted [yIICRXtdnac].mp3",
+      "source_lesson_id": "master-class-05",
+      "source_windows": [
+        {
+          "description": "Guitar thirds span three/four semitones, sounding on separate strings; sing bottom-up.",
+          "end": 2431.11,
+          "start": 2383.99
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "If you know how to form major and minor thirds, do the same unlocking exercise on guitar.",
+      "Major thirds span four frets in pitch and minor thirds three; sound the two pitches on separate strings so they occur together.",
+      "Sing from the bottom up."
+    ],
+    "source_order": 3,
+    "source_practice_group": "master-class-05-p03",
+    "source_sha256": "ffd9790b76043e2886e98c6c126bc7c8c5dd882bb1fa31f04fa23c5a51240a85",
+    "uncertainties": [
+      "No compulsory specific fingerings or note pairs are supplied.",
+      "The passage is conditional on knowing thirds, not an instruction to buy or complete the separate Relative Pitch Course."
+    ]
+  },
+  "5": {
+    "app_adaptations": [
+      "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "This is an available instrumental meditation technique, not a compulsory extra exercise for every keyboardist/guitarist. Preserve reference-first order: hear instrument C, imagine, sing, hear/check again, then D. These are the player’s instrument-relative C/D, not necessarily concert C/D. Preserve the source clarinet/trumpet example without deriving any written/concert mapping, octave or tolerance."
+    ],
+    "audience": [
+      "solo instrumentalists",
+      "musicians choosing this technique"
+    ],
+    "completion": {
+      "details": "Practice the C/D meditation; no count, accuracy threshold or verification round prescribed in this lesson.",
+      "kind": "practice_assignment"
+    },
+    "correction": "Listen to the instrument pitch again after singing; no additional correction algorithm is stated here.",
+    "evidence": [
+      {
+        "end": 2476.29,
+        "quote": "just listen carefully to C and D and sing them very consciously",
+        "segment_id": 425,
+        "start": 2465.27
+      },
+      {
+        "end": 2481.07,
+        "quote": "Listen to C on your instrument.",
+        "segment_id": 428,
+        "start": 2478.95
+      },
+      {
+        "end": 2494.57,
+        "quote": "Then hear the pitch in your own mind.",
+        "segment_id": 431,
+        "start": 2492.13
+      },
+      {
+        "end": 2503.93,
+        "quote": "Imagine the pitch. Then sing the pitch, and then listen to the pitch again.",
+        "segment_id": 432,
+        "start": 2495.37
+      },
+      {
+        "end": 2512.37,
+        "quote": "Repeat this with D. We're just using C and D right now.",
+        "segment_id": 433,
+        "start": 2504.55
+      },
+      {
+        "end": 2518.73,
+        "quote": "we're using the C and D on our own instrument. We're not concerned with concert pitches of C and D.",
+        "segment_id": 434,
+        "start": 2512.53
+      }
+    ],
+    "implementation_decisions": [
+      "Keep reference-first order distinct from later recall-first meditation.",
+      "Treat this as an alternative available technique, not a compulsory extra drill for every keyboardist and guitarist."
+    ],
+    "info": {
+      "app_adaptations": [
+        "Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+        "This is an available instrumental meditation technique, not a compulsory extra exercise for every keyboardist/guitarist. Preserve reference-first order: hear instrument C, imagine, sing, hear/check again, then D. These are the player’s instrument-relative C/D, not necessarily concert C/D. Preserve the source clarinet/trumpet example without deriving any written/concert mapping, octave or tolerance."
+      ],
+      "audience": [
+        "solo instrumentalists",
+        "musicians choosing this technique"
+      ],
+      "completion": {
+        "details": "Practice the C/D meditation; no count, accuracy threshold or verification round prescribed in this lesson.",
+        "kind": "practice_assignment"
+      },
+      "correction": "Listen to the instrument pitch again after singing; no additional correction algorithm is stated here.",
+      "evidence": [
+        {
+          "end": 2476.29,
+          "quote": "just listen carefully to C and D and sing them very consciously",
+          "segment_id": 425,
+          "start": 2465.27
+        },
+        {
+          "end": 2481.07,
+          "quote": "Listen to C on your instrument.",
+          "segment_id": 428,
+          "start": 2478.95
+        },
+        {
+          "end": 2494.57,
+          "quote": "Then hear the pitch in your own mind.",
+          "segment_id": 431,
+          "start": 2492.13
+        },
+        {
+          "end": 2503.93,
+          "quote": "Imagine the pitch. Then sing the pitch, and then listen to the pitch again.",
+          "segment_id": 432,
+          "start": 2495.37
+        },
+        {
+          "end": 2512.37,
+          "quote": "Repeat this with D. We're just using C and D right now.",
+          "segment_id": 433,
+          "start": 2504.55
+        },
+        {
+          "end": 2518.73,
+          "quote": "we're using the C and D on our own instrument. We're not concerned with concert pitches of C and D.",
+          "segment_id": 434,
+          "start": 2512.53
+        }
+      ],
+      "id": "master-class-05-p04",
+      "implementation_decisions": [
+        "Keep reference-first order distinct from later recall-first meditation.",
+        "Treat this as an alternative available technique, not a compulsory extra drill for every keyboardist and guitarist."
+      ],
+      "implementation_status": "manual_guidance",
+      "instructions": "Listen to C on your own instrument and let it soak into your ear.\n\nHear/imagine it in your mind, sing it, then listen to the instrument pitch again.\n\nRepeat with D; use C and D on your own instrument, not necessarily concert C and D.\n\nSource presentation: Instrument reference precedes imagined/sung response; this is not yet the recall-before-playing modification of class 06.\n\nSource response: Imagine then sing the heard pitch consciously.\n\nSource correction: Listen to the instrument pitch again after singing; no additional correction algorithm is stated here.\n\nSource completion (manual, not an app grade): {\"kind\": \"practice_assignment\", \"details\": \"Practice the C/D meditation; no count, accuracy threshold or verification round prescribed in this lesson.\"}\n\nSource uncertainty: No octave or exact repetition pattern is stated.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nThis is an available instrumental meditation technique, not a compulsory extra exercise for every keyboardist/guitarist. Preserve reference-first order: hear instrument C, imagine, sing, hear/check again, then D. These are the player’s instrument-relative C/D, not necessarily concert C/D. Preserve the source clarinet/trumpet example without deriving any written/concert mapping, octave or tolerance.",
+      "materials": {
+        "instrument": "own instrument",
+        "note_pool": [
+          "written/instrument C",
+          "written/instrument D"
+        ],
+        "octave": null,
+        "transposition": "B-flat clarinet/trumpet C may sound concert B-flat; explicitly acceptable"
+      },
+      "name": "Instrumentalist meditation: listen, imagine, sing C and D",
+      "prerequisites": [],
+      "presentation": "Instrument reference precedes imagined/sung response; this is not yet the recall-before-playing modification of class 06.",
+      "purpose": "Conscious listening and inner hearing before matching a pitch vocally.",
+      "relationship": "introduced",
+      "response": "Imagine then sing the heard pitch consciously.",
+      "review_status": "text_supported_audio_unverified",
+      "skill": "Conscious listening and inner hearing before matching a pitch vocally.",
+      "source_audio": "David Lucas Burge - Master Class 05 - The Perfect Pitch Ear Training SuperCourse Unlisted [yIICRXtdnac].mp3",
+      "source_instructions": [
+        "Listen to C on your own instrument and let it soak into your ear.",
+        "Hear/imagine it in your mind, sing it, then listen to the instrument pitch again.",
+        "Repeat with D; use C and D on your own instrument, not necessarily concert C and D."
+      ],
+      "source_lesson_id": "master-class-05",
+      "source_order": 4,
+      "source_practice_group": "master-class-05-p04",
+      "source_practice_id": "master-class-05-p04",
+      "source_sha256": "ffd9790b76043e2886e98c6c126bc7c8c5dd882bb1fa31f04fa23c5a51240a85",
+      "source_windows": [
+        {
+          "description": "Reference-first C/D meditation; use instrument notes rather than concert pitches.",
+          "end": 2531.07,
+          "start": 2461.09
+        }
+      ],
+      "uncertainties": [
+        "No octave or exact repetition pattern is stated."
+      ]
+    },
+    "instructions": "Listen to C on your own instrument and let it soak into your ear.\n\nHear/imagine it in your mind, sing it, then listen to the instrument pitch again.\n\nRepeat with D; use C and D on your own instrument, not necessarily concert C and D.\n\nSource presentation: Instrument reference precedes imagined/sung response; this is not yet the recall-before-playing modification of class 06.\n\nSource response: Imagine then sing the heard pitch consciously.\n\nSource correction: Listen to the instrument pitch again after singing; no additional correction algorithm is stated here.\n\nSource completion (manual, not an app grade): {\"kind\": \"practice_assignment\", \"details\": \"Practice the C/D meditation; no count, accuracy threshold or verification round prescribed in this lesson.\"}\n\nSource uncertainty: No octave or exact repetition pattern is stated.\n\nManual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.\n\nThis is an available instrumental meditation technique, not a compulsory extra exercise for every keyboardist/guitarist. Preserve reference-first order: hear instrument C, imagine, sing, hear/check again, then D. These are the player’s instrument-relative C/D, not necessarily concert C/D. Preserve the source clarinet/trumpet example without deriving any written/concert mapping, octave or tolerance.",
+    "materials": {
+      "instrument": "own instrument",
+      "note_pool": [
+        "written/instrument C",
+        "written/instrument D"
+      ],
+      "octave": null,
+      "transposition": "B-flat clarinet/trumpet C may sound concert B-flat; explicitly acceptable"
+    },
+    "name": "Instrumentalist meditation: listen, imagine, sing C and D",
+    "phone_adaptation": "Phone-delivered adaptation. Synthesized playback replaces external instruments and partners. Configurable defaults are app choices, not additional source requirements. Singing is self-assessed.",
+    "prerequisites": [],
+    "presentation": "Instrument reference precedes imagined/sung response; this is not yet the recall-before-playing modification of class 06.",
+    "relationship": "introduced",
+    "response": "Imagine then sing the heard pitch consciously.",
+    "skill": "Conscious listening and inner hearing before matching a pitch vocally.",
+    "sourceInfo": {
+      "purpose": "Conscious listening and inner hearing before matching a pitch vocally.",
+      "review_status": "text_supported_audio_unverified",
+      "source_audio": "David Lucas Burge - Master Class 05 - The Perfect Pitch Ear Training SuperCourse Unlisted [yIICRXtdnac].mp3",
+      "source_lesson_id": "master-class-05",
+      "source_windows": [
+        {
+          "description": "Reference-first C/D meditation; use instrument notes rather than concert pitches.",
+          "end": 2531.07,
+          "start": 2461.09
+        }
+      ]
+    },
+    "source_delivery_status": "manual_guidance",
+    "source_instructions": [
+      "Listen to C on your own instrument and let it soak into your ear.",
+      "Hear/imagine it in your mind, sing it, then listen to the instrument pitch again.",
+      "Repeat with D; use C and D on your own instrument, not necessarily concert C and D."
+    ],
+    "source_order": 4,
+    "source_practice_group": "master-class-05-p04",
+    "source_sha256": "ffd9790b76043e2886e98c6c126bc7c8c5dd882bb1fa31f04fa23c5a51240a85",
+    "uncertainties": [
+      "No octave or exact repetition pattern is stated."
+    ]
+  }
+}

@@ -1,5 +1,7 @@
 extends "res://scripts/template.gd"
 
+const Interaction = preload("res://scripts/practice_interaction.gd")
+const Verification = preload("res://scripts/verification_policy.gd")
 const NAMES = ["C", "C♯", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"]
 var profile: Dictionary
 var notes: Array = []
@@ -35,16 +37,20 @@ var references = [45, 50]
 var reference_gap = 1
 var example_epoch = 0
 var intonation_ready = false
+var verification_label: RichTextLabel
+var example_profile: Dictionary = {}
 
 func init():
 	profile = Global.get_practice().phone.duplicate(true)
+	references = profile.get("reference_cycle", {}).get("notes", [45, 50]).duplicate()
+	reference_gap = int(profile.get("reference_cycle", {}).get("gap", 1))
 	previous_instrument = MidiPlayer.instrument_index
 	var saved = Global.file_data.get("phone_progress", {}).get(Global.phone_progress_key(Global.get_practice()), {})
 	colors = saved.get("colors", {}).duplicate(true)
 
 func init_header():
 	title.text = Global.get_title()
-	subtitle.text = "Phone practice · " + str(profile.mode).capitalize()
+	subtitle.text = Interaction.LABELS[profile.interaction]
 
 func text_block(text: String, node_name: String) -> RichTextLabel:
 	var body = RichTextLabel.new()
@@ -83,53 +89,54 @@ func init_scroll_array():
 	text_block(profile.instructions, "PhoneInstructions")
 	prompt = text_block("", "PhonePrompt")
 	status = text_block("", "PhoneStatus")
-	var mode = profile.mode
-	if mode == "colors":
+	verification_label = text_block("", "VerificationStatus")
+	var type = profile.interaction
+	if type == Interaction.ASSOCIATION:
 		build_colors()
-	elif mode == "freeplay":
+	elif type == Interaction.EXPLORATION:
 		build_freeplay()
-	elif mode == "tune":
+	elif type == Interaction.ADJUSTMENT:
 		action("Listen to string", "ListenString", play_tuning)
 		action("Lower pitch", "TuneDown", adjust_tuning.bind(-5.0))
 		action("Raise pitch", "TuneUp", adjust_tuning.bind(5.0))
-		check_button = action("Check against A", "Check", check_tuning)
+		check_button = action("Check against " + note_text([profile.target_midi]), "Check", check_tuning)
 		action("New tuning attempt", "Next", next_example)
-		if Global.get_practice().source_practice_id == "master-class-24-p06":
+		if profile.get("choose_timbre", false):
 			for index in MidiPlayer.INSTRUMENTS.size():
 				action(MidiPlayer.INSTRUMENTS[index].name, "Timbre%d" % index, select_timbre.bind(index))
-	elif mode == "intonation":
+	elif type == Interaction.JUDGMENT:
 		action("Play reference and test tone", "Play", play_intonation)
 		for index in 3:
 			action(["Flat", "In tune", "Sharp"][index], "Intonation%d" % index, judge_intonation.bind(index - 1))
 		action("Next example", "Next", request_next)
 	else:
 		action("Play example", "Play", play_question)
-		if mode == "speed":
+		if profile.get("timing", "manual") == "continuous":
 			action("Start / stop steady stream", "SpeedToggle", toggle_speed)
 			action("Don't know", "Skip", skip_speed)
-		if mode in ["name", "neighbors", "diminished", "speed"]:
+		if type == Interaction.NAMING:
 			build_answer_keys()
 			action("Clear answer", "Clear", clear_answer)
 		check_button = action("Check / hear separate tones", "Check", check_answer)
-		if mode not in ["name", "neighbors", "diminished", "speed"]:
+		if type in [Interaction.MEDITATION, Interaction.EXTRACTION]:
 			report_buttons.append(action("Matched (self-check)", "SelfCorrect", report_self.bind(true)))
 			report_buttons.append(action("Needs work (self-check)", "SelfIncorrect", report_self.bind(false)))
-		if mode == "neighbors":
+		if profile.get("semitone_help", false):
 			action("Half step up", "HelpUp", neighbor.bind(1))
 			action("Half step down", "HelpDown", neighbor.bind(-1))
 			action("Original tone", "HelpOriginal", neighbor.bind(0))
-		if mode == "diminished":
-			for index in 3:
+		if profile.has("collections"):
+			for index in profile.collections.size():
 				action("Separate diminished set %d" % (index + 1), "Set%d" % index, select_diminished.bind(index))
-		if mode == "chords":
-			var qualities = {"Major": [0, 4, 7], "Minor": [0, 3, 7], "Dominant seventh": [0, 4, 7, 10], "Diminished seventh": [0, 3, 6, 9], "Fourth": [0, 5]}
+		if profile.has("chord_qualities"):
+			var qualities = profile.chord_qualities
 			for quality in qualities:
 				action(quality, "Quality" + quality, select_chord.bind(qualities[quality]))
-		if mode == "timbre":
+		if profile.get("choose_timbre", false):
 			for index in MidiPlayer.INSTRUMENTS.size():
 				action(MidiPlayer.INSTRUMENTS[index].name, "Timbre%d" % index, select_timbre.bind(index))
 		action("Next example", "Next", request_next)
-	if mode not in ["freeplay", "colors", "tune", "intonation"]:
+	if type in [Interaction.MEDITATION, Interaction.EXTRACTION, Interaction.NAMING]:
 		build_settings()
 	next_example()
 
@@ -163,17 +170,17 @@ func build_settings():
 		for pitch in 12:
 			var control = action(NAMES[pitch], "Pool%d" % pitch, toggle_pool.bind(pitch), grid)
 			control.modulate = Color.SKY_BLUE if pitch in profile.pool else Color.WHITE
-	if not profile.has("spans") and profile.mode not in ["recall", "speed", "neighbors", "references", "score"]:
+	if not profile.has("spans") and not profile.get("silent_first", false) and profile.get("timing", "manual") != "continuous" and not profile.get("semitone_help", false) and not profile.has("reference_cycle") and profile.get("stimulus", "audio") != "note_sequence":
 		for count in range(1, 6):
 			action("%d tone(s)" % count, "Count%d" % count, set_count.bind(count), settings_panel)
 		action("Chord / melody", "Presentation", toggle_presentation, settings_panel)
 	if not profile.has("exact_notes"):
 		action("Lower register", "RegisterDown", shift_register.bind(-12), settings_panel)
 		action("Higher register", "RegisterUp", shift_register.bind(12), settings_panel)
-	if profile.mode == "speed":
+	if profile.get("timing", "manual") == "continuous":
 		for seconds in [1.0, 2.0, 3.0, 5.0]:
 			action("Pace: %.0f seconds" % seconds, "Pace%d" % int(seconds), set_pace.bind(seconds), settings_panel)
-	if profile.mode == "references" and Global.get_practice().source_practice_id == "master-class-23-p02":
+	if profile.get("choose_reference", false):
 		for reference in [45, 50, 55, 59, 64]:
 			action("Reference " + note_text([reference]), "Ref%d" % reference, set_reference.bind(reference), settings_panel)
 		for gap in [1, 2, 4, 8]:
@@ -223,11 +230,13 @@ func set_pace(seconds: float):
 
 func set_reference(reference: int):
 	references = [reference, reference]
+	profile.reference_cycle.notes = references.duplicate()
 	sequence_index = 0
 	next_example()
 
 func set_reference_gap(gap: int):
 	reference_gap = gap
+	profile.reference_cycle.gap = gap
 	sequence_index = 0
 	next_example()
 
@@ -236,7 +245,7 @@ func select_chord(intervals: Array):
 	next_example()
 
 func select_diminished(index: int):
-	profile.pool = [[0, 3, 6, 9], [2, 5, 8, 11], [1, 4, 7, 10]][index].duplicate()
+	profile.pool = profile.collections[index].duplicate()
 	next_example()
 
 func select_timbre(index: int):
@@ -244,16 +253,16 @@ func select_timbre(index: int):
 	status.text = "Sound: " + MidiPlayer.INSTRUMENTS[index].name
 
 func make_notes() -> Array:
-	if profile.mode in ["tune", "intonation"]:
-		return [45] if profile.mode == "tune" else [69]
-	if profile.mode == "colors":
-		return [60 + color_index]
-	if profile.mode == "score":
+	if profile.interaction in [Interaction.ADJUSTMENT, Interaction.JUDGMENT]:
+		return [profile.target_midi]
+	if profile.interaction == Interaction.ASSOCIATION:
+		return [profile.occurrences[color_index]]
+	if profile.get("stimulus", "audio") == "note_sequence":
 		var melody: Array = []
-		for i in 4:
+		for i in profile.count:
 			melody.append(60 + profile.pool[Global.rng.randi_range(0, profile.pool.size() - 1)])
 		return melody
-	if profile.mode == "chords":
+	if profile.has("chord_qualities"):
 		var root_note = 48 + profile.pool[Global.rng.randi_range(0, profile.pool.size() - 1)]
 		var chord: Array = []
 		for interval in chord_intervals:
@@ -316,7 +325,8 @@ func next_example():
 	neighbor_offset = 0
 	answer.clear()
 	notes = make_notes()
-	if profile.mode == "references":
+	example_profile = profile.duplicate(true)
+	if profile.has("reference_cycle"):
 		if notes.size() < 2:
 			return
 		var phase = sequence_index % (reference_gap + 3)
@@ -325,25 +335,25 @@ func next_example():
 		elif phase == 1:
 			notes[1] = references[1]
 		sequence_index += 1
-	if profile.mode == "tune":
+	if profile.interaction == Interaction.ADJUSTMENT:
 		tuning_cents = float(Global.rng.randi_range(-16, 16) * 5)
-	if profile.mode == "intonation":
+	if profile.interaction == Interaction.JUDGMENT:
 		comparison_cents = [-40.0, 0.0, 40.0][Global.rng.randi_range(0, 2)]
-	var mode = profile.mode
-	if mode == "recall":
+	if profile.get("silent_first", false):
 		prompt.text = "Imagine and sing: " + note_text(notes) + ". Then Check."
-	elif mode == "score":
+	elif profile.get("stimulus", "audio") == "note_sequence":
 		prompt.text = "Imagine this sequence silently:\n" + note_text(notes)
-	elif mode == "colors":
-		prompt.text = "Tone %d/13 · %s" % [color_index + 1, note_text(notes)]
+	elif profile.interaction == Interaction.ASSOCIATION:
+		prompt.text = "Tone %d/%d · %s" % [color_index + 1, profile.occurrences.size(), note_text(notes)]
 	else:
 		prompt.text = "Ready · %d tone(s) · %s" % [notes.size(), profile.presentation]
-	status.text = "Press Play when ready." if mode != "recall" else "No starting tone has been played."
-	if mode == "freeplay":
+	status.text = "No starting tone has been played." if profile.get("silent_first", false) else "Press Play when ready."
+	if profile.interaction == Interaction.EXPLORATION:
 		prompt.text = "Phone keyboard · tap keys to play"
-	if mode == "tune":
-		prompt.text = "Find A by ear. The adjustment is hidden until Check."
+	if profile.interaction == Interaction.ADJUSTMENT:
+		prompt.text = "Find %s by ear. The adjustment is hidden until Check." % note_text([profile.target_midi])
 	refresh_controls()
+	refresh_verification()
 	if notes.is_empty():
 		status.text = "This collection/register cannot supply that many tones. Choose fewer tones or a wider collection, then Next."
 
@@ -351,19 +361,30 @@ func request_next():
 	stop_speed()
 	next_example()
 
+func refresh_verification():
+	var practice = Global.get_practice()
+	var policy = Verification.for_practice(practice)
+	verification_label.text = Verification.text(Global.get_phone_verification_state(practice, example_profile, policy), policy)
+	if policy.get("kind") == "consecutive":
+		if profile.interaction == Interaction.EXTRACTION:
+			verification_label.text += "\nSinging is self-assessed; one full example counts, not each tone."
+		if profile.get("choose_pool", false):
+			verification_label.text += "\nConfigured phone collection; the source pitch pool/transposition is unresolved."
+		verification_label.text += "\nErrors restart the current round. Help earns no credit. Completed rounds are retained (app policy)."
+
 func refresh_controls():
 	for control in report_buttons:
 		control.disabled = not checked or recorded
 	if check_button:
-		check_button.disabled = profile.mode == "speed" and speed_running
+		check_button.disabled = speed_running
 	for control in answer_buttons:
-		control.disabled = checked and profile.mode != "speed"
+		control.disabled = checked and profile.get("timing", "manual") != "continuous"
 
 func groups(separate: bool = false) -> Array:
-	if separate or profile.presentation == "sequential" or profile.mode == "score":
+	if separate or example_profile.presentation == "sequential":
 		var result: Array = []
 		var ordered = notes.duplicate()
-		if profile.presentation == "simultaneous" and profile.mode != "score":
+		if example_profile.presentation == "simultaneous":
 			ordered.sort()
 		for note in ordered:
 			result.append([note])
@@ -373,24 +394,24 @@ func groups(separate: bool = false) -> Array:
 func play_question():
 	if notes.is_empty():
 		return
-	if profile.mode == "recall":
+	if profile.get("silent_first", false):
 		check_answer()
 		return
-	if profile.mode == "speed" and speed_running:
+	if speed_running:
 		return
-	MidiPlayer.play_phone_notes(groups(), profile.get("duration", 1000))
+	MidiPlayer.play_phone_notes(groups(), example_profile.get("duration", 1000))
 
 func expected_classes() -> Array:
 	var expected: Array = []
 	var ordered = notes.duplicate()
-	if profile.presentation == "simultaneous":
+	if example_profile.presentation == "simultaneous":
 		ordered.sort()
 	for note in ordered:
 		expected.append(int(note) % 12)
 	return expected
 
 func enter_note(pitch: int):
-	if profile.mode == "speed":
+	if profile.get("timing", "manual") == "continuous":
 		if speed_running and speed_pending:
 			answer = [pitch]
 			finish_speed_answer(pitch == int(notes[0]) % 12)
@@ -409,15 +430,15 @@ func clear_answer():
 func check_answer():
 	if notes.is_empty():
 		return
-	if profile.mode == "speed" and speed_running:
+	if speed_running:
 		return
-	if profile.mode in ["name", "neighbors", "diminished"] and answer.size() != notes.size():
+	if profile.interaction == Interaction.NAMING and answer.size() != notes.size():
 		status.text = "Enter all %d note names before checking." % notes.size()
 		return
 	checked = true
 	MidiPlayer.play_phone_notes(groups(true))
 	status.text = "Answer: " + note_text(notes)
-	if profile.mode in ["name", "neighbors", "diminished"] and not recorded:
+	if profile.interaction == Interaction.NAMING and not recorded:
 		var correct = answer == expected_classes()
 		status.text += "\n" + ("Correct" if correct else "Compare and try another example")
 		record_attempt("assisted" if assisted else ("correct" if correct else "incorrect"))
@@ -427,9 +448,10 @@ func record_attempt(result: String):
 	if recorded:
 		return
 	recorded = true
-	Global.record_phone_attempt(result, {"notes": notes, "answer": answer, "mode": profile.mode,
-		"pool": profile.pool, "presentation": profile.presentation, "count": notes.size(), "assisted": assisted,
-		"tuning_cents": tuning_cents, "comparison_cents": comparison_cents})
+	Global.record_phone_attempt(result, {"notes": notes, "answer": answer, "interaction": example_profile.interaction,
+		"pool": example_profile.pool, "presentation": example_profile.presentation, "count": notes.size(), "assisted": assisted,
+		"tuning_cents": tuning_cents, "comparison_cents": comparison_cents}, true, example_profile)
+	refresh_verification()
 
 func report_self(correct: bool):
 	if not checked or recorded:
@@ -494,8 +516,8 @@ func build_colors():
 	chart.name = "ColorChart"
 	chart.columns = 3
 	scroll_array.add_child(chart)
-	for index in 13:
-		var tile = action(note_text([60 + index]), "Color%d" % index, select_color_tone.bind(index), chart)
+	for index in profile.occurrences.size():
+		var tile = action(note_text([profile.occurrences[index]]), "Color%d" % index, select_color_tone.bind(index), chart)
 		tile.modulate = Color(colors.get(str(index), "ffffff"))
 	color_picker = ColorPickerButton.new()
 	color_picker.name = "ToneColor"
@@ -515,10 +537,10 @@ func save_color(color: Color):
 	scroll_array.get_node("ColorChart/Color%d" % color_index).modulate = color
 	if Global.phone_progress_persistence:
 		Global.save_file()
-	status.text = "Personal color saved · %d/13 chosen" % colors.size()
+	status.text = "Personal color saved · %d/%d chosen" % [colors.size(), profile.occurrences.size()]
 
 func move_color(delta: int):
-	select_color_tone(clampi(color_index + delta, 0, 12))
+	select_color_tone(clampi(color_index + delta, 0, profile.occurrences.size() - 1))
 
 func select_color_tone(index: int):
 	color_index = index
@@ -532,7 +554,7 @@ func build_freeplay():
 	var grid = GridContainer.new()
 	grid.columns = 3
 	scroll_array.add_child(grid)
-	for midi in range(48, 73):
+	for midi in range(profile.low, profile.high + 1):
 		action(note_text([midi]), "Key%d" % midi, free_key.bind(midi), grid)
 
 func toggle_chord_mode():
@@ -560,7 +582,7 @@ func play_free_chord():
 		Global.record_phone_attempt("keyboard_play", {"notes": chord_notes})
 
 func play_tuning():
-	MidiPlayer.play_phone_notes([[45]], 1600)
+	MidiPlayer.play_phone_notes([[profile.target_midi]], 1600)
 	MidiPlayer.set_tuning_cents(tuning_cents)
 
 func adjust_tuning(delta: float):
@@ -580,19 +602,19 @@ func check_tuning():
 	await get_tree().create_timer(1.7).timeout
 	if not is_inside_tree() or back_navigation_pending or epoch != example_epoch or process_mode == Node.PROCESS_MODE_DISABLED:
 		return
-	MidiPlayer.play_phone_notes([[45]])
-	status.text = "Your string was %+.0f cents from A. Listen and compare; no source pass tolerance is imposed." % tuning_cents
+	MidiPlayer.play_phone_notes([[profile.target_midi]])
+	status.text = "Your tone was %+.0f cents from %s. Listen and compare; no source pass tolerance is imposed." % [tuning_cents, note_text([profile.target_midi])]
 	record_attempt("tuning_checked")
 
 func play_intonation():
 	example_epoch += 1
 	var epoch = example_epoch
 	intonation_ready = false
-	MidiPlayer.play_phone_notes([[69]], 800)
+	MidiPlayer.play_phone_notes([[profile.target_midi]], 800)
 	await get_tree().create_timer(0.9).timeout
 	if not is_inside_tree() or back_navigation_pending or epoch != example_epoch or process_mode == Node.PROCESS_MODE_DISABLED:
 		return
-	MidiPlayer.play_phone_notes([[69]], 1000)
+	MidiPlayer.play_phone_notes([[profile.target_midi]], 1000)
 	MidiPlayer.set_tuning_cents(comparison_cents)
 	intonation_ready = true
 

@@ -1,0 +1,138 @@
+{
+  "title": "Apsolute Pitch Trainer",
+  "description": "based on David Lucas Burge",
+  "version": "v0.0.1",
+  "schema_version": 1,
+  "masterclasses": [
+    {
+      "id": 0,
+      "title": "Tests",
+      "file": "res://curriculum/lessons/class-00.json"
+    },
+    {
+      "id": 1,
+      "title": "Masterclass 1",
+      "file": "res://curriculum/lessons/class-01.json"
+    },
+    {
+      "id": 2,
+      "title": "Masterclass 2",
+      "file": "res://curriculum/lessons/class-02.json"
+    },
+    {
+      "id": 3,
+      "title": "Masterclass 3",
+      "file": "res://curriculum/lessons/class-03.json"
+    },
+    {
+      "id": 4,
+      "title": "Masterclass 4",
+      "file": "res://curriculum/lessons/class-04.json"
+    },
+    {
+      "id": 5,
+      "title": "Masterclass 5",
+      "file": "res://curriculum/lessons/class-05.json"
+    },
+    {
+      "id": 6,
+      "title": "Masterclass 6",
+      "file": "res://curriculum/lessons/class-06.json"
+    },
+    {
+      "id": 7,
+      "title": "Masterclass 7",
+      "file": "res://curriculum/lessons/class-07.json"
+    },
+    {
+      "id": 8,
+      "title": "Masterclass 8",
+      "file": "res://curriculum/lessons/class-08.json"
+    },
+    {
+      "id": 9,
+      "title": "Masterclass 9",
+      "file": "res://curriculum/lessons/class-09.json"
+    },
+    {
+      "id": 10,
+      "title": "Masterclass 10",
+      "file": "res://curriculum/lessons/class-10.json"
+    },
+    {
+      "id": 11,
+      "title": "Masterclass 11",
+      "file": "res://curriculum/lessons/class-11.json"
+    },
+    {
+      "id": 12,
+      "title": "Masterclass 12",
+      "file": "res://curriculum/lessons/class-12.json"
+    },
+    {
+      "id": 13,
+      "title": "Masterclass 13",
+      "file": "res://curriculum/lessons/class-13.json"
+    },
+    {
+      "id": 14,
+      "title": "Masterclass 14",
+      "file": "res://curriculum/lessons/class-14.json"
+    },
+    {
+      "id": 15,
+      "title": "Masterclass 15",
+      "file": "res://curriculum/lessons/class-15.json"
+    },
+    {
+      "id": 16,
+      "title": "Masterclass 16",
+      "file": "res://curriculum/lessons/class-16.json"
+    },
+    {
+      "id": 17,
+      "title": "Master class 17",
+      "file": "res://curriculum/lessons/class-17.json"
+    },
+    {
+      "id": 18,
+      "title": "Master class 18",
+      "file": "res://curriculum/lessons/class-18.json"
+    },
+    {
+      "id": 19,
+      "title": "Masterclass 19",
+      "file": "res://curriculum/lessons/class-19.json"
+    },
+    {
+      "id": 20,
+      "title": "Masterclass 20",
+      "file": "res://curriculum/lessons/class-20.json"
+    },
+    {
+      "id": 21,
+      "title": "Masterclass 21",
+      "file": "res://curriculum/lessons/class-21.json"
+    },
+    {
+      "id": 22,
+      "title": "Masterclass 22",
+      "file": "res://curriculum/lessons/class-22.json"
+    },
+    {
+      "id": 23,
+      "title": "Masterclass 23",
+      "file": "res://curriculum/lessons/class-23.json"
+    },
+    {
+      "id": 24,
+      "title": "Masterclass 24",
+      "file": "res://curriculum/lessons/class-24.json"
+    },
+    {
+      "id": 255,
+      "title": "More",
+      "file": "res://curriculum/lessons/class-255.json"
+    }
+  ]
+}
