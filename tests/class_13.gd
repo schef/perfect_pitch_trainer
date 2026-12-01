@@ -123,12 +123,16 @@ func check_info(practice: Dictionary):
 	assert(not info.get("source_instructions", []).is_empty())
 	assert(info.has("completion") and info.has("correction"))
 
-func check_no_prescribed_counts(value: Variant):
+func check_no_prescribed_counts(value: Variant, explicit_policy: bool = false):
 	if value is Dictionary:
 		for key in value:
+			# Open verification is now explicit configuration, not inferred at
+			# runtime. Zero rounds/target mean no quota, not a prescribed count.
+			if explicit_policy and key == "rounds" and value.get("kind") == "open" and value.get("target") == 0 and value[key] == 0:
+				continue
 			if str(key).to_lower() in ["bpm", "tempo", "seconds", "duration_seconds", "deadline", "trial_count", "rounds"]:
 				assert(value[key] == null, "Do not invent numerical duration, tempo, rounds or deadlines")
-			check_no_prescribed_counts(value[key])
+			check_no_prescribed_counts(value[key], key == "verification")
 	elif value is Array:
 		for item in value:
 			check_no_prescribed_counts(item)
