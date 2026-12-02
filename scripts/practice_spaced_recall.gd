@@ -88,4 +88,4 @@ func on_button_pressed(index: int):
 	elif index != ElementIndex.BACK:
 		return
 	Global.reset_practice_index()
-	get_tree().change_scene_to_file("res://scenes/masterclass.tscn")
+	Global.change_scene_to_file("res://scenes/masterclass.tscn")

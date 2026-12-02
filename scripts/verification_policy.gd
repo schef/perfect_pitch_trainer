@@ -70,7 +70,7 @@ static func passed(state: Dictionary, policy: Dictionary) -> bool:
 
 static func text(state: Dictionary, policy: Dictionary) -> String:
 	if policy.get("kind") != "consecutive":
-		return "Open practice · no numerical verification round prescribed"
+		return "Open practice - no numerical verification round prescribed"
 	if passed(state, policy):
 		return "%d/%d verification rounds passed" % [policy.rounds, policy.rounds]
-	return "Verification round %d/%d · %d/%d consecutive correct" % [int(state.get("rounds_completed", 0)) + 1, policy.rounds, int(state.get("streak", 0)), policy.target]
+	return "Verification round %d/%d - %d/%d consecutive correct" % [int(state.get("rounds_completed", 0)) + 1, policy.rounds, int(state.get("streak", 0)), policy.target]

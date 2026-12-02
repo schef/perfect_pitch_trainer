@@ -120,7 +120,7 @@ func on_button_pressed(index: int):
 	if index == 1000 and session_is_open():
 		Global.set_score(1)
 		Global.reset_practice_index()
-		get_tree().change_scene_to_file("res://scenes/masterclass.tscn")
+		Global.change_scene_to_file("res://scenes/masterclass.tscn")
 	elif index == ElementIndex.RESTART:
 		restart_patterns()
 		next_batch()

@@ -344,12 +344,12 @@ func next_example():
 	elif profile.get("stimulus", "audio") == "note_sequence":
 		prompt.text = "Imagine this sequence silently:\n" + note_text(notes)
 	elif profile.interaction == Interaction.ASSOCIATION:
-		prompt.text = "Tone %d/%d · %s" % [color_index + 1, profile.occurrences.size(), note_text(notes)]
+		prompt.text = "Tone %d/%d - %s" % [color_index + 1, profile.occurrences.size(), note_text(notes)]
 	else:
-		prompt.text = "Ready · %d tone(s) · %s" % [notes.size(), profile.presentation]
+		prompt.text = "Ready - %d tone(s) - %s" % [notes.size(), profile.presentation]
 	status.text = "No starting tone has been played." if profile.get("silent_first", false) else "Press Play when ready."
 	if profile.interaction == Interaction.EXPLORATION:
-		prompt.text = "Phone keyboard · tap keys to play"
+		prompt.text = "Phone keyboard - tap keys to play"
 	if profile.interaction == Interaction.ADJUSTMENT:
 		prompt.text = "Find %s by ear. The adjustment is hidden until Check." % note_text([profile.target_midi])
 	refresh_controls()
@@ -473,7 +473,7 @@ func toggle_speed():
 		if speed_pending:
 			finish_speed_answer(false)
 		stop_speed()
-		status.text = "Stream stopped · %d/%d correct" % [speed_correct, speed_total]
+		status.text = "Stream stopped - %d/%d correct" % [speed_correct, speed_total]
 	else:
 		speed_running = true
 		speed_elapsed = 0.0
@@ -484,7 +484,7 @@ func start_speed_tone():
 	next_example()
 	speed_pending = true
 	MidiPlayer.play_phone_notes(groups(), mini(700, int(speed_interval * 500)))
-	status.text = "Tap a note or Don't know · %d/%d correct" % [speed_correct, speed_total]
+	status.text = "Tap a note or Don't know - %d/%d correct" % [speed_correct, speed_total]
 
 func finish_speed_answer(correct: bool):
 	if not speed_pending:
@@ -494,7 +494,7 @@ func finish_speed_answer(correct: bool):
 	if correct:
 		speed_correct += 1
 	record_attempt("correct" if correct else "incorrect")
-	status.text = ("Correct" if correct else "It was " + note_text(notes)) + " · %d/%d" % [speed_correct, speed_total]
+	status.text = ("Correct" if correct else "It was " + note_text(notes)) + " - %d/%d" % [speed_correct, speed_total]
 
 func skip_speed():
 	if speed_running:
@@ -537,7 +537,7 @@ func save_color(color: Color):
 	scroll_array.get_node("ColorChart/Color%d" % color_index).modulate = color
 	if Global.phone_progress_persistence:
 		Global.save_file()
-	status.text = "Personal color saved · %d/%d chosen" % [colors.size(), profile.occurrences.size()]
+	status.text = "Personal color saved - %d/%d chosen" % [colors.size(), profile.occurrences.size()]
 
 func move_color(delta: int):
 	select_color_tone(clampi(color_index + delta, 0, profile.occurrences.size() - 1))
@@ -623,20 +623,20 @@ func judge_intonation(direction: int):
 		return
 	var expected = signi(int(comparison_cents))
 	checked = true
-	status.text = ("Correct" if direction == expected else "Compare again") + " · test tone %+.0f cents" % comparison_cents
+	status.text = ("Correct" if direction == expected else "Compare again") + " - test tone %+.0f cents" % comparison_cents
 	record_attempt("correct" if direction == expected else "incorrect")
 
 func note_text(values: Array) -> String:
 	var names = PackedStringArray()
 	for value in values:
 		names.append("%s%d" % [NAMES[int(value) % 12], int(value) / 12 - 1])
-	return " · ".join(names)
+	return " - ".join(names)
 
 func classes_text(values: Array) -> String:
 	var names = PackedStringArray()
 	for value in values:
 		names.append(NAMES[int(value) % 12])
-	return " · ".join(names)
+	return " - ".join(names)
 
 func on_button_pressed(_index: int):
 	# Template.navigate_back() dispatches here. Calling it again only trips its
@@ -644,7 +644,7 @@ func on_button_pressed(_index: int):
 	stop_speed()
 	example_epoch += 1
 	Global.reset_practice_index()
-	get_tree().change_scene_to_file("res://scenes/masterclass.tscn")
+	Global.change_scene_to_file("res://scenes/masterclass.tscn")
 
 func show_practice_info():
 	stop_speed()

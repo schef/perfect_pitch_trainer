@@ -10,7 +10,8 @@ func init_scroll_array():
 	scroll_array.add_child(generate_button(ElementIndex.BACK, "<-", "on_button_pressed"))
 	var ElementIndex = 0
 	for practice in Global.get_practices():
-		var text = "%s.%s · %s" % [Global.get_field("id"), int(practice.id) + 1, Global.get_field_from_object(practice, "title")]
+		# Superfruit has no middle-dot glyph; system fallback stalls menu layout.
+		var text = "%s.%s - %s" % [Global.get_field("id"), int(practice.id) + 1, Global.get_field_from_object(practice, "title")]
 		if practice.get("optional", false):
 			text += " [optional]"
 		elif practice.has("phone"):
@@ -29,8 +30,8 @@ func on_button_pressed(index: int):
 	match index:
 		ElementIndex.BACK:
 			Global.reset_masterclass_index()
-			get_tree().change_scene_to_file("res://scenes/root.tscn")
+			Global.change_scene_to_file("res://scenes/root.tscn")
 		_:
 			Global.set_practice_index(index)
 			var scene_path = preload("res://scripts/practice_interaction.gd").scene_path(Global.get_practice())
-			get_tree().change_scene_to_file(scene_path)
+			Global.change_scene_to_file(scene_path)

@@ -42,4 +42,4 @@ func update_instrument_buttons(index: int):
 func on_button_pressed(index: int):
 	match index:
 		ElementIndex.BACK:
-			get_tree().change_scene_to_file("res://scenes/practice_settings.tscn")
+			Global.change_scene_to_file("res://scenes/practice_settings.tscn")

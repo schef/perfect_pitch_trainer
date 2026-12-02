@@ -160,7 +160,7 @@ func on_button_pressed(index: int):
 				# Completion means the learner ended an open session, never verification.
 				Global.set_score(1)
 			Global.reset_practice_index()
-			get_tree().change_scene_to_file("res://scenes/masterclass.tscn")
+			Global.change_scene_to_file("res://scenes/masterclass.tscn")
 		ElementIndex.PLAY:
 			play_reference()
 		ElementIndex.NEXT:

@@ -84,7 +84,7 @@ func on_button_pressed(index: int):
 			if not session_is_open():
 				Global.set_score(score)
 			Global.reset_practice_index()
-			get_tree().change_scene_to_file("res://scenes/masterclass.tscn")
+			Global.change_scene_to_file("res://scenes/masterclass.tscn")
 		ElementIndex.CHECK:
 			play_anwser()
 		ElementIndex.NEXT:
@@ -99,7 +99,7 @@ func on_button_pressed(index: int):
 		ElementIndex.FINISH:
 			Global.set_score(1)
 			Global.reset_practice_index()
-			get_tree().change_scene_to_file("res://scenes/masterclass.tscn")
+			Global.change_scene_to_file("res://scenes/masterclass.tscn")
 		ElementIndex.REPEAT:
 			play_question()
 		ElementIndex.PLAY_C:

@@ -84,11 +84,11 @@ func on_button_pressed(index: int):
 	if index == 1000:
 		Global.set_score(1)
 		Global.reset_practice_index()
-		get_tree().change_scene_to_file("res://scenes/masterclass.tscn")
+		Global.change_scene_to_file("res://scenes/masterclass.tscn")
 	elif index == ElementIndex.BACK:
 		# Merely opening a sequence must not log a completed open session.
 		Global.reset_practice_index()
-		get_tree().change_scene_to_file("res://scenes/masterclass.tscn")
+		Global.change_scene_to_file("res://scenes/masterclass.tscn")
 	elif index == ElementIndex.RESTART:
 		restart_reference()
 	elif index == ElementIndex.PLAY_C:

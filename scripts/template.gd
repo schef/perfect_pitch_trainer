@@ -15,7 +15,7 @@ var tap_navigation_pending := false
 func generate_label(index: int, text: String):
 	var l = label.instantiate()
 	l.name = "LABEL_" + str(index)
-	l.text = text
+	l.text = text.replace(" · ", " - ")
 	return l
 	
 func generate_button(index: int, text: String, callback: String):
@@ -31,7 +31,8 @@ func generate_button(index: int, text: String, callback: String):
 		# container layout, so this also removes the arrow's row and spacing.
 		b.visible = not OS.has_feature("android")
 	else:
-		b.text = text
+		# Data-driven titles can also contain the unsupported decorative separator.
+		b.text = text.replace(" · ", " - ")
 		btn = load("res://assets/btn_v%d.tres" % [rng.randi_range(1, 3)])
 	b.set_theme(btn)
 	if scene_file_path in ["res://scenes/root.tscn", "res://scenes/masterclass.tscn"] or index in [-1, -2]:
@@ -41,7 +42,7 @@ func generate_button(index: int, text: String, callback: String):
 	return b
 
 func on_navigation_tap(control: Button, callback: String, index: int):
-	if tap_navigation_pending or back_navigation_pending:
+	if tap_navigation_pending or back_navigation_pending or Global.scene_change_pending:
 		return
 	tap_navigation_pending = true
 	if TouchControls.touch_mode:
@@ -85,8 +86,10 @@ func init_scroll_array():
 func _ready():
 	init()
 	init_header()
+	title.text = title.text.replace(" · ", " - ")
+	subtitle.text = subtitle.text.replace(" · ", " - ")
 	if Global.practice_index >= 0 and name != "PracticeInfoScreen":
-		title.text = "%s.%s · %s" % [Global.get_masterclass().id, int(Global.get_practice().id) + 1, title.text]
+		title.text = "%s.%s - %s" % [Global.get_masterclass().id, int(Global.get_practice().id) + 1, title.text]
 	# Full descriptions belong on the scrollable Info page, not an unbounded header.
 	title.max_lines_visible = 3
 	title.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS

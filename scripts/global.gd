@@ -12,6 +12,42 @@ var practice_owners = {}
 var phone_progress_persistence = true
 # Session-only navigation state, separate from saved practice progress.
 var menu_scroll_positions: Dictionary = {}
+var scene_change_pending := false
+
+# SceneTree.change_scene_to_file removes the old scene immediately but adds its
+# replacement later. Keep the old scene attached until one deferred operation
+# can remove it and initialize the replacement without a render between them.
+func change_scene_to_file(path: String) -> Error:
+	if scene_change_pending:
+		return ERR_BUSY
+	var packed = load(path) as PackedScene
+	if packed == null:
+		return ERR_CANT_OPEN
+	scene_change_pending = true
+	var current = get_tree().current_scene
+	_finish_scene_change.call_deferred(packed, current.get_instance_id() if current != null else 0)
+	return OK
+
+func _finish_scene_change(packed: PackedScene, previous_id: int):
+	var tree = get_tree()
+	var previous = tree.current_scene
+	var current_id = previous.get_instance_id() if previous != null else 0
+	if current_id != previous_id:
+		scene_change_pending = false
+		return
+	var next = packed.instantiate()
+	if next == null:
+		scene_change_pending = false
+		return
+	# Exit cleanup (scroll capture and notes-off) must precede the new _ready,
+	# and the old controls must not be found by the new screen's label lookups.
+	if previous != null:
+		tree.root.remove_child(previous)
+		previous.queue_free()
+	tree.root.add_child(next)
+	tree.current_scene = next
+	scene_change_pending = false
+	tree.scene_changed.emit()
 
 var color_finished = Color("578754")
 
@@ -44,6 +80,8 @@ func _notification(what):
 		navigate_back()
 
 func navigate_back():
+	if scene_change_pending:
+		return
 	var scene = get_tree().current_scene
 	if scene != null and scene.has_method("navigate_back"):
 		scene.navigate_back()

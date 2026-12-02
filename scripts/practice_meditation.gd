@@ -142,7 +142,7 @@ func on_button_pressed(index: int):
 			if not session_is_open():
 				Global.set_score(score)
 			Global.reset_practice_index()
-			get_tree().change_scene_to_file("res://scenes/masterclass.tscn")
+			Global.change_scene_to_file("res://scenes/masterclass.tscn")
 		ElementIndex.CHECK:
 			play_anwser()
 		ElementIndex.NEXT:
@@ -165,7 +165,7 @@ func on_button_pressed(index: int):
 				return
 			Global.set_score(score if is_count_practice() else 1)
 			Global.reset_practice_index()
-			get_tree().change_scene_to_file("res://scenes/masterclass.tscn")
+			Global.change_scene_to_file("res://scenes/masterclass.tscn")
 		ElementIndex.PLAY_C:
 			assisted = true
 			MidiPlayer.playMultipleNotesHarmonicly([["c'"]])
