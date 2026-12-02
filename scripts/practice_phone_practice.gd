@@ -22,13 +22,16 @@ var speed_total = 0
 var chord_intervals = [0, 4, 7]
 var chord_mode = false
 var chord_notes: Array = []
-var status: RichTextLabel
-var prompt: RichTextLabel
+var freeplay_octave: int = 48
+var freeplay_register_label: Label
+var status: Label
+var prompt: Label
 var settings_panel: VBoxContainer
 var check_button: Button
 var report_buttons: Array = []
 var answer_buttons: Array = []
-var answer_grid: GridContainer
+var keyboard: Node
+const KEY_PITCHES = ["c", "cis", "d", "es", "e", "f", "fis", "g", "as", "a", "b", "h"]
 var colors: Dictionary = {}
 var color_index = 0
 var color_picker: ColorPickerButton
@@ -37,7 +40,10 @@ var references = [45, 50]
 var reference_gap = 1
 var example_epoch = 0
 var intonation_ready = false
-var verification_label: RichTextLabel
+var intonation_advance_pending = false
+var intonation_playing = false
+var intonation_buttons: Array[Button] = []
+var verification_label: Label
 var example_profile: Dictionary = {}
 
 func init():
@@ -52,23 +58,14 @@ func init_header():
 	title.text = Global.get_title()
 	subtitle.text = Interaction.LABELS[profile.interaction]
 
-func text_block(text: String, node_name: String) -> RichTextLabel:
-	var body = RichTextLabel.new()
-	body.name = node_name
-	body.text = text
-	body.fit_content = true
-	body.scroll_active = false
-	body.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	body.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	body.add_theme_font_size_override("normal_font_size", 32)
+func text_block(text: String, node_name: String) -> Label:
+	var body = create_practice_label(node_name, text)
 	scroll_array.add_child(body)
 	return body
 
 func action(text: String, node_name: String, callback: Callable, parent: Node = null) -> Button:
-	var control = button.instantiate()
+	var control = create_practice_button(text)
 	control.name = node_name
-	control.text = text
-	control.set_theme(load("res://assets/btn_v1.tres"))
 	if parent is GridContainer:
 		control.add_theme_font_size_override("font_size", 32)
 		control.custom_minimum_size = Vector2(0, 90)
@@ -83,13 +80,25 @@ func action(text: String, node_name: String, callback: Callable, parent: Node = 
 	(parent if parent != null else scroll_array).add_child(control)
 	return control
 
+func action_row(entries: Array):
+	var row = generate_hbox([])
+	row.add_theme_constant_override("separation", 12)
+	scroll_array.add_child(row)
+	for entry in entries:
+		action(entry[0], entry[1], entry[2], row)
+	return row
+
 func init_scroll_array():
 	scroll_array.add_child(generate_button(-1, "<-", "on_button_pressed"))
-	# A short action statement is visible; evidence and technical notes stay in Info.
-	text_block(profile.instructions, "PhoneInstructions")
+	# Instructions/evidence live in the shared Info page, not above the controls.
 	prompt = text_block("", "PhonePrompt")
 	status = text_block("", "PhoneStatus")
-	verification_label = text_block("", "VerificationStatus")
+	if profile.get("timing", "manual") == "continuous":
+		# Streaming feedback must never grow a second row and move the keys.
+		status.autowrap_mode = TextServer.AUTOWRAP_OFF
+		status.max_lines_visible = 1
+		status.clip_text = true
+		status.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
 	var type = profile.interaction
 	if type == Interaction.ASSOCIATION:
 		build_colors()
@@ -97,18 +106,24 @@ func init_scroll_array():
 		build_freeplay()
 	elif type == Interaction.ADJUSTMENT:
 		action("Listen to string", "ListenString", play_tuning)
-		action("Lower pitch", "TuneDown", adjust_tuning.bind(-5.0))
-		action("Raise pitch", "TuneUp", adjust_tuning.bind(5.0))
+		action_row([["Lower pitch", "TuneDown", adjust_tuning.bind(-5.0)], ["Raise pitch", "TuneUp", adjust_tuning.bind(5.0)]])
 		check_button = action("Check against " + note_text([profile.target_midi]), "Check", check_tuning)
-		action("New tuning attempt", "Next", next_example)
 		if profile.get("choose_timbre", false):
 			for index in MidiPlayer.INSTRUMENTS.size():
 				action(MidiPlayer.INSTRUMENTS[index].name, "Timbre%d" % index, select_timbre.bind(index))
 	elif type == Interaction.JUDGMENT:
-		action("Play reference and test tone", "Play", play_intonation)
-		for index in 3:
-			action(["Flat", "In tune", "Sharp"][index], "Intonation%d" % index, judge_intonation.bind(index - 1))
-		action("Next example", "Next", request_next)
+		action("Play", "Play", play_intonation)
+		var answer_row = action_row([["Flat", "Intonation0", judge_intonation.bind(-1)], ["In tune", "Intonation1", judge_intonation.bind(0)], ["Sharp", "Intonation2", judge_intonation.bind(1)]])
+		answer_row.add_theme_constant_override("separation", 8)
+		for control in answer_row.get_children():
+			intonation_buttons.append(control)
+			# Three choices share one row without losing the original artwork.
+			control.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+			for state in ["normal", "hover", "pressed"]:
+				var style = control.get_theme_stylebox(state).duplicate()
+				style.content_margin_left = 16
+				style.content_margin_right = 16
+				control.add_theme_stylebox_override(state, style)
 	else:
 		action("Play example", "Play", play_question)
 		if profile.get("timing", "manual") == "continuous":
@@ -116,11 +131,17 @@ func init_scroll_array():
 			action("Don't know", "Skip", skip_speed)
 		if type == Interaction.NAMING:
 			build_answer_keys()
-			action("Clear answer", "Clear", clear_answer)
-		check_button = action("Check / hear separate tones", "Check", check_answer)
 		if type in [Interaction.MEDITATION, Interaction.EXTRACTION]:
-			report_buttons.append(action("Matched (self-check)", "SelfCorrect", report_self.bind(true)))
-			report_buttons.append(action("Needs work (self-check)", "SelfIncorrect", report_self.bind(false)))
+			var check_row = generate_hbox([])
+			scroll_array.add_child(check_row)
+			check_button = action("Check", "Check", check_answer, check_row)
+			report_buttons.append(action("I got it right", "SelfCorrect", report_self.bind(true), check_row))
+			report_buttons.append(action("Needs work", "SelfIncorrect", report_self.bind(false)))
+		else:
+			var check_row = generate_hbox([])
+			scroll_array.add_child(check_row)
+			check_button = action("Check", "Check", check_answer, check_row)
+			action("Clear answer", "Clear", clear_answer, check_row)
 		if profile.get("semitone_help", false):
 			action("Half step up", "HelpUp", neighbor.bind(1))
 			action("Half step down", "HelpDown", neighbor.bind(-1))
@@ -135,18 +156,44 @@ func init_scroll_array():
 		if profile.get("choose_timbre", false):
 			for index in MidiPlayer.INSTRUMENTS.size():
 				action(MidiPlayer.INSTRUMENTS[index].name, "Timbre%d" % index, select_timbre.bind(index))
-		action("Next example", "Next", request_next)
+	if type not in [Interaction.ASSOCIATION, Interaction.EXPLORATION]:
+		if type == Interaction.JUDGMENT:
+			action("Restart", "Restart", restart_practice)
+		else:
+			action_row([["Next", "Next", request_next], ["Restart", "Restart", restart_practice]])
+	verification_label = text_block("", "VerificationStatus")
 	if type in [Interaction.MEDITATION, Interaction.EXTRACTION, Interaction.NAMING]:
 		build_settings()
 	next_example()
 
 func build_answer_keys():
-	answer_grid = GridContainer.new()
-	answer_grid.name = "AnswerKeys"
-	answer_grid.columns = 3
-	scroll_array.add_child(answer_grid)
-	for pitch in 12:
-		answer_buttons.append(action(NAMES[pitch], "Answer%d" % pitch, enter_note.bind(pitch), answer_grid))
+	keyboard = load("res://components/keyboard.tscn").instantiate()
+	scroll_array.add_child(keyboard)
+	keyboard.register_on_key_press_callback(self, "on_keyboard_answer")
+	for pitch in KEY_PITCHES:
+		answer_buttons.append(keyboard.get_key_node("KEY_" + pitch.to_upper()))
+
+func sync_keyboard_answer():
+	if not is_instance_valid(keyboard):
+		return
+	keyboard.pitchList.clear()
+	for pitch in answer:
+		keyboard.pitchList.append(KEY_PITCHES[int(pitch)])
+	keyboard.textbox.text = ", ".join(PackedStringArray(keyboard.pitchList))
+
+func on_keyboard_answer(pitches: Array):
+	if profile.get("timing", "manual") == "continuous":
+		if not pitches.is_empty():
+			enter_note(KEY_PITCHES.find(pitches.back()))
+		keyboard.pitchList.clear()
+		keyboard.textbox.text = ""
+		return
+	if not checked:
+		answer.clear()
+		for pitch in pitches.slice(0, notes.size()):
+			answer.append(KEY_PITCHES.find(pitch))
+		status.text = "Your answer: " + classes_text(answer)
+	sync_keyboard_answer()
 
 func build_settings():
 	action("Practice options / note collection", "Options", toggle_settings)
@@ -318,12 +365,15 @@ func make_notes() -> Array:
 func next_example():
 	example_epoch += 1
 	intonation_ready = false
+	intonation_advance_pending = false
+	intonation_playing = false
 	MidiPlayer.allNotesOff()
 	checked = false
 	recorded = false
 	assisted = false
 	neighbor_offset = 0
 	answer.clear()
+	sync_keyboard_answer()
 	notes = make_notes()
 	example_profile = profile.duplicate(true)
 	if profile.has("reference_cycle"):
@@ -348,8 +398,14 @@ func next_example():
 	else:
 		prompt.text = "Ready - %d tone(s) - %s" % [notes.size(), profile.presentation]
 	status.text = "No starting tone has been played." if profile.get("silent_first", false) else "Press Play when ready."
+	if profile.interaction == Interaction.JUDGMENT:
+		prompt.text = "Press Play to start."
+		status.text = ""
+		status.hide()
 	if profile.interaction == Interaction.EXPLORATION:
-		prompt.text = "Phone keyboard - tap keys to play"
+		# Mode is shown on its control; selected notes belong only in the keyboard.
+		prompt.hide()
+		status.hide()
 	if profile.interaction == Interaction.ADJUSTMENT:
 		prompt.text = "Find %s by ear. The adjustment is hidden until Check." % note_text([profile.target_midi])
 	refresh_controls()
@@ -361,16 +417,23 @@ func request_next():
 	stop_speed()
 	next_example()
 
+func restart_practice():
+	stop_speed()
+	Global.reset_phone_verification(Global.get_practice(), example_profile)
+	next_example()
+
 func refresh_verification():
 	var practice = Global.get_practice()
 	var policy = Verification.for_practice(practice)
-	verification_label.text = Verification.text(Global.get_phone_verification_state(practice, example_profile, policy), policy)
+	var state = Global.get_phone_verification_state(practice, example_profile, policy)
+	verification_label.text = "Open practice"
 	if policy.get("kind") == "consecutive":
-		if profile.interaction == Interaction.EXTRACTION:
-			verification_label.text += "\nSinging is self-assessed; one full example counts, not each tone."
-		if profile.get("choose_pool", false):
-			verification_label.text += "\nConfigured phone collection; the source pitch pool/transposition is unresolved."
-		verification_label.text += "\nErrors restart the current round. Help earns no credit. Completed rounds are retained (app policy)."
+		var passed = Verification.passed(state, policy)
+		verification_label.text = "Score %d/%d correct" % [int(policy.target) if passed else int(state.get("streak", 0)), int(policy.target)]
+		if passed:
+			verification_label.text += "\n%d/%d verification rounds passed" % [int(policy.rounds), int(policy.rounds)]
+		elif int(policy.rounds) > 1:
+			verification_label.text += "\nRound %d/%d" % [int(state.get("rounds_completed", 0)) + 1, int(policy.rounds)]
 
 func refresh_controls():
 	for control in report_buttons:
@@ -420,11 +483,13 @@ func enter_note(pitch: int):
 		return
 	if answer.size() < notes.size():
 		answer.append(pitch)
+	sync_keyboard_answer()
 	status.text = "Your answer: " + classes_text(answer)
 
 func clear_answer():
 	if not checked:
 		answer.clear()
+		sync_keyboard_answer()
 		status.text = "Answer cleared."
 
 func check_answer():
@@ -473,7 +538,7 @@ func toggle_speed():
 		if speed_pending:
 			finish_speed_answer(false)
 		stop_speed()
-		status.text = "Stream stopped - %d/%d correct" % [speed_correct, speed_total]
+		status.text = "Stopped - %d/%d correct" % [speed_correct, speed_total]
 	else:
 		speed_running = true
 		speed_elapsed = 0.0
@@ -484,7 +549,7 @@ func start_speed_tone():
 	next_example()
 	speed_pending = true
 	MidiPlayer.play_phone_notes(groups(), mini(700, int(speed_interval * 500)))
-	status.text = "Tap a note or Don't know - %d/%d correct" % [speed_correct, speed_total]
+	status.text = "Name it - %d/%d correct" % [speed_correct, speed_total]
 
 func finish_speed_answer(correct: bool):
 	if not speed_pending:
@@ -548,33 +613,64 @@ func select_color_tone(index: int):
 	next_example()
 
 func build_freeplay():
-	action("Single keys / build chord", "ChordMode", toggle_chord_mode)
-	action("Play selected chord", "PlayChord", play_free_chord)
-	action("Clear chord", "ClearChord", clear_free_chord)
-	var grid = GridContainer.new()
-	grid.columns = 3
-	scroll_array.add_child(grid)
-	for midi in range(profile.low, profile.high + 1):
-		action(note_text([midi]), "Key%d" % midi, free_key.bind(midi), grid)
+	action("Mode: single notes", "ChordMode", toggle_chord_mode)
+	action_row([["Play chord", "PlayChord", play_free_chord], ["Clear chord", "ClearChord", clear_free_chord]])
+	action_row([["Octave down", "OctaveDown", shift_freeplay_octave.bind(-1)], ["Octave up", "OctaveUp", shift_freeplay_octave.bind(1)]])
+	freeplay_register_label = text_block("", "FreeplayRegister")
+	keyboard = load("res://components/keyboard.tscn").instantiate()
+	scroll_array.add_child(keyboard)
+	keyboard.register_on_key_press_callback(self, "on_freeplay_key")
+	freeplay_octave = floori(float(profile.low) / 12.0) * 12
+	sync_freeplay_keyboard()
+
+func shift_freeplay_octave(direction: int):
+	var first = floori(float(profile.low) / 12.0) * 12
+	var last = floori(float(profile.high) / 12.0) * 12
+	freeplay_octave = clampi(freeplay_octave + direction * 12, first, last)
+	sync_freeplay_keyboard()
+
+func on_freeplay_key(pitches: Array):
+	if pitches.is_empty():
+		# The shared answer display acts as backspace for the selected chord.
+		if chord_mode and not chord_notes.is_empty():
+			chord_notes.pop_back()
+	else:
+		free_key(freeplay_octave + KEY_PITCHES.find(pitches.back()))
+	sync_freeplay_keyboard()
+
+func sync_freeplay_keyboard():
+	if not is_instance_valid(keyboard):
+		return
+	keyboard.pitchList.clear()
+	keyboard.textbox.text = note_text(chord_notes) if chord_mode else ""
+	scroll_array.get_node("ChordMode").text = "Mode: chord" if chord_mode else "Mode: single notes"
+	freeplay_register_label.text = "Octave %d" % (freeplay_octave / 12 - 1)
+	for pitch in 12:
+		var midi = freeplay_octave + pitch
+		var key = keyboard.get_key_node("KEY_" + KEY_PITCHES[pitch].to_upper())
+		key.disabled = midi < profile.low or midi > profile.high
+		key.modulate = Color.SKY_BLUE if chord_mode and midi in chord_notes else Color.WHITE
 
 func toggle_chord_mode():
 	chord_mode = not chord_mode
-	status.text = "Build chord: tap notes, then Play selected chord." if chord_mode else "Single-key mode."
+	sync_freeplay_keyboard()
 
 func free_key(midi: int):
+	if midi < profile.low or midi > profile.high:
+		return
 	if chord_mode:
 		if midi in chord_notes:
 			chord_notes.erase(midi)
 		else:
 			chord_notes.append(midi)
-		status.text = "Chord: " + note_text(chord_notes)
 	else:
 		MidiPlayer.play_phone_notes([[midi]])
 		Global.record_phone_attempt("keyboard_play", {"notes": [midi]})
+	sync_freeplay_keyboard()
 
 func clear_free_chord():
 	chord_notes.clear()
-	status.text = "Chord cleared."
+	sync_freeplay_keyboard()
 
 func play_free_chord():
 	if not chord_notes.is_empty():
@@ -607,24 +703,68 @@ func check_tuning():
 	record_attempt("tuning_checked")
 
 func play_intonation():
+	if intonation_advance_pending:
+		return
 	example_epoch += 1
 	var epoch = example_epoch
 	intonation_ready = false
+	intonation_playing = true
+	MidiPlayer.allNotesOff()
+	if not recorded:
+		prompt.text = "Flat, in tune, or sharp?"
+	refresh_controls()
 	MidiPlayer.play_phone_notes([[profile.target_midi]], 800)
 	await get_tree().create_timer(0.9).timeout
 	if not is_inside_tree() or back_navigation_pending or epoch != example_epoch or process_mode == Node.PROCESS_MODE_DISABLED:
 		return
 	MidiPlayer.play_phone_notes([[profile.target_midi]], 1000)
 	MidiPlayer.set_tuning_cents(comparison_cents)
+	await get_tree().create_timer(1.05).timeout
+	if not is_inside_tree() or back_navigation_pending or epoch != example_epoch or process_mode == Node.PROCESS_MODE_DISABLED:
+		return
+	intonation_playing = false
 	intonation_ready = true
+	refresh_controls()
 
 func judge_intonation(direction: int):
-	if recorded or not intonation_ready:
+	if intonation_advance_pending:
+		return
+	if not intonation_ready:
+		prompt.text = "Listen first." if intonation_playing else "Press Play to start."
 		return
 	var expected = signi(int(comparison_cents))
 	checked = true
-	status.text = ("Correct" if direction == expected else "Compare again") + " - test tone %+.0f cents" % comparison_cents
-	record_attempt("correct" if direction == expected else "incorrect")
+	status.text = ""
+	status.hide()
+	var correct = direction == expected
+	# A wrong example can be replayed and corrected, but correcting that same
+	# example must not earn fresh verification credit or another attempt record.
+	if not recorded:
+		record_attempt("correct" if correct else "incorrect")
+	prompt.text = "Correct!" if correct else "Incorrect - try again."
+	refresh_controls()
+	if correct:
+		var policy = Verification.for_practice(Global.get_practice())
+		var state = Global.get_phone_verification_state(Global.get_practice(), example_profile, policy)
+		if Verification.passed(state, policy):
+			intonation_ready = false
+			prompt.text = "Verification complete!"
+		else:
+			advance_intonation()
+
+func advance_intonation():
+	intonation_advance_pending = true
+	intonation_ready = false
+	var epoch = example_epoch
+	# Briefly show the result, without requiring another button press.
+	await get_tree().create_timer(0.3).timeout
+	if not is_inside_tree() or back_navigation_pending or epoch != example_epoch:
+		return
+	if process_mode == Node.PROCESS_MODE_DISABLED:
+		intonation_advance_pending = false
+		return
+	next_example()
+	play_intonation()
 
 func note_text(values: Array) -> String:
 	var names = PackedStringArray()

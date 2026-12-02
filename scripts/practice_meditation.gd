@@ -4,6 +4,7 @@ var batch
 var score = 0
 var assisted = false
 var recall_check_mode = ""
+var debug_panel: VBoxContainer
 
 enum ElementIndex {
 	BACK = -1,
@@ -104,11 +105,14 @@ func init_scroll_array():
 		generate_label(ElementIndex.CHALLENGE, "Sing"),
 		generate_label(ElementIndex.CHALLENGE_STATUS, "D"),
 		]))
-	scroll_array.add_child(generate_hbox([
-		generate_button(ElementIndex.CHECK, "Check", "on_button_pressed"),
-		generate_button(ElementIndex.NEXT, "I sang one" if is_count_practice() else "I got it right", "on_button_pressed"),
-		]))
-	scroll_array.add_child(generate_button(ElementIndex.INCORRECT, "Incorrect / correct", "on_button_pressed"))
+	var check = generate_button(ElementIndex.CHECK, "Check / Play", "on_button_pressed")
+	check.name = "MeditationCheck"
+	scroll_array.add_child(check)
+	var incorrect = generate_button(ElementIndex.INCORRECT, "Incorrect", "on_button_pressed")
+	incorrect.name = "MeditationIncorrect"
+	var correct = generate_button(ElementIndex.NEXT, "I sang one" if is_count_practice() else "Correct", "on_button_pressed")
+	correct.name = "MeditationCorrect"
+	scroll_array.add_child(generate_hbox([incorrect, correct]))
 	if session_is_open() or is_count_practice():
 		var finish = generate_button(ElementIndex.FINISH, "Finish practice", "on_button_pressed")
 		if is_count_practice():
@@ -125,16 +129,22 @@ func init_scroll_array():
 		generate_button(ElementIndex.RESTART, "Restart", "on_button_pressed"),
 		]))
 	scroll_array.add_child(generate_hbox([
-		generate_button(ElementIndex.DEBUG, "Debug", "on_button_pressed")
-		]))
-	scroll_array.add_child(generate_hbox([
 		generate_label(ElementIndex.SCORE, "Score"),
 		generate_label(ElementIndex.SCORE_STATUS, "3/20"),
 		]))
+	debug_panel = VBoxContainer.new()
+	debug_panel.name = "MeditationDebug"
+	debug_panel.add_child(generate_button(ElementIndex.DEBUG, "Debug", "on_button_pressed"))
 	var debug_label = generate_label(ElementIndex.DEBUG_LABEL, "")
 	debug_label.theme = load("res://assets/font_small.tres")
 	debug_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	scroll_array.add_child(debug_label)
+	debug_panel.add_child(debug_label)
+	scroll_array.add_child(debug_panel)
+
+func init_practice_info():
+	super.init_practice_info()
+	if is_instance_valid(debug_panel):
+		scroll_array.move_child(debug_panel, scroll_array.get_child_count() - 1)
 
 func on_button_pressed(index: int):
 	match index:
@@ -159,7 +169,6 @@ func on_button_pressed(index: int):
 				score = 0
 			assisted = true
 			show_score()
-			play_anwser()
 		ElementIndex.FINISH:
 			if is_count_practice() and score < session_total_target():
 				return

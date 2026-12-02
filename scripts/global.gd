@@ -273,6 +273,18 @@ func formula_progress_key(practice: Dictionary) -> String:
 	var definition = JSON.stringify([practice.formula, practice.get("session", {})])
 	return "%s:%s:%s" % [get_masterclass_id_for_practice(practice), practice.id, definition.sha256_text()]
 
+func reset_phone_verification(practice: Dictionary, profile: Dictionary):
+	var policy = preload("res://scripts/verification_policy.gd").for_practice(practice)
+	if policy.get("kind") != "consecutive":
+		return
+	var progress_key = phone_progress_key(practice)
+	var progress = file_data.get("phone_progress", {}).get(progress_key, {})
+	var config_key = preload("res://scripts/verification_policy.gd").configuration_key(profile, policy)
+	if progress.get("verification", {}).has(config_key):
+		progress.verification.erase(config_key)
+		if phone_progress_persistence:
+			save_file()
+
 func get_masterclass_id_for_practice(practice: Dictionary) -> int:
 	var uid = practice.get("practice_uid", practice.get("source_practice_id", ""))
 	if practice_owners.has(uid):

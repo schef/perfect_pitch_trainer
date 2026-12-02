@@ -17,6 +17,7 @@ func correct_example(scene):
 
 func run():
 	var global = root.get_node("Global")
+	preload("res://scripts/practice_test_catalog.gd").apply(global.root, true)
 	var original = global.file_data.duplicate(true)
 	global.phone_progress_persistence = false
 	var count = 0

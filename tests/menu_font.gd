@@ -17,6 +17,7 @@ func run():
 	for control in menu.scroll_array.get_children():
 		if not control is Button:
 			continue
+		assert("[optional]" not in control.text, "Optional metadata must not clutter practice names")
 		var supported = control.get_theme_font("font").get_supported_chars()
 		for character in control.text:
 			assert(character == " " or character in supported, "Tests menu must not trigger missing-glyph fallback: " + control.text)

@@ -12,6 +12,15 @@ func settle():
 
 func run():
 	var global = root.get_node("Global")
+	var menu = global.get_masterclass_by_id(0)
+	assert(menu.practices.size() == 9, "Visible Tests menu contains core activities, not configuration copies")
+	var core_types = {}
+	for practice in menu.practices:
+		assert(practice.id <= 8)
+		if practice.has("interaction_type"):
+			core_types[practice.interaction_type] = true
+	assert(core_types.size() == 7, "The core menu still represents every learner interaction")
+	preload("res://scripts/practice_test_catalog.gd").apply(global.root, true)
 	var midi = root.get_node("MidiPlayer")
 	var saved = global.file_data.duplicate(true)
 	global.phone_progress_persistence = false
@@ -29,6 +38,7 @@ func run():
 				continue
 			assert(Interaction.validate(practice).is_empty())
 			assert(Interaction.LABELS.has(practice.interaction_type))
+			assert(core_types.has(practice.interaction_type), "Each configuration must belong to an existing core interaction")
 			assert(FileAccess.file_exists(Interaction.scene_path(practice)))
 			if practice.has("phone"):
 				assert(not practice.phone.has("mode"))
@@ -72,7 +82,7 @@ func run():
 					scene.free_key(60)
 					assert(not midi.noteActionQueue.is_empty())
 				Interaction.NAMING:
-					assert(scene.find_child("AnswerKeys", true, false) != null)
+					assert(scene.find_child("Keyboard", true, false) != null)
 					if scene.profile.get("timing", "manual") == "continuous":
 						scene.toggle_speed()
 						scene.enter_note(int(scene.notes[0]) % 12)
@@ -92,17 +102,19 @@ func run():
 		scene.queue_free()
 		await settle()
 	assert(seen.size() == 7 and engines.size() == 7, "Tests must cover all seven interactions and legacy sequencing strategies")
-	assert(tests.practices.size() == 23 and ids.has(0) and ids.has(22))
+	assert(tests.practices.size() == 21 and ids.has(0) and ids.has(22))
+	assert(not ids.has(9), "Duplicate silent-first meditation fixture was removed without renumbering IDs")
+	assert(not ids.has(10), "Three-tone extraction uses the existing identification engine, not another menu entry")
 	assert(tests.practices[2].practiceType == "MEDITATION")
 	assert(tests.practices[3].practiceType == "PITCH_IDENTIFY_DRILL")
 	assert(tests.practices[4].practiceType == "PITCH_NAMING_DRILL")
 	# A narrow configuration must be rejected, not silently treated as a new type.
-	var invalid = tests.practices[12].duplicate(true)
+	var invalid = global.get_practice_by_id(0, 12).duplicate(true)
 	invalid.phone.count = 2
 	assert(not Interaction.validate(invalid).is_empty(), "Unsupported continuous-chord combination needs validation")
 	global.file_data = saved
 	global.phone_progress_persistence = true
 	midi.synth.queue_free()
 	await create_timer(0.1).timeout
-	print("Interaction model passed: seven types represented in Tests; 18 added reusable fixtures/configurations; original examples/IDs preserved; all %d course activities mapped and routed; seven renderer strategies exercised; no real progress writes." % course_count)
+	print("Interaction model passed: seven types represented in Tests; 16 added reusable fixtures/configurations; original examples/IDs preserved; all %d course activities mapped and routed; seven renderer strategies exercised; no real progress writes." % course_count)
 	quit()

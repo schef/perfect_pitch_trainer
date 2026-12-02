@@ -268,8 +268,7 @@ func check_manual_scene(practice: Dictionary):
 	root.get_node("MidiPlayer").allNotesOff()
 	root.add_child(scene)
 	await process_frame
-	var instructions = scene.find_child("PhoneInstructions", true, false)
-	assert(instructions != null and instructions.text == practice.phone.instructions)
+	assert(practice.phone.instructions in scene.get_practice_info_text(), "Instructions remain available in the shared Info page")
 	assert(not scene.notes.is_empty())
 	assert(scene.find_child("Check", true, false) is Button or practice.phone.interaction == "listening_judgment")
 	assert(root.get_node("MidiPlayer").noteActionQueue.is_empty())

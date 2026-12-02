@@ -18,7 +18,14 @@ func generate_label(index: int, text: String):
 	l.text = text.replace(" · ", " - ")
 	return l
 	
-func generate_button(index: int, text: String, callback: String):
+func create_practice_label(node_name: String, text: String = "") -> Label:
+	var control = generate_label(0, text)
+	control.name = node_name
+	control.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	control.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	return control
+
+func create_practice_button(text: String) -> Button:
 	var b = button.instantiate()
 	var btn
 	if (text == "<-"):
@@ -35,6 +42,10 @@ func generate_button(index: int, text: String, callback: String):
 		b.text = text.replace(" · ", " - ")
 		btn = load("res://assets/btn_v%d.tres" % [rng.randi_range(1, 3)])
 	b.set_theme(btn)
+	return b
+
+func generate_button(index: int, text: String, callback: String):
+	var b = create_practice_button(text)
 	if scene_file_path in ["res://scenes/root.tscn", "res://scenes/masterclass.tscn"] or index in [-1, -2]:
 		b.pressed.connect(on_navigation_tap.bind(b, callback, index))
 	else:
@@ -159,6 +170,8 @@ func get_practice_info_text() -> String:
 		lines.append("Interaction: " + preload("res://scripts/practice_interaction.gd").LABELS[practice.interaction_type])
 		lines.append("Configuration: " + str(practice.interaction_config))
 		lines.append("Session / verification policy: " + str(preload("res://scripts/verification_policy.gd").for_practice(practice)))
+		if practice.has("phone"):
+			lines.append("Verification: errors restart the current round; helped examples earn no credit. Completed rounds are retained until Restart. Restart clears only this configuration's verification progress, not attempt history. Singing is self-assessed; each complete example counts once. Open practice has no numerical passing quota.")
 	for window in info.get("source_windows", []):
 		lines.append("%s–%s: %s" % [source_time(window.start), source_time(window.end), window.description])
 	for field in ["audience", "materials", "presentation", "response", "source_instructions", "correction", "completion", "implementation_decisions", "app_adaptations", "uncertainties"]:

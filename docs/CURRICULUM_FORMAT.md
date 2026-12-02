@@ -51,8 +51,11 @@ hydrates source notes once at startup for the existing Info screens. This is a
 maintainability split, not a claim of lazy loading or measured startup speedup.
 User settings and progress remain separate in the existing user storage.
 
-`curriculum/interaction_tests.json` still defines additional developer fixtures.
-They are appended once at runtime rather than duplicated in lesson files.
+`curriculum/interaction_tests.json` defines four additional core `fixtures` for
+the Tests menu. Its separate `configurations` list is loaded only by automated
+tests using `PracticeTestCatalog.apply(root, true)`, not appended to the normal
+menu. These retain coverage of timing, assistance, tone collections and sequencing
+without presenting them as additional practice types.
 Historical source-review documents may reference the former monolithic file and
 supplements; those are not active authoring paths anymore.
 

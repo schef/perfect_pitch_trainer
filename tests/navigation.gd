@@ -72,7 +72,7 @@ func run():
 				assert(global.practice_index == -1)
 				assert(global.masterclass_index == m)
 			phone_count += 1
-	assert(phone_count == 92, "79 course adaptations plus 13 phone configuration examples in Tests")
+	assert(phone_count == 83, "79 course adaptations plus four distinct core interactions in Tests")
 	global.reset_practice_index()
 	global.reset_masterclass_index()
 	change_scene_to_file("res://scenes/root.tscn")
@@ -82,6 +82,6 @@ func run():
 		assert(not button.toggle_mode)
 		assert(button.focus_mode == Control.FOCUS_NONE)
 		assert(button.get_theme_stylebox("hover") == button.get_theme_stylebox("normal"))
-	print("Navigation tests passed: Android Back hierarchy, all 92 phone practices/fixtures via arrow/system Back, and touch button styling.")
+	print("Navigation tests passed: Android Back hierarchy, all 83 phone practices/fixtures via arrow/system Back, and touch button styling.")
 	# At the main menu, Back must exit rather than selecting lesson -1.
 	global.notification(Node.NOTIFICATION_WM_GO_BACK_REQUEST)

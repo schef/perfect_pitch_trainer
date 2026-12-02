@@ -2,7 +2,7 @@ extends RefCounted
 
 const CONFIGURATION_FIELDS = ["practiceType", "maxHits", "formula", "example_rule", "session", "meditation", "mixed_pattern", "reference_pattern", "missing_tone", "semitone_assistance"]
 
-static func apply(root: Dictionary):
+static func apply(root: Dictionary, configurations_only: bool = false):
 	var tests: Dictionary = {}
 	for lesson in root.masterclasses:
 		if int(lesson.id) == 0:
@@ -16,7 +16,10 @@ static func apply(root: Dictionary):
 		original.info = {"purpose": original.description, "source_audio": "Original app test example (not a course assignment)",
 			"review_status": "app_test_example", "source_windows": [], "source_instructions": []}
 	var definitions = JSON.parse_string(FileAccess.get_file_as_string("res://curriculum/interaction_tests.json"))
-	for fixture in definitions.fixtures:
+	# Additional configurations are exercised by automated tests, not duplicated
+	# in the visible practice menu. Runtime calls use only the core fixtures.
+	var fixtures = definitions.configurations if configurations_only else definitions.fixtures
+	for fixture in fixtures:
 		var practice = {"id": fixture.id, "title": fixture.title,
 			"description": fixture.get("instructions", "Configuration example using the same engine as the course."),
 			"practice_uid": "interaction-test-%02d" % int(fixture.id),
@@ -56,3 +59,7 @@ static func apply(root: Dictionary):
 			push_error("Duplicate Tests ID: " + str(practice.id))
 		else:
 			tests.practices.append(practice)
+			if configurations_only:
+				var error = preload("res://scripts/practice_interaction.gd").bind(practice)
+				if not error.is_empty():
+					push_error(error)
