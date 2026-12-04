@@ -1,0 +1,85 @@
+extends SceneTree
+
+func _initialize():
+	call_deferred("run")
+
+func run():
+	var global = root.get_node("Global")
+	var midi = root.get_node("MidiPlayer")
+	var saved = global.file_data.duplicate(true)
+	for m in global.root.masterclasses.size():
+		if global.root.masterclasses[m].id == 2:
+			global.set_masterclass_index(m)
+	global.set_practice_index(2)
+	midi.allNotesOff()
+	var scene = load("res://scripts/practice_interaction.gd").scene_path(global.get_practice())
+	var screen = load(scene).instantiate()
+	root.add_child(screen)
+	await process_frame
+	assert(screen.is_listening_only() and screen.batch == null)
+	assert(midi.noteActionQueue.is_empty(), "Listening-only activities open silently")
+	assert(screen.scroll_array.get_child_count() == 2, "Only Back and the two-note row")
+	var row = screen.scroll_array.get_child(1)
+	assert(row.get_child_count() == 2)
+	assert(row.get_child(0).text == "F#" and row.get_child(1).text == "Eb")
+	for control in row.get_children():
+		midi.allNotesOff()
+		control.pressed.emit()
+		assert(not midi.noteActionQueue.is_empty())
+	assert(global.file_data == saved, "Listening must not record a score or completion")
+	screen.queue_free()
+	await process_frame
+	for m in global.root.masterclasses.size():
+		if global.root.masterclasses[m].id == 3:
+			global.set_masterclass_index(m)
+	global.set_practice_index(2)
+	midi.allNotesOff()
+	screen = load(load("res://scripts/practice_interaction.gd").scene_path(global.get_practice())).instantiate()
+	root.add_child(screen)
+	await process_frame
+	assert(midi.noteActionQueue.is_empty())
+	assert(screen.scroll_array.get_child_count() == 3, "Back, note row, octave row only")
+	row = screen.scroll_array.get_child(1)
+	assert(row.get_child_count() == 3)
+	assert(row.get_child(0).text == "F#" and row.get_child(1).text == "Eb" and row.get_child(2).text == "Ab")
+	var octave_row = screen.scroll_array.get_child(2)
+	assert(octave_row.get_child(0).text == "Octave -" and octave_row.get_child(1).text == "Octave +")
+	assert(screen.subtitle.text == "Octave 4")
+	for offset in [0, 1, -1]:
+		screen.shift_listening_octave(offset - screen.listening_octave_offset)
+		assert(midi.noteActionQueue.is_empty(), "Octave changes must not autoplay")
+		for i in 3:
+			row.get_child(i).pressed.emit()
+			assert(midi.noteActionQueue.size() == 1)
+			assert(midi.noteActionQueue[0].midi == [66, 63, 68][i] + offset * 12)
+	screen.shift_listening_octave(-10)
+	assert(screen.listening_octave_offset == -1)
+	screen.shift_listening_octave(10)
+	assert(screen.listening_octave_offset == 1)
+	assert(global.file_data == saved)
+	screen.queue_free()
+	await process_frame
+	global.set_practice_index(3)
+	midi.allNotesOff()
+	screen = load(load("res://scripts/practice_interaction.gd").scene_path(global.get_practice())).instantiate()
+	root.add_child(screen)
+	await process_frame
+	assert(midi.noteActionQueue.is_empty(), "Chord listening opens silently")
+	assert(screen.scroll_array.get_child_count() == 2)
+	row = screen.scroll_array.get_child(1)
+	assert(row.get_child_count() == 2)
+	assert(row.get_child(0).text == "F# major" and row.get_child(1).text == "Eb major")
+	var chords = [[54, 58, 61], [51, 55, 58]]
+	for i in 2:
+		row.get_child(i).pressed.emit()
+		assert(midi.noteActionQueue.size() == 3, "One major triad, not stacked previous playback")
+		for note in 3:
+			assert(midi.noteActionQueue[note].midi == chords[i][note])
+			assert(midi.noteActionQueue[note].startTimestamp == midi.noteActionQueue[0].startTimestamp, "Chord tones sound together")
+	assert(global.file_data == saved)
+	screen.queue_free()
+	await process_frame
+	midi.synth.queue_free()
+	await create_timer(0.25).timeout
+	print("Listening-only passed: tone/chord layouts, optional octaves, correct simultaneous major triads, silent opening/octave changes and no scoring.")
+	quit()

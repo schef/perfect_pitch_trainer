@@ -42,7 +42,18 @@
         "target": 1
       },
       "source_practice_id": "master-class-03-p01",
-      "title": "Return to pitch-quality listening, including octave exploration",
+      "title": "Listen - F# / Eb / Ab",
+      "show_review_marker": false,
+      "controls": {
+        "mode": "listen_only",
+        "tones": [
+          {"label": "F#", "midi": 66},
+          {"label": "Eb", "midi": 63},
+          {"label": "Ab", "midi": 68}
+        ],
+        "octave_range": [-1, 1],
+        "register_basis": "App playback choice: start in octave 4, with octave 3 and 5 available. The source prescribes no numerical register bounds."
+      },
       "verification": {
         "basis": "No resolved numerical verification requirement",
         "completion_kind": "exploratory_assignment",
@@ -51,14 +62,14 @@
         "target": 0
       },
       "template": "PHONE_PRACTICE",
-      "type": "meditation",
+      "type": "pitch_extraction",
       "generation": {
         "phone": {
           "configurable": true,
           "count": 1,
           "high": 84,
-          "instructions": "Play, listen, and imagine the tone. Replay whenever you need.",
-          "interaction": "meditation",
+          "instructions": "Tap F#, Eb, or Ab to listen gently. Use Octave - and Octave + to explore the same tones in another register. No score, naming test, or verification round is required. Octaves 3-5 are app playback choices, not source requirements.",
+          "interaction": "pitch_extraction",
           "low": 48,
           "pool": [
             3,
@@ -81,7 +92,16 @@
         "target": 1
       },
       "source_practice_id": "master-class-03-p02",
-      "title": "Explore pitch qualities in major chords",
+      "title": "Listen - F# major / Eb major",
+      "show_review_marker": false,
+      "controls": {
+        "mode": "listen_only",
+        "tones": [
+          {"label": "F# major", "notes": [54, 58, 61]},
+          {"label": "Eb major", "notes": [51, 55, 58]}
+        ],
+        "register_basis": "App voicing choice: root-position F#3-A#3-C#4 and Eb3-G3-Bb3. The source prescribes no voicing or octave."
+      },
       "verification": {
         "basis": "No resolved numerical verification requirement",
         "completion_kind": "exploratory_assignment",
@@ -90,7 +110,7 @@
         "target": 0
       },
       "template": "PHONE_PRACTICE",
-      "type": "meditation",
+      "type": "pitch_extraction",
       "generation": {
         "phone": {
           "chord_qualities": {
@@ -124,8 +144,8 @@
           "configurable": true,
           "count": 1,
           "high": 72,
-          "instructions": "Choose a chord quality. Listen, imagine the chord and its individual tones, then Check to hear them separately.",
-          "interaction": "meditation",
+          "instructions": "Tap F# major or Eb major and listen gently for differences in their overall qualities. This is not a naming test and has no score or verification round. Root-position voicings in the app are playback choices, not source requirements.",
+          "interaction": "pitch_extraction",
           "low": 48,
           "pool": [
             3,

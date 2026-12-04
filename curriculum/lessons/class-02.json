@@ -30,7 +30,16 @@
         "target": 1
       },
       "source_practice_id": "master-class-02-p01",
-      "title": "Listen for F-sharp and E-flat pitch qualities on your own instrument",
+      "title": "Listen - F# / Eb",
+      "show_review_marker": false,
+      "controls": {
+        "mode": "listen_only",
+        "tones": [
+          {"label": "F#", "midi": 66},
+          {"label": "Eb", "midi": 63}
+        ],
+        "register_basis": "App playback choice: F#4 and Eb4, not a prescribed source octave."
+      },
       "verification": {
         "basis": "No resolved numerical verification requirement",
         "completion_kind": "exploratory_assignment",
@@ -39,14 +48,14 @@
         "target": 0
       },
       "template": "PHONE_PRACTICE",
-      "type": "meditation",
+      "type": "pitch_extraction",
       "generation": {
         "phone": {
           "configurable": true,
           "count": 1,
           "high": 72,
-          "instructions": "Play, listen, and imagine the tone. Replay whenever you need.",
-          "interaction": "meditation",
+          "instructions": "Tap F# or Eb to hear that tone and explore its sound at your own pace. There is no score or verification round. F#4 and Eb4 are app playback choices, not a prescribed source octave. Original own-instrument instructions remain in the source notes.",
+          "interaction": "pitch_extraction",
           "low": 48,
           "pool": [
             3,

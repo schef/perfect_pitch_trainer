@@ -4,6 +4,28 @@ var batch
 var score = 0
 var assisted = false
 var debug_panel: VBoxContainer
+var listening_octave_offset := 0
+
+func is_listening_only() -> bool:
+	return Global.get_practice().get("controls", {}).get("mode") == "listen_only"
+
+func play_configured_notes(notes: Array):
+	MidiPlayer.allNotesOff()
+	var transposed = []
+	for midi in notes:
+		transposed.append(clampi(int(midi) + listening_octave_offset * 12, 0, 127))
+	MidiPlayer.play_phone_notes([transposed])
+
+func shift_listening_octave(direction: int):
+	var bounds = Global.get_practice().controls.octave_range
+	listening_octave_offset = clampi(listening_octave_offset + direction, int(bounds[0]), int(bounds[1]))
+	MidiPlayer.allNotesOff()
+	update_listening_octave()
+
+func update_listening_octave():
+	var first = Global.get_practice().controls.tones[0]
+	var first_midi = int(first.notes[0] if first.has("notes") else first.midi)
+	subtitle.text = "Octave %d" % (int(first_midi / 12) - 1 + listening_octave_offset)
 
 enum ElementIndex {
 	BACK = -1,
@@ -47,14 +69,33 @@ func next_batch():
 	
 func _ready():
 	super._ready()
-	next_batch()
+	if not is_listening_only():
+		next_batch()
 
 func init_header():
 	title.text = Global.get_title()
-	subtitle.text = Global.get_description()
+	subtitle.text = "Tap a note to listen." if is_listening_only() else Global.get_description()
+	if is_listening_only() and Global.get_practice().controls.tones[0].has("notes"):
+		subtitle.text = "Tap a chord to listen."
 
 func init_scroll_array():
 	scroll_array.add_child(generate_button(ElementIndex.BACK, "<-", "on_button_pressed"))
+	if is_listening_only():
+		var controls = []
+		for tone in Global.get_practice().controls.tones:
+			var control = create_practice_button(tone.label)
+			var notes: Array = tone.notes if tone.has("notes") else [int(tone.midi)]
+			control.pressed.connect(play_configured_notes.bind(notes))
+			controls.append(control)
+		scroll_array.add_child(generate_hbox(controls))
+		if Global.get_practice().controls.has("octave_range"):
+			var down = create_practice_button("Octave -")
+			var up = create_practice_button("Octave +")
+			down.pressed.connect(shift_listening_octave.bind(-1))
+			up.pressed.connect(shift_listening_octave.bind(1))
+			scroll_array.add_child(generate_hbox([down, up]))
+			update_listening_octave()
+		return
 	scroll_array.add_child(generate_hbox([
 		generate_button(ElementIndex.CHECK, "Check", "on_button_pressed"),
 		generate_button(ElementIndex.REPEAT, "Repeat", "on_button_pressed"),
@@ -83,6 +124,8 @@ func init_scroll_array():
 	scroll_array.add_child(debug_panel)
 
 func init_practice_info():
+	if is_listening_only():
+		return
 	super.init_practice_info()
 	if is_instance_valid(debug_panel):
 		scroll_array.move_child(debug_panel, scroll_array.get_child_count() - 1)

@@ -24,15 +24,20 @@ func run():
 			var original = source.duplicate(true)
 			var path = Interaction.scene_path(source)
 			assert(path == Adapter.scene_path(source), "Every playable activity must use a core template")
+			if source.get("source_practice_id") == "master-class-02-p01":
+				assert(path == "res://scenes/practice_pitch_identify_drill.tscn", "Class 2 listening uses the core identification interface")
+				assert(source.phone.pool == [3, 6], "Keep the source F-sharp/E-flat collection")
 			var scene = load(path).instantiate()
 			root.add_child(scene)
 			await process_frame
 			if Adapter.needs_review(source):
 				reviewed += 1
 				assert(global.get_practice().has("core_review"))
-				assert("Needs review" in scene.subtitle.text)
+				if global.get_practice().get("controls", {}).get("mode") != "listen_only":
+					assert("Needs review" in scene.subtitle.text)
 				assert("NEEDS REVIEW" in scene.get_practice_info_text())
-				assert(not scene.batch.question.is_empty() and not scene.batch.anwser.is_empty())
+				if global.get_practice().get("controls", {}).get("mode") != "listen_only":
+					assert(not scene.batch.question.is_empty() and not scene.batch.anwser.is_empty())
 				assert(not global.get_practice().has("phone"), "No alternate phone engine behind core naming/recall/extraction")
 				assert(not scene.has_method("toggle_speed"), "Speed is learner-paced, not a timer")
 				var before_progress = global.file_data.duplicate(true)

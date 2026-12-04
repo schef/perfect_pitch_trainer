@@ -2,7 +2,9 @@ extends "res://scripts/template.gd"
 
 const Interaction = preload("res://scripts/practice_interaction.gd")
 const Verification = preload("res://scripts/verification_policy.gd")
-const NAMES = ["C", "C♯", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"]
+# Musical Unicode accidentals trigger system fallback with different metrics.
+# Use the existing display font's ASCII accidentals to keep row heights stable.
+const NAMES = ["C", "C#", "D", "Eb", "E", "F", "F#", "G", "Ab", "A", "Bb", "B"]
 var profile: Dictionary
 var notes: Array = []
 var answer: Array = []
@@ -35,6 +37,7 @@ const KEY_PITCHES = ["c", "cis", "d", "es", "e", "f", "fis", "g", "as", "a", "b"
 var colors: Dictionary = {}
 var color_index = 0
 var color_picker: ColorPickerButton
+var color_keys: Array[Button] = []
 var previous_instrument = -1
 var references = [45, 50]
 var reference_gap = 1
@@ -395,6 +398,7 @@ func next_example():
 		prompt.text = "Imagine this sequence silently:\n" + note_text(notes)
 	elif profile.interaction == Interaction.ASSOCIATION:
 		prompt.text = "Tone %d/%d - %s" % [color_index + 1, profile.occurrences.size(), note_text(notes)]
+		update_color_selection()
 	else:
 		prompt.text = "Ready - %d tone(s) - %s" % [notes.size(), profile.presentation]
 	status.text = "No starting tone has been played." if profile.get("silent_first", false) else "Press Play when ready."
@@ -577,13 +581,36 @@ func _process(delta: float):
 
 func build_colors():
 	action("Listen to selected tone", "Play", play_question)
-	var chart = GridContainer.new()
+	var chart = VBoxContainer.new()
 	chart.name = "ColorChart"
-	chart.columns = 3
 	scroll_array.add_child(chart)
+	keyboard = load("res://components/keyboard.tscn").instantiate()
+	chart.add_child(keyboard)
+	keyboard.register_on_key_press_callback(self, "on_color_keyboard")
+	var assigned = {}
+	var extra_keys = generate_hbox([])
+	extra_keys.name = "AdditionalColorTones"
+	chart.add_child(extra_keys)
 	for index in profile.occurrences.size():
-		var tile = action(note_text([profile.occurrences[index]]), "Color%d" % index, select_color_tone.bind(index), chart)
-		tile.modulate = Color(colors.get(str(index), "ffffff"))
+		var pitch = int(profile.occurrences[index]) % 12
+		var tile: Button
+		if not assigned.has(pitch):
+			assigned[pitch] = index
+			tile = keyboard.get_key_node("KEY_" + KEY_PITCHES[pitch].to_upper())
+		else:
+			# Repeated octave occurrences retain separate colors (e.g. upper C).
+			tile = load("res://components/key_white.tscn").instantiate()
+			tile.name = "Color%d" % index
+			tile.text = note_text([profile.occurrences[index]])
+			tile.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+			tile.pressed.connect(select_color_tone.bind(index))
+			extra_keys.add_child(tile)
+		color_keys.append(tile)
+		if colors.has(str(index)):
+			color_key(tile, Color(colors[str(index)]))
+	extra_keys.visible = extra_keys.get_child_count() > 0
+	for pitch in 12:
+		keyboard.get_key_node("KEY_" + KEY_PITCHES[pitch].to_upper()).disabled = not assigned.has(pitch)
 	color_picker = ColorPickerButton.new()
 	color_picker.name = "ToneColor"
 	color_picker.custom_minimum_size = Vector2(0, 110)
@@ -592,6 +619,33 @@ func build_colors():
 	scroll_array.add_child(color_picker)
 	action("Previous tone", "Previous", move_color.bind(-1))
 	action("Next tone", "Next", move_color.bind(1))
+	update_color_selection()
+
+func on_color_keyboard(pitches: Array):
+	if not pitches.is_empty():
+		var pitch = KEY_PITCHES.find(pitches.back())
+		for index in profile.occurrences.size():
+			if int(profile.occurrences[index]) % 12 == pitch:
+				select_color_tone(index)
+				break
+	update_color_selection()
+
+func update_color_selection():
+	keyboard.pitchList.clear()
+	keyboard.textbox.text = note_text([profile.occurrences[color_index]])
+
+func color_key(tile: Button, color: Color):
+	# Tint the familiar key artwork, not the label or the shared resource.
+	# Use its light version for assigned colors so black keys can show the hue.
+	var light_key = load("res://components/key_white.tscn").instantiate()
+	for state in ["normal", "hover", "pressed", "hover_pressed"]:
+		var style = light_key.get_theme_stylebox("pressed" if state == "hover_pressed" else state).duplicate() as StyleBoxTexture
+		style.modulate_color = color
+		tile.add_theme_stylebox_override(state, style)
+	light_key.free()
+	var ink = Color("100c09") if color.get_luminance() > 0.35 else Color.WHITE
+	for state in ["font_color", "font_hover_color", "font_pressed_color", "font_hover_pressed_color"]:
+		tile.add_theme_color_override(state, ink)
 
 func save_color(color: Color):
 	colors[str(color_index)] = color.to_html()
@@ -599,7 +653,7 @@ func save_color(color: Color):
 	if not Global.file_data.get("phone_progress", {}).has(key):
 		Global.record_phone_attempt("color_chart", {"occurrence": color_index}, false)
 	Global.file_data.phone_progress[key].colors = colors.duplicate(true)
-	scroll_array.get_node("ColorChart/Color%d" % color_index).modulate = color
+	color_key(color_keys[color_index], color)
 	if Global.phone_progress_persistence:
 		Global.save_file()
 	status.text = "Personal color saved - %d/%d chosen" % [colors.size(), profile.occurrences.size()]
@@ -611,6 +665,7 @@ func select_color_tone(index: int):
 	color_index = index
 	color_picker.color = Color(colors.get(str(color_index), "ffffff"))
 	next_example()
+	update_color_selection()
 
 func build_freeplay():
 	action("Mode: single notes", "ChordMode", toggle_chord_mode)

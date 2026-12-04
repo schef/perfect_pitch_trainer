@@ -1,6 +1,6 @@
 extends Node
 
-const VERSION = "2.3.0"
+const VERSION = "2.3.1"
 
 var root
 var rng
