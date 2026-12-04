@@ -131,6 +131,17 @@ static func scene_path(practice: Dictionary) -> String:
 	if not error.is_empty():
 		push_error(error)
 		return ""
+	return preload("res://scripts/core_practice_adapter.gd").scene_path(practice)
+
+# Retained only to regression-test the archived specialized implementations.
+# Normal application navigation must use scene_path above.
+static func legacy_scene_path(practice: Dictionary) -> String:
+	if practice.practiceType in SUPPORT:
+		return "res://scenes/practice_%s.tscn" % practice.practiceType.to_lower()
+	var error = validate(practice)
+	if not error.is_empty():
+		push_error(error)
+		return ""
 	var engine = practice.interaction_config.engine
 	if engine == "phone":
 		return "res://scenes/practice_phone_practice.tscn"

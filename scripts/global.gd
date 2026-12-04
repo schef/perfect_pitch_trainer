@@ -1,6 +1,6 @@
 extends Node
 
-const VERSION = "2.2.0"
+const VERSION = "2.3.0"
 
 var root
 var rng
@@ -13,6 +13,32 @@ var phone_progress_persistence = true
 # Session-only navigation state, separate from saved practice progress.
 var menu_scroll_positions: Dictionary = {}
 var scene_change_pending := false
+var core_view: Dictionary = {}
+var core_view_owner: Node
+var core_view_selection := Vector2i(-1, -1)
+
+func begin_core_practice(screen: Node):
+	if practice_index < 0 or masterclass_index < 0:
+		return
+	var source = get_masterclass().practices[practice_index]
+	var adapter = preload("res://scripts/core_practice_adapter.gd")
+	if not adapter.needs_review(source) or screen.scene_file_path != adapter.scene_path(source):
+		return
+	core_view = adapter.view(source)
+	core_view_owner = screen
+	core_view_selection = Vector2i(masterclass_index, practice_index)
+
+func end_core_practice(screen: Node):
+	if core_view_owner == screen:
+		core_view = {}
+		core_view_owner = null
+		core_view_selection = Vector2i(-1, -1)
+
+func has_core_view() -> bool:
+	return not core_view.is_empty() and is_instance_valid(core_view_owner) and core_view_selection == Vector2i(masterclass_index, practice_index)
+
+func core_progress_key() -> String:
+	return "%d:%d:core-review-v1" % [int(get_masterclass().id), int(core_view.id)]
 
 # SceneTree.change_scene_to_file removes the old scene immediately but adds its
 # replacement later. Keep the old scene attached until one deferred operation
@@ -96,6 +122,8 @@ func get_masterclass():
 	return get_root()["masterclasses"][masterclass_index]
 
 func get_practice():
+	if has_core_view():
+		return core_view
 	return get_masterclass()["practices"][practice_index]
 
 func get_self():
@@ -146,6 +174,8 @@ func get_random_number_in_range(minNum: int, maxNum: int):
 	return rng.randi_range(minNum, maxNum)
 
 func get_random_practice_batch():
+	if get_practice().has("core_generation"):
+		return preload("res://scripts/core_practice_adapter.gd").generate(get_practice().core_generation, rng)
 	if get_practice().has("example_rule"):
 		var rule = get_field("example_rule")
 		var generated = preload("res://scripts/practice_formula.gd").generate(rule.formula, rng)
@@ -173,6 +203,13 @@ func load_file():
 	file_data = preload("res://scripts/progress_file.gd").read(FILE_PATH)
 
 func set_score(score: int, familiarity_confirmed: bool = false, persist: bool = true):
+	if has_core_view():
+		if not file_data.has("review_practice_progress"):
+			file_data.review_practice_progress = {}
+		file_data.review_practice_progress[core_progress_key()] = score
+		if persist:
+			save_file()
+		return
 	var masterclass_id = get_masterclass()["id"]
 	var practice_id = get_practice()["id"]
 	if get_practice().has("formula"):
@@ -193,6 +230,8 @@ func set_score(score: int, familiarity_confirmed: bool = false, persist: bool = 
 		save_file()
 
 func get_score(masterclass_id, practice_id):
+	if has_core_view() and get_masterclass().id == masterclass_id and core_view.id == practice_id:
+		return file_data.get("review_practice_progress", {}).get(core_progress_key(), 0)
 	var practice = get_practice_by_id(masterclass_id, practice_id)
 	if practice.has("formula"):
 		return file_data.get("formula_progress", {}).get(formula_progress_key(practice), 0)
@@ -217,6 +256,8 @@ func get_practice_by_id(masterclass_id, practice_id) -> Variant:
 
 func is_practice_finished(masterclass_id, practice_id):
 	var practice = get_practice_by_id(masterclass_id, practice_id)
+	if has_core_view() and get_masterclass().id == masterclass_id and core_view.id == practice_id:
+		return false # Simplified participation is not original source verification.
 	if practice.has("phone"):
 		var policy = preload("res://scripts/verification_policy.gd").for_practice(practice)
 		if policy.get("kind") == "consecutive":

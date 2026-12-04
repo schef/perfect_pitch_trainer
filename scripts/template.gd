@@ -95,12 +95,13 @@ func init_scroll_array():
 	pass
 
 func _ready():
+	Global.begin_core_practice(self)
 	init()
 	init_header()
 	title.text = title.text.replace(" · ", " - ")
 	subtitle.text = subtitle.text.replace(" · ", " - ")
 	if Global.practice_index >= 0 and name != "PracticeInfoScreen":
-		title.text = "%s.%s - %s" % [Global.get_masterclass().id, int(Global.get_practice().id) + 1, title.text]
+		title.text = "%d.%d - %s" % [int(Global.get_masterclass().id), int(Global.get_practice().id) + 1, title.text]
 	# Full descriptions belong on the scrollable Info page, not an unbounded header.
 	title.max_lines_visible = 3
 	title.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
@@ -152,7 +153,7 @@ func get_practice_info_text() -> String:
 	var practice = Global.get_practice()
 	var info = practice.info
 	var lines = PackedStringArray([
-		"Activity: %s.%s" % [Global.get_masterclass().id, int(practice.id) + 1],
+		"Activity: %d.%d" % [int(Global.get_masterclass().id), int(practice.id) + 1],
 		"Practice ID: " + practice.get("practice_uid", practice.get("source_practice_id", "unspecified")),
 		"Source assignment: " + practice.get("source_practice_id", "unspecified"),
 		"Role: " + ("Optional app adaptation; not required class verification" if practice.get("optional", false) else "Source-linked activity"),
@@ -162,9 +163,12 @@ func get_practice_info_text() -> String:
 		"Source: " + str(info.get("source_audio", "")),
 		"Review: " + str(info.get("review_status", "unverified")), ""
 	])
+	if practice.has("core_review"):
+		lines.append("\nNEEDS REVIEW - SIMPLIFIED PRACTICE\n" + practice.core_review)
+		lines.append("Specialized behavior is deferred. This simplified session does not verify the original assignment's rounds, timing or sequence. Original source notes below remain authoritative.")
 	if practice.has("phone_adaptation"):
 		lines.append("Phone delivery: " + practice.phone_adaptation)
-		lines.append("Phone instructions: " + practice.phone.instructions)
+		lines.append("Phone instructions: " + practice.get("phone", {}).get("instructions", practice.get("source_phone_instructions", "")))
 		lines.append("Phone attempts and verification rounds are recorded separately. Singing is self-assessed; physical instrument technique is not assessed.")
 	if practice.has("interaction_type"):
 		lines.append("Interaction: " + preload("res://scripts/practice_interaction.gd").LABELS[practice.interaction_type])
@@ -215,6 +219,7 @@ func _exit_tree():
 	if not menu_scroll_key.is_empty():
 		Global.menu_scroll_positions[menu_scroll_key] = scroll_container.scroll_vertical
 	MidiPlayer.allNotesOff()
+	Global.end_core_practice(self)
 
 func navigate_back():
 	if is_instance_valid(practice_info_screen):

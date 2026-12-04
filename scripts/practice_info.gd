@@ -44,6 +44,6 @@ func on_button_pressed(index: int):
 			return_screen.practice_info_screen = null
 			queue_free()
 		else:
-			Global.change_scene_to_file("res://scenes/practice_%s.tscn" % Global.get_field("practiceType").to_lower())
+			Global.change_scene_to_file(preload("res://scripts/practice_interaction.gd").scene_path(Global.get_practice()))
 	elif index == 0 and not source_url.is_empty():
 		OS.shell_open(source_url)

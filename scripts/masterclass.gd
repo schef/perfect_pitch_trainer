@@ -11,9 +11,11 @@ func init_scroll_array():
 	var ElementIndex = 0
 	for practice in Global.get_practices():
 		# Superfruit has no middle-dot glyph; system fallback stalls menu layout.
-		var text = "%s.%s - %s" % [Global.get_field("id"), int(practice.id) + 1, Global.get_field_from_object(practice, "title")]
+		var text = "%d.%d - %s" % [int(Global.get_field("id")), int(practice.id) + 1, Global.get_field_from_object(practice, "title")]
 		# Optional is curriculum metadata, not part of the button's name.
-		if not practice.get("optional", false):
+		if preload("res://scripts/core_practice_adapter.gd").needs_review(practice):
+			text += " [needs review]"
+		elif not practice.get("optional", false):
 			if practice.has("phone"):
 				text += " [phone]"
 			elif practice.get("implementation_status", "") == "deferred":

@@ -34,7 +34,7 @@ func run():
 			await settle()
 			assert(not scene.notes.is_empty(), practice.source_practice_id)
 			assert(midi.noteActionQueue.is_empty(), "No automatic starting reference")
-			assert(scene.title.text.begins_with("%s.%s" % [lesson.id, int(practice.id) + 1]))
+			assert(scene.title.text.begins_with("%d.%d" % [int(lesson.id), int(practice.id) + 1]))
 			var mode = scene.profile.interaction
 			# Exercise independent capabilities as well as the seven responses.
 			if scene.profile.get("timing", "manual") == "continuous": mode = "speed"

@@ -18,6 +18,8 @@ func run():
 		if not control is Button:
 			continue
 		assert("[optional]" not in control.text, "Optional metadata must not clutter practice names")
+		if not control.text.is_empty():
+			assert(control.text.begins_with("0.") and not control.text.begins_with("0.0."), "Display class.practice, not a decimal class ID")
 		var supported = control.get_theme_font("font").get_supported_chars()
 		for character in control.text:
 			assert(character == " " or character in supported, "Tests menu must not trigger missing-glyph fallback: " + control.text)

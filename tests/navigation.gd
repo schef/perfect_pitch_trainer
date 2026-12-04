@@ -61,7 +61,7 @@ func run():
 			for system_back in [false, true]:
 				global.set_masterclass_index(m)
 				global.set_practice_index(p)
-				change_scene_to_file("res://scenes/practice_phone_practice.tscn")
+				change_scene_to_file(preload("res://scripts/practice_interaction.gd").scene_path(global.get_practice()))
 				await settle()
 				if system_back:
 					global.notification(Node.NOTIFICATION_WM_GO_BACK_REQUEST)

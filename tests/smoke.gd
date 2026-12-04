@@ -18,7 +18,7 @@ func run():
 		await process_frame
 		for practice_index in global.get_masterclass().practices.size():
 			global.set_practice_index(practice_index)
-			var path = "res://scenes/practice_%s.tscn" % global.get_field("practiceType").to_lower()
+			var path = preload("res://scripts/practice_interaction.gd").scene_path(global.get_practice())
 			var scene = load(path).instantiate()
 			assert(scene.get_script() != null and scene.get_script().can_instantiate())
 			root.add_child(scene)
@@ -27,7 +27,7 @@ func run():
 			assert(selector == null)
 			if global.get_field("practiceType") == "SETTINGS":
 				assert(scene.find_child("InstrumentSection", true, false) != null)
-			if scene.get("keyboard") != null:
+			if scene.get("keyboard") != null and scene.get("batch") != null:
 				var answer = global.get_flat_pitch_list(scene.batch.anwser)
 				for pitch in answer:
 					scene.keyboard.on_key_pressed(pitch)

@@ -51,6 +51,42 @@ hydrates source notes once at startup for the existing Info screens. This is a
 maintainability split, not a claim of lazy loading or measured startup speedup.
 User settings and progress remain separate in the existing user storage.
 
+## Core templates and deferred specialization
+
+Application routing in `scripts/practice_interaction.gd` now selects only the
+seven core interactions shown in Tests: meditation, extraction, naming,
+listening judgment, adjustment, association, and exploration. The first three
+use their original dedicated screens; the last four use their shared configurable
+screen. Specialized renderer names remain in source definitions for review and
+archive regression tests, not as alternative application routes.
+
+`scripts/core_practice_adapter.gd` builds temporary runtime views when an old
+configuration needs adaptation. These are marked `[needs review]` in the menu,
+with a simplified-practice notice and the original source instructions in Info.
+They remain playable rather than becoming instructions-only:
+
+- Continuous speed recognition uses ordinary naming; the learner sets the pace.
+- Mixed/reference patterns use ordinary single-tone examples, with the original
+  sequence explained in Info. Where no standalone pool is defined, the explicit
+  chromatic starter-pool simplification is disclosed.
+- Guided meditation uses individual notes from its existing plan.
+- Spaced recall uses its original generator in ordinary meditation, without
+  claiming the old persistent verification protocol.
+- Missing tones retain their tested generator but use the normal naming screen.
+- Other former phone naming/recall/extraction configurations use their configured
+  note pool/count in the core screen. Deferred interval/spacing, collection,
+  chord-quality and assistance behavior is identified in the review notice.
+
+Simplified views are open practice. Their participation is stored separately in
+`review_practice_progress`, never written into original formula/phone/legacy
+verification records. Existing source progress is retained. The source JSON is
+not mutated, so deferred rules remain available for later implementation.
+
+`tests/core_templates.gd` opens every activity through its public core route,
+checks that review views generate usable examples, and checks that original
+definitions and verification records are preserved. Tests of archived engines
+may explicitly use `legacy_scene_path`; application navigation must not use it.
+
 `curriculum/interaction_tests.json` defines four additional core `fixtures` for
 the Tests menu. Its separate `configurations` list is loaded only by automated
 tests using `PracticeTestCatalog.apply(root, true)`, not appended to the normal

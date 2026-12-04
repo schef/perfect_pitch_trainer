@@ -58,7 +58,9 @@ func run():
 		seen[practice.interaction_type] = true
 		engines[practice.interaction_config.engine] = true
 		var original = practice.duplicate(true)
-		var scene = load(Interaction.scene_path(practice)).instantiate()
+		# Archive-specific behavior remains covered, but is no longer exposed by
+		# public routing; core_templates.gd exercises the actual application paths.
+		var scene = load(Interaction.legacy_scene_path(practice)).instantiate()
 		root.add_child(scene)
 		current_scene = scene
 		await settle()
