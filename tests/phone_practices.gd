@@ -124,7 +124,7 @@ func run():
 			midi.allNotesOff()
 			scene.queue_free()
 			await settle()
-	assert(count == 79 and modes.size() >= 7)
+	assert(count == 78 and modes.size() >= 7, "The handbook is now reading material, not a phone exercise")
 	assert(midi.instrument_index == instrument)
 	global.file_data = original
 	global.phone_progress_persistence = true

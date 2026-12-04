@@ -272,7 +272,7 @@ and configure signing locally. To build an installable debug APK:
 
 ```sh
 godot --headless --editor --path . --quit
-godot --headless --path . --export-debug Android apk/perfect_pitch_trainer_2.3.1-debug.apk
+godot --headless --path . --export-debug Android apk/perfect_pitch_trainer_2.3.2-debug.apk
 ```
 
 The debug APK has been built with Godot 4.7.2 and checked for valid signing,
@@ -292,8 +292,8 @@ godot --headless --path . --export-release "Linux x86_64"
 godot --headless --path . --export-release "Windows x86_64"
 ```
 
-- Linux: `builds/linux-x86_64/perfect_pitch_trainer_2.3.1.x86_64`
-- Windows: `builds/windows-x86_64/perfect_pitch_trainer_2.3.1.exe`
+- Linux: `builds/linux-x86_64/perfect_pitch_trainer_2.3.2.x86_64`
+- Windows: `builds/windows-x86_64/perfect_pitch_trainer_2.3.2.exe`
 
 Linux startup is tested locally; Windows startup is tested under Wine, not on
 a native Windows machine. The Windows executable is unsigned. Check the

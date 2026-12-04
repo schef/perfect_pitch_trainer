@@ -166,7 +166,10 @@ func get_practice_info_text() -> String:
 	if practice.has("core_review"):
 		lines.append("\nNEEDS REVIEW - SIMPLIFIED PRACTICE\n" + practice.core_review)
 		lines.append("Specialized behavior is deferred. This simplified session does not verify the original assignment's rounds, timing or sequence. Original source notes below remain authoritative.")
-	if practice.has("phone_adaptation"):
+	if practice.has("text_file"):
+		lines.append("Reading material: " + practice.text_file)
+		lines.append("Supplied OCR transcription; recognition errors are possible. Diagrams and original page layout are not reproduced. Source notes below describe the original assignment.")
+	if practice.has("phone_adaptation") and (practice.has("phone") or practice.has("source_phone_instructions")):
 		lines.append("Phone delivery: " + practice.phone_adaptation)
 		lines.append("Phone instructions: " + practice.get("phone", {}).get("instructions", practice.get("source_phone_instructions", "")))
 		lines.append("Phone attempts and verification rounds are recorded separately. Singing is self-assessed; physical instrument technique is not assessed.")

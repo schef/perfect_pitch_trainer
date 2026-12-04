@@ -51,6 +51,14 @@ hydrates source notes once at startup for the existing Info screens. This is a
 maintainability split, not a claim of lazy loading or measured startup speedup.
 User settings and progress remain separate in the existing user storage.
 
+Comments entries may use `text_file` for local reading material instead of inline
+`text`. Activity 3.5 reads `curriculum/handbook/HANDBOOK.md`, the supplied 50-page
+OCR Markdown file, using the existing full-page Comments screen. Basic headings
+are formatted; document brackets are escaped rather than interpreted as BBCode.
+The OCR warning and source-image links are retained; images are not downloaded
+or embedded. `mark_read_on_exit: false` prevents opening/closing the book from
+certifying that it has been read. Export filters include this handbook directory.
+
 ## Core templates and deferred specialization
 
 Application routing in `scripts/practice_interaction.gd` now selects only the

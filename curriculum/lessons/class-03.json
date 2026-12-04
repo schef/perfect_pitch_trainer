@@ -156,11 +156,14 @@
       }
     },
     {
-      "description": "Review the concepts between live listening sessions. External material required: the original historical Perfect Pitch handbook is not bundled here. You need access to your own original assigned handbook to carry out the reading assignment. Generated transcription-based handbook material is not claimed identical to that original and is not substituted for it. No pages, edition, reading reconstruction or fabricated excerpt are supplied. Reviewing this guidance does not certify that you possess or have read the original. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "description": "Handbook reading. Supplied OCR text may contain recognition errors; diagrams and original page layout are not reproduced. Opening or closing this screen does not certify completion.",
       "id": 4,
       "implementation_status": "phone_adaptation",
       "maxHits": 1,
       "practice_uid": "master-class-03-p03",
+      "text_file": "res://curriculum/handbook/HANDBOOK.md",
+      "text_format": "markdown",
+      "mark_read_on_exit": false,
       "session": {
         "assessment": "self_report",
         "kind": "manual",
@@ -175,26 +178,10 @@
         "rounds": 0,
         "target": 0
       },
-      "template": "PHONE_PRACTICE",
-      "type": "meditation",
-      "generation": {
-        "phone": {
-          "configurable": true,
-          "count": 1,
-          "high": 72,
-          "instructions": "Phone listening guide: listen gently rather than forcing a color label. Imagine the tone before replaying it; compare F-sharp and E-flat. This short guide does not reproduce or replace the original handbook.",
-          "interaction": "meditation",
-          "low": 48,
-          "pool": [
-            3,
-            6
-          ],
-          "presentation": "simultaneous"
-        }
-      }
+      "template": "COMMENTS"
     },
     {
-      "description": "Revisit subtle tone qualities after conceptual review. Return to the live instrument after reading the original assigned handbook; preserve listen–read–listen order. Access to the original reading material is not established here. No generated transcription document is silently substituted and no new note pool or timed round is added. Manual/offline source guidance. The app records only your self-reported participation or review, not pitch mastery, a passed verification round, instrument technique, vocal accuracy or completion of an external artifact. No generated formula, synthesized replacement partner, microphone grading, invented quota or automatic verification is supplied. Follow the source audience, prerequisites and alternatives; this entry does not make an instrument-specific or alternative technique compulsory for every learner.",
+      "description": "After reading the handbook in 3.5, listen again gently to the same tones as 3.3, without straining or forcing a particular quality. No score, timing requirement or verification round is prescribed.",
       "id": 5,
       "implementation_status": "phone_adaptation",
       "maxHits": 1,
@@ -206,6 +193,17 @@
       },
       "source_practice_id": "master-class-03-p04",
       "title": "Listen again after reading",
+      "show_review_marker": false,
+      "controls": {
+        "mode": "listen_only",
+        "tones": [
+          {"label": "F#", "midi": 66},
+          {"label": "Eb", "midi": 63},
+          {"label": "Ab", "midi": 68}
+        ],
+        "octave_range": [-1, 1],
+        "register_basis": "Same app playback choices as 3.3: start in octave 4, with octaves 3 and 5 available. The source prescribes no numerical register bounds."
+      },
       "verification": {
         "basis": "No resolved numerical verification requirement",
         "completion_kind": "assignment_done",
@@ -214,18 +212,19 @@
         "target": 0
       },
       "template": "PHONE_PRACTICE",
-      "type": "meditation",
+      "type": "pitch_extraction",
       "generation": {
         "phone": {
           "configurable": true,
           "count": 1,
-          "high": 72,
-          "instructions": "Play, listen, and imagine the tone. Replay whenever you need.",
-          "interaction": "meditation",
+          "high": 84,
+          "instructions": "After reading the handbook, return to gentle listening. Tap F#, Eb, or Ab; use Octave - and Octave + as in 3.3. No straining, scoring or verification round is required. Octaves 3-5 are app playback choices, not source requirements.",
+          "interaction": "pitch_extraction",
           "low": 48,
           "pool": [
             3,
-            6
+            6,
+            8
           ],
           "presentation": "simultaneous"
         }

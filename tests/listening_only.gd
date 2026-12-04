@@ -79,6 +79,25 @@ func run():
 	assert(global.file_data == saved)
 	screen.queue_free()
 	await process_frame
+	global.set_practice_index(5)
+	var after_reading = global.get_practice()
+	var before_reading = global.get_practice_by_id(3, 2)
+	assert(after_reading.controls.tones == before_reading.controls.tones)
+	assert(after_reading.controls.octave_range == before_reading.controls.octave_range)
+	assert(not after_reading.show_review_marker)
+	midi.allNotesOff()
+	screen = load(load("res://scripts/practice_interaction.gd").scene_path(after_reading)).instantiate()
+	root.add_child(screen)
+	await process_frame
+	assert(midi.noteActionQueue.is_empty())
+	assert(screen.scroll_array.get_child_count() == 3)
+	assert(screen.scroll_array.get_child(1).get_child_count() == 3)
+	screen.scroll_array.get_child(2).get_child(1).pressed.emit()
+	screen.scroll_array.get_child(1).get_child(2).pressed.emit()
+	assert(midi.noteActionQueue.size() == 1 and midi.noteActionQueue[0].midi == 80)
+	assert(global.file_data == saved)
+	screen.queue_free()
+	await process_frame
 	midi.synth.queue_free()
 	await create_timer(0.25).timeout
 	print("Listening-only passed: tone/chord layouts, optional octaves, correct simultaneous major triads, silent opening/octave changes and no scoring.")
