@@ -94,38 +94,7 @@ func check_final_mixed(global, practice: Dictionary, lesson_id: int):
 		assert(classes(steps[0].pitch_classes) == WHITE and classes(steps[1].pitch_classes) == BLACK)
 		assert(int(steps[0].note_count) == 1 and int(steps[1].note_count) == 1)
 		check_open(practice, "keyboard")
-	var scene = final_scene("res://scenes/practice_mixed_pattern.tscn")
-	root.add_child(scene)
-	await process_frame
-	assert(scene.pattern_length() == steps.size(), "Pattern length must follow pattern_steps, not a four-example constant")
-	scene.restart_patterns()
-	scene.next_batch()
-	for position in steps.size():
-		assert(scene.pattern_position == position)
-		assert(scene.batch.notes.size() == int(steps[position].note_count))
-		assert(classes(scene.batch.notes).all(func(pc): return pc in classes(steps[position].pitch_classes)))
-		var answer: Array = global.get_flat_pitch_list(scene.batch.anwser)
-		assert(scene.check_pitch_match(answer))
-		assert(not scene.check_pitch_match(answer.slice(0, answer.size() - 1)))
-		assert(not scene.check_pitch_match(answer + ["c"]))
-		scene.on_key_press(answer)
-	assert(scene.pattern_position == 0)
-	if lesson_id == 19:
-		assert(scene.score == 1 and scene.patterns == 1)
-		# A wrong example invalidates this whole pattern, not completed patterns.
-		scene.record_response(false)
-		assert(not scene.pattern_valid)
-		# Restart the fixture, then verify the complete source quota without saving.
-		scene.restart_patterns()
-		for pattern in 30:
-			for position in steps.size():
-				scene.record_response(true)
-			assert(scene.score == pattern + 1)
-		assert(scene.patterns == 30 and scene.session_total_target() == 30)
-	else:
-		if practice.session.kind == "open":
-			assert(scene.score == 0 and scene.session_total_target() == 0)
-	await dispose_scene(scene)
+	await load("res://tests/support/core_scene_check.gd").check(self, practice)
 
 func check_final_reference(practice: Dictionary, lesson_id: int):
 	var config: Dictionary = practice.reference_pattern
@@ -135,26 +104,7 @@ func check_final_reference(practice: Dictionary, lesson_id: int):
 		assert(config.mode == "extra_targets" and config.get("extra_target", true))
 	else:
 		assert(config.cue_once_per_block and config.extra_target == false)
-	var scene = final_scene("res://scenes/practice_reference_pattern.tscn")
-	root.add_child(scene)
-	await process_frame
-	scene.restart_reference()
-	for index in length:
-		var block = int(index / (3 if lesson_id == 19 else 2))
-		var local = index % (3 if lesson_id == 19 else 2)
-		var step: Dictionary = FinalPlan.reference_step(config, index)
-		assert(not step.window_complete and step.block == ["A", "D", "G"][block])
-		var cue = [] if (local == 2 if lesson_id == 19 else local == 1) else [[45], [50], [55]][block]
-		assert(integers(step.cue_midi) == cue)
-		assert(step.extra == (lesson_id == 19 and local == 2))
-		var targets = flattened(scene.batch.anwser)
-		assert(targets.size() == 1 and targets[0] >= config.midi_min and targets[0] <= config.midi_max)
-		if lesson_id == 19:
-			assert(config.midi_min <= 40 and config.midi_max >= 88, "Include low E and notes below all references")
-		assert(flattened(scene.batch.question) == cue + targets)
-		assert(scene.score == 0)
-		scene.next_reference()
-	await dispose_scene(scene)
+	await load("res://tests/support/core_scene_check.gd").check(self, practice)
 
 func check_final_count(practice: Dictionary):
 	assert(practice.practiceType == "MEDITATION")
@@ -203,16 +153,7 @@ func check_final_missing(global, practice: Dictionary):
 			omitted.append(int(batch.missing_note))
 	assert(omitted.size() > 1, "Narrated omissions are examples, not fixed answers")
 	assert(config == before)
-	var scene = final_scene("res://scenes/practice_missing_tone.tscn")
-	root.add_child(scene)
-	await process_frame
-	check_missing_batch(scene.batch, final_number(practice))
-	var answer: Array = global.get_flat_pitch_list(scene.batch.anwser)
-	assert(answer.size() == 1 and scene.check_pitch_match(answer))
-	assert(not scene.check_pitch_match(global.get_flat_pitch_list(scene.batch.question)), "Name only the absent tone, not the sounded cluster")
-	assert(not scene.check_pitch_match(answer + ["c"]))
-	assert(scene.score == 0 and scene.session_total_target() == 0)
-	await dispose_scene(scene)
+	await load("res://tests/support/core_scene_check.gd").check(self, practice)
 
 func check_missing_batch(batch: Dictionary, number: int):
 	assert(batch.has("notes") and batch.has("full_notes") and batch.has("missing_note"))
@@ -243,46 +184,7 @@ func check_final_spaced(global, practice: Dictionary):
 	assert(practice.maxHits == 20 and practice.session.target == 20)
 	assert(practice.session.kind == "spaced_recall", "Twenty consecutive recalls retained across visits, not an elapsed-hours gate")
 	assert(int(practice.formula.note_count) == 1 and practice.formula.response == "recall")
-	var detached = global.file_data
-	global.file_data = {}
-	var midi = root.get_node("MidiPlayer")
-	midi.allNotesOff()
-	var scene = final_scene("res://scenes/practice_spaced_recall.tscn")
-	root.add_child(scene)
-	await process_frame
-	assert(scene.has_method("record_attempt"))
-	assert(scene.score == 0 and not scene.reference_checked and not scene.attempt_recorded)
-	assert(midi.noteActionQueue.is_empty(), "Recall must not autoplay the target")
-	assert(not scene.record_attempt(true, false) and scene.score == 0, "Cannot self-report before checking the reference")
-	for attempt in 3:
-		scene.play_anwser()
-		assert(scene.reference_checked and not midi.noteActionQueue.is_empty())
-		assert(scene.record_attempt(true, false))
-		assert(scene.score == attempt + 1 and scene.attempt_recorded)
-		var history = global.file_data.duplicate(true)
-		assert(not scene.record_attempt(true, false) and global.file_data == history, "Double-click cannot record twice")
-		midi.allNotesOff()
-		scene.next_batch()
-		assert(not scene.reference_checked and not scene.attempt_recorded and midi.noteActionQueue.is_empty())
-	scene.play_anwser()
-	assert(scene.record_attempt(false, false) and scene.score == 0)
-	assert(global.get_score(24, practice.id) == 0, "Wrong recall resets persisted-in-memory streak too")
-	for attempt in 22:
-		scene.next_batch()
-		scene.play_anwser()
-		scene.record_attempt(true, false)
-		assert(scene.score == mini(attempt + 1, 20))
-	assert(global.get_score(24, practice.id) == 20)
-	await dispose_scene(scene)
-	# Re-entry loads the streak without playing the reference or saving anything.
-	midi.allNotesOff()
-	scene = final_scene("res://scenes/practice_spaced_recall.tscn")
-	root.add_child(scene)
-	await process_frame
-	assert(scene.score == 20 and midi.noteActionQueue.is_empty())
-	assert(not scene.reference_checked and not scene.attempt_recorded)
-	await dispose_scene(scene)
-	global.file_data = detached
+	await load("res://tests/support/core_scene_check.gd").check(self, practice)
 
 func check_final_optional_gate(global, lesson_id: int, practices: Array):
 	var saved = global.file_data
@@ -360,7 +262,7 @@ func run():
 				if lesson_id == 24 and number == 2:
 					assert(practice.practiceType == "PHONE_PRACTICE" and practice.get("optional", false), "Four/five-note polishing is a playable optional phone adaptation")
 				if lesson_id == 24 and number in [5, 6, 7, 8, 9, 10] and int(practice.id) == number + 1:
-					assert(practice.practiceType == "PHONE_PRACTICE", "Tuning, voice, timbre and score-reading assignments must be phone playable")
+					assert(practice.has("phone"), "Tuning, voice, timbre and score-reading assignments must be playable")
 				if practice.has("optional"):
 					assert(practice.optional is bool)
 				assert(practice.get("implementation_status", "") != "deferred", "App-guided manual practice is not a deferred/unimplemented activity")
@@ -390,7 +292,7 @@ func run():
 					"SPACED_RECALL":
 						await check_final_spaced(global, practice)
 						tested.spaced += 1
-					"PHONE_PRACTICE":
+					"PHONE_PRACTICE", "PITCH_ADJUSTMENT", "LISTENING_JUDGMENT":
 						await check_manual_scene(practice)
 						tested.manual += 1
 					_:
@@ -419,7 +321,7 @@ func run():
 	midi.allNotesOff()
 	midi.synth.queue_free()
 	await create_timer(0.25).timeout
-	print("Final masterclasses passed: unique classes 1..24 before More/255; exact independent canonical source groups %s; globally unique final-class UIDs; semantic runtime checks %s; optional adaptations do not gate mastery; no curriculum or disk-progress writes." % [str(coverage), str(tested)])
+	print("Final masterclasses passed: unique classes and UIDs; canonical source groups %s; source/generator and current-template checks %s; optional gating and no disk-progress writes." % [str(coverage), str(tested)])
 	quit()
 
 func check_final_color_mix(global, practice: Dictionary, number: int):

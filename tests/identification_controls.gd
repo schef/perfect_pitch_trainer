@@ -20,7 +20,8 @@ func run():
 		assert(rows[index].get_child(0).text == expected[index][0])
 		assert(rows[index].get_child(1).text == expected[index][1])
 	assert(scene.find_child("PracticeInfo", true, false).get_index() < scene.debug_panel.get_index())
-	assert(scene.debug_panel.get_index() == scene.scroll_array.get_child_count() - 1)
+	assert(scene.debug_panel.get_index() == scene.scroll_array.get_child_count() - 2)
+	assert(scene.template_debug_details.get_index() == scene.scroll_array.get_child_count() - 1)
 	var midi = root.get_node("MidiPlayer")
 	for control in rows[0].get_children():
 		midi.allNotesOff()

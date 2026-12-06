@@ -18,17 +18,19 @@ Each lesson contains:
 Practice definitions retain numeric `id`, stable `practice_uid` and
 `source_practice_id` where present. These identifiers must not be renumbered:
 existing progress uses them. `type` is the learner interaction; `template` is the
-existing renderer compatibility name. `generation` holds the parameters used by
+stored definition category (including historical source-rule categories).
+Application routing maps these to the eight current screens; it never constructs
+a scene path from a historical category. `generation` holds the parameters used by
 runtime functions:
 
 | Configuration | Runtime implementation |
 | --- | --- |
 | `formula` | `scripts/practice_formula.gd` |
-| `mixed_pattern` | `scripts/practice_mixed_pattern.gd` with `scripts/pattern_plan.gd` |
-| `reference_pattern` | `scripts/practice_reference_pattern.gd` with `scripts/pattern_plan.gd` |
+| `mixed_pattern` | `scripts/pattern_plan.gd` preserves source plans; `core_practice_adapter.gd` supplies the simplified naming view |
+| `reference_pattern` | `scripts/pattern_plan.gd` preserves source plans; `core_practice_adapter.gd` supplies the simplified naming view |
 | `missing_tone` | `scripts/missing_tone_formula.gd` |
 | `meditation` | `scripts/meditation_plan.gd` |
-| `phone` | configurable interactions in `scripts/practice_phone_practice.gd` |
+| `phone` | shared playback/progress helpers in `scripts/practice_configurable.gd`; dedicated screens listed below |
 | `example_rule` | formula-based Tests examples, optionally selecting the lowest answer |
 
 A pattern may also include a tone formula. Generation parameters are data, not
@@ -61,12 +63,26 @@ certifying that it has been read. Export filters include this handbook directory
 
 ## Core templates and deferred specialization
 
+Unscored listening now has its own explicit `LISTENING` template:
+`scenes/practice_listening.tscn` and `scripts/practice_listening.gd`. Activities
+2.3, 3.3, 3.4 and 3.6 use it, with `controls.tones` and optional `octave_range` in
+JSON. Notes and chords share that layout; identification no longer has a hidden
+listening-only mode. Debug identifies the actual Listening scene/script. This
+is a separate screen for unscored listening within the listening/meditation
+curriculum family, not a new assessed skill. Historical generation metadata is
+retained for traceability but is not used by this screen.
+
 Application routing in `scripts/practice_interaction.gd` now selects only the
 seven core interactions shown in Tests: meditation, extraction, naming,
-listening judgment, adjustment, association, and exploration. The first three
-use their original dedicated screens; the last four use their shared configurable
-screen. Specialized renderer names remain in source definitions for review and
-archive regression tests, not as alternative application routes.
+listening judgment, adjustment, association, and exploration. Each uses its own
+named scene and script. The last four are `practice_listening_judgment`,
+`practice_pitch_adjustment`, `practice_personal_association` and
+`practice_instrument_exploration`; they inherit shared helpers from
+`practice_configurable.gd`, but explicitly build their own controls. Together
+with the unscored Listening scene, there are eight active exercise screens.
+Retired specialized scenes and scripts have been removed. Historical template
+names remain only in source definitions to identify deferred configuration rules,
+not as alternative scene paths. Source-specific tests use current core views.
 
 `scripts/core_practice_adapter.gd` builds temporary runtime views when an old
 configuration needs adaptation. These are marked `[needs review]` in the menu,
@@ -92,8 +108,8 @@ not mutated, so deferred rules remain available for later implementation.
 
 `tests/core_templates.gd` opens every activity through its public core route,
 checks that review views generate usable examples, and checks that original
-definitions and verification records are preserved. Tests of archived engines
-may explicitly use `legacy_scene_path`; application navigation must not use it.
+definitions and verification records are preserved. There is only one public
+scene-routing path; no archived-engine routing API remains.
 
 `curriculum/interaction_tests.json` defines four additional core `fixtures` for
 the Tests menu. Its separate `configurations` list is loaded only by automated

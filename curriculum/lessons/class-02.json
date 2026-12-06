@@ -47,15 +47,15 @@
         "rounds": 0,
         "target": 0
       },
-      "template": "PHONE_PRACTICE",
-      "type": "pitch_extraction",
+      "template": "LISTENING",
+      "type": "meditation",
       "generation": {
         "phone": {
           "configurable": true,
           "count": 1,
           "high": 72,
           "instructions": "Tap F# or Eb to hear that tone and explore its sound at your own pace. There is no score or verification round. F#4 and Eb4 are app playback choices, not a prescribed source octave. Original own-instrument instructions remain in the source notes.",
-          "interaction": "pitch_extraction",
+          "interaction": "meditation",
           "low": 48,
           "pool": [
             3,

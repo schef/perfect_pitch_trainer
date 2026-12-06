@@ -232,7 +232,7 @@
         "rounds": 0,
         "target": 0
       },
-      "template": "PHONE_PRACTICE",
+      "template": "PITCH_ADJUSTMENT",
       "type": "pitch_adjustment",
       "generation": {
         "phone": {
@@ -283,7 +283,7 @@
         "rounds": 0,
         "target": 0
       },
-      "template": "PHONE_PRACTICE",
+      "template": "PITCH_ADJUSTMENT",
       "type": "pitch_adjustment",
       "generation": {
         "phone": {
@@ -335,7 +335,7 @@
         "rounds": 0,
         "target": 0
       },
-      "template": "PHONE_PRACTICE",
+      "template": "LISTENING_JUDGMENT",
       "type": "listening_judgment",
       "generation": {
         "phone": {

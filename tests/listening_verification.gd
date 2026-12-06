@@ -16,7 +16,7 @@ func run():
 			break
 	var practice = global.get_practice()
 	assert(practice.id == 5 and practice.verification.target == 20)
-	var scene = load("res://scenes/practice_phone_practice.tscn").instantiate()
+	var scene = load("res://scenes/practice_listening_judgment.tscn").instantiate()
 	root.add_child(scene)
 	await process_frame
 	assert(scene.verification_label.is_visible_in_tree())
@@ -91,7 +91,7 @@ func run():
 	# Reopening displays the same in-memory progress, without writing user data.
 	scene.queue_free()
 	await process_frame
-	scene = load("res://scenes/practice_phone_practice.tscn").instantiate()
+	scene = load("res://scenes/practice_listening_judgment.tscn").instantiate()
 	root.add_child(scene)
 	await process_frame
 	assert("1/1 verification rounds passed" in scene.verification_label.text)

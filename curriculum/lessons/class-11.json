@@ -1150,7 +1150,7 @@
         "rounds": 0,
         "target": 0
       },
-      "template": "PHONE_PRACTICE",
+      "template": "INSTRUMENT_EXPLORATION",
       "type": "instrument_exploration",
       "generation": {
         "phone": {

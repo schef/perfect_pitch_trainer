@@ -179,78 +179,7 @@ func check_mixed_scene(global, practice: Dictionary):
 	var config: Dictionary = practice.mixed_pattern
 	assert(config.white_count == 4)
 	check_mixed_plan(config)
-	var scene = load("res://scenes/practice_mixed_pattern.tscn").instantiate()
-	root.add_child(scene)
-	await process_frame
-	assert(scene.session_total_target() == 30, "Completion is 30 patterns, grouped as three tens")
-	scene.restart_patterns()
-	scene.next_batch()
-	assert(scene.patterns == 0 and scene.score == 0 and scene.pattern_position == 0 and scene.pattern_valid)
-	for position in 5:
-		assert(scene.pattern_position == position)
-		assert(scene.batch.notes.size() == 1)
-		assert(int(scene.batch.notes[0]) % 12 in (BLACK if position == 4 else WHITE))
-		assert(scene.batch.question.size() == 1 and scene.batch.anwser.size() == 1, "Mixed singles have no reference cue")
-		scene.on_key_press(global.get_flat_pitch_list(scene.batch.anwser))
-		assert(scene.score == (1 if position == 4 else 0), "All five unassisted tones are required for one credit")
-	assert(scene.patterns == 1 and scene.pattern_position == 0)
-	# Wrong answers require correction of the same target, not a skip.
-	var original_batch = scene.batch.duplicate(true)
-	scene.record_response(false)
-	assert(not scene.pattern_valid and scene.pattern_position == 0 and scene.batch == original_batch)
-	assert(scene.score == 1 and scene.patterns == 1)
-	for position in 5:
-		scene.record_response(true)
-	assert(scene.score == 1 and scene.patterns == 1, "A failed pattern earns no credit but preserves prior valid patterns (app choice)")
-	assert(scene.pattern_position == 0 and scene.pattern_valid)
-	scene.mark_assisted()
-	assert(not scene.pattern_valid)
-	for position in 5:
-		scene.record_response(true)
-	assert(scene.score == 1 and scene.patterns == 1, "Assisted patterns cannot earn credit")
-	# Exercise the actual keyboard callback, not just the helper API.
-	var expected: Array = global.get_flat_pitch_list(scene.batch.anwser)
-	var wrong: Array = [NAMES[(NAMES.find(expected[0]) + 1) % 12]]
-	scene.on_key_press(wrong)
-	assert(not scene.pattern_valid and scene.pattern_position == 0)
-	assert(scene.score == 1 and scene.patterns == 1)
-	for position in 5:
-		scene.record_response(true)
-	assert(scene.score == 1)
-	# Prior successful work survives both failed patterns. Only 29 more patterns
-	# are needed, not a fresh streak of 150 correct tones.
-	for pattern in range(2, 31):
-		for position in 5:
-			scene.record_response(true)
-		assert(scene.patterns == pattern and scene.score == pattern)
-		if pattern == 9:
-			assert(scene.session_score_text(scene.score) == "R1: 9/10")
-		elif pattern == 10:
-			assert(scene.session_score_text(scene.score) == "R2: 0/10")
-		elif pattern == 20:
-			assert(scene.session_score_text(scene.score) == "R3: 0/10")
-	assert(scene.score == 30)
-	var text: String = scene.session_score_text(scene.score).to_lower()
-	assert(text == "3 rounds done", "Thirty successful patterns complete three rounds, not a 150-tone streak")
-	var status = scene.find_child("PatternStatus", true, false)
-	assert(status != null and "5" in str(status.text), "Progress explains the five-tone pattern unit")
-	scene.restart_patterns()
-	assert(scene.score == 0 and scene.patterns == 0 and scene.pattern_position == 0 and scene.pattern_valid)
-	await dispose_scene(scene)
-	# Previously completed patterns survive a later session; no disk writes needed.
-	var saved_data = global.file_data
-	var class_id = global.get_masterclass().id
-	var prior_patterns = {}
-	prior_patterns[class_id] = {}
-	prior_patterns[class_id][practice.id] = 12
-	global.file_data = prior_patterns
-	scene = load("res://scenes/practice_mixed_pattern.tscn").instantiate()
-	root.add_child(scene)
-	await process_frame
-	assert(scene.patterns == 12 and scene.score == 12 and scene.pattern_position == 0)
-	assert(scene.pattern_valid, "Only prior complete patterns resume, never a half-finished attempt")
-	await dispose_scene(scene)
-	global.file_data = saved_data
+	await load("res://tests/support/core_scene_check.gd").check(self, practice)
 
 func check_reference_scene(practice: Dictionary, extra: bool):
 	assert(practice.practiceType == "REFERENCE_PATTERN")
@@ -260,35 +189,7 @@ func check_reference_scene(practice: Dictionary, extra: bool):
 	var config: Dictionary = practice.reference_pattern
 	assert((str(config.mode) == "extra_targets") == extra)
 	check_reference_plan(config, extra)
-	var scene = load("res://scenes/practice_reference_pattern.tscn").instantiate()
-	root.add_child(scene)
-	await process_frame
-	var finish = scene.find_child("ReferenceFinish", true, false)
-	assert(finish != null and finish.visible and not finish.disabled, "Open sessions can finish without a verification gate")
-	scene.restart_reference()
-	assert(scene.step_index == 0)
-	for index in range(16 if extra else 6):
-		assert(scene.step_index == index)
-		var step: Dictionary = Plan.reference_step(config, index)
-		var question: Array = midi_groups(scene.batch.question)
-		var answer: Array = midi_groups(scene.batch.anwser)
-		assert(answer.size() == 1 and answer[0].size() == 1)
-		assert(question.size() == (1 if step.extra else 2))
-		if not step.extra:
-			assert(question[0] == step.cue_midi, "Playback question must include exactly the planned cue")
-		assert(question.back() == answer[0], "Only the target belongs to the answer")
-		assert(scene.score == 0, "Reference navigation must not fabricate verified progress")
-		scene.next_reference()
-	if not extra:
-		assert(scene.step_index == 6 and scene.step.window_complete)
-		for attempt in 3:
-			scene.next_reference()
-			assert(scene.step.window_complete, "Two completed blocks must stop, not silently cycle")
-			assert(root.get_node("MidiPlayer").noteActionQueue.is_empty(), "Completed reference windows must not queue new audio")
-	assert(scene.score == 0)
-	scene.restart_reference()
-	assert(scene.step_index == 0 and scene.score == 0)
-	await dispose_scene(scene)
+	await load("res://tests/support/core_scene_check.gd").check(self, practice)
 
 func check_recall(practice: Dictionary, number: int):
 	assert(practice.session.kind == "open" and practice.session.target == 0)
@@ -375,5 +276,5 @@ func run():
 	midi.allNotesOff()
 	midi.synth.queue_free()
 	await create_timer(0.25).timeout
-	print("Class 14 passed: 20 practices / 12 source IDs, exact C–E–G–C cue, complete five-tone patterns, 30-pattern completion with retained prior credit, reference windows/cycles, four-note assessment, expanded recall/team pools, no progress writes.")
+	print("Class 14 passed: source IDs, cue/formula constraints, original pattern/reference plans, four-note assessment and current core-template views.")
 	quit()

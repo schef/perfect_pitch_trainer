@@ -122,47 +122,7 @@ func check_mixed17(global, practice: Dictionary):
 	assert(not practice.info.implementation_decisions.is_empty(), "Pattern-level error policy is an app choice")
 	for position in 20:
 		assert(Plan17.mixed_pool(config, position) == (BLACK if position % 4 == 3 else WHITE), "Four-tone cycle, not old modulo five")
-	var scene = load("res://scenes/practice_mixed_pattern.tscn").instantiate()
-	root.add_child(scene)
-	await process_frame
-	assert(scene.pattern_length() == 4 and scene.session_total_target() == 30)
-	scene.restart_patterns()
-	scene.next_batch()
-	for position in 4:
-		assert(scene.pattern_position == position)
-		assert(scene.batch.notes.size() == 1)
-		assert(int(scene.batch.notes[0]) % 12 in (BLACK if position == 3 else WHITE))
-		scene.on_key_press(global.get_flat_pitch_list(scene.batch.anwser))
-		assert(scene.score == (1 if position == 3 else 0))
-	assert(scene.patterns == 1 and scene.pattern_position == 0, "No fifth white tone appended")
-	var batch = scene.batch.duplicate(true)
-	scene.record_response(false)
-	assert(not scene.pattern_valid and scene.pattern_position == 0 and scene.batch == batch)
-	for position in 4:
-		scene.record_response(true)
-	assert(scene.score == 1 and scene.patterns == 1 and scene.pattern_valid)
-	var expected: Array = global.get_flat_pitch_list(scene.batch.anwser)
-	scene.on_key_press([NAMES[(NAMES.find(str(expected[0])) + 1) % 12]])
-	assert(not scene.pattern_valid and scene.pattern_position == 0 and scene.score == 1)
-	for position in 4:
-		scene.on_key_press(global.get_flat_pitch_list(scene.batch.anwser))
-	assert(scene.score == 1 and scene.patterns == 1, "Wrong keyboard input invalidates only current pattern")
-	scene.mark_assisted()
-	for position in 4:
-		scene.record_response(true)
-	assert(scene.score == 1)
-	for pattern in range(2, 31):
-		for position in 4:
-			scene.record_response(true)
-		assert(scene.score == pattern and scene.patterns == pattern)
-		if pattern == 10:
-			assert(scene.session_score_text(scene.score) == "R2: 0/10")
-		elif pattern == 20:
-			assert(scene.session_score_text(scene.score) == "R3: 0/10")
-	assert(scene.session_score_text(scene.score).to_lower() == "3 rounds done")
-	var status = scene.find_child("PatternStatus", true, false)
-	assert(status != null and "4" in str(status.text))
-	await dispose_scene(scene)
+	await load("res://tests/support/core_scene_check.gd").check(self, practice)
 
 func check_reference17(practice: Dictionary):
 	assert(practice.practiceType == "REFERENCE_PATTERN")
@@ -174,22 +134,7 @@ func check_reference17(practice: Dictionary):
 	# Retain Class 14's legacy cue_d_midi/default, independently of new labels.
 	assert(Plan17.reference_step({"mode": "extra_targets", "cue_d_midi": 50}, 4).cue_midi == [50])
 	assert(Plan17.reference_step({"mode": "extra_targets"}, 4).cue_midi == [50])
-	var scene = load("res://scenes/practice_reference_pattern.tscn").instantiate()
-	root.add_child(scene)
-	await process_frame
-	scene.restart_reference()
-	for index in 24:
-		var step = Plan17.reference_step(config, index)
-		var local = index % 8
-		assert(not step.window_complete and step.block == ("A" if local < 4 else "G"))
-		assert(step.extra == (local in [3, 7]))
-		assert(integers(step.cue_midi) == ([] if step.extra else [45 if local < 4 else 55]))
-		assert(scene.step_index == index and flattened(scene.batch.anwser).size() == 1)
-		assert(flattened(scene.batch.question) == integers(step.cue_midi) + flattened(scene.batch.anwser))
-		assert(scene.score == 0)
-		scene.next_reference()
-	assert(scene.score == 0)
-	await dispose_scene(scene)
+	await load("res://tests/support/core_scene_check.gd").check(self, practice)
 
 func check_first_recall17(practice: Dictionary):
 	assert(practice.practiceType == "MEDITATION_GUIDE" and not practice.has("formula"))
@@ -201,21 +146,7 @@ func check_first_recall17(practice: Dictionary):
 	var before = practice.duplicate(true)
 	var midi = root.get_node("MidiPlayer")
 	midi.allNotesOff()
-	var scene = load("res://scenes/practice_meditation_guide.tscn").instantiate()
-	root.add_child(scene)
-	await process_frame
-	assert(scene.current_note() == practice.meditation.anchor_midi)
-	assert(midi.noteActionQueue.is_empty(), "Imagine/sing before any reference audio")
-	scene.next_target()
-	assert(midi.noteActionQueue.is_empty())
-	scene.shift_anchor(1)
-	assert(midi.noteActionQueue.is_empty() and practice == before, "Optional root changes stay local and silent")
-	var instructions = scene.find_child("MeditationInstructions", true, false)
-	assert(instructions != null)
-	for instruction in practice.info.source_instructions:
-		assert(str(instruction) in instructions.text)
-	assert(scene.find_child("MeditationFinish", true, false) is Button)
-	await dispose_scene(scene)
+	await load("res://tests/support/core_scene_check.gd").check(self, practice)
 
 func check_required_completion17(global, practices: Array):
 	var saved = global.file_data
@@ -342,5 +273,5 @@ func run():
 	midi.allNotesOff()
 	midi.synth.queue_free()
 	await create_timer(0.25).timeout
-	print("Class 17 passed: 22 activities / 11 exact source groups; 15 formulas x 80 twin-seeded cases; black harmonic fours and all answer slots; four-tone mixed cycles with retained completed patterns; A/G references; silent recall mode toggles and first recall; three manual guides; ten optional nine-class team forms do not block completion; no progress writes.")
+	print("Class 17 passed: exact source groups, seeded formulas, four-tone assessment, source plans, optional gating and current core-template views.")
 	quit()

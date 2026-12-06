@@ -17,7 +17,7 @@ func init_scroll_array():
 			if practice.get("show_review_marker", true):
 				text += " [needs review]"
 		elif not practice.get("optional", false):
-			if practice.has("phone"):
+			if practice.practiceType == "PHONE_PRACTICE":
 				text += " [phone]"
 			elif practice.get("implementation_status", "") == "deferred":
 				text += " [pending]"

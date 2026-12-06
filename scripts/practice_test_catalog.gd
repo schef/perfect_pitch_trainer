@@ -46,6 +46,8 @@ static func apply(root: Dictionary, configurations_only: bool = false):
 			practice.phone = {"pool": range(12), "count": 1, "low": 48, "high": 72,
 				"presentation": "simultaneous", "instructions": fixture.instructions}
 			practice.phone.merge(fixture.phone, true)
+			if practice.phone.interaction in ["listening_judgment", "pitch_adjustment", "personal_association", "instrument_exploration"]:
+				practice.practiceType = practice.phone.interaction.to_upper()
 			if fixture.has("verification"):
 				practice.verification = fixture.verification.duplicate(true)
 		practice.info = {"purpose": practice.description, "source_audio": "Developer test fixture (not a course recording)",

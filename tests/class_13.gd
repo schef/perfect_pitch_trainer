@@ -154,95 +154,15 @@ func check_interactive(global, practice: Dictionary, number: int):
 	assert(practice.session.kind == "open" and practice.session.target == 0)
 	assert(practice.session.assessment == "self_report")
 	assert(practice.maxHits == 0)
-	var original = practice.duplicate(true)
-	var midi = root.get_node("MidiPlayer")
-	midi.allNotesOff()
-	var scene = load("res://scenes/practice_meditation_guide.tscn").instantiate()
-	root.add_child(scene)
-	await process_frame
-	assert_silent(midi)
-	assert(scene.config.mode == MODES[number])
-	assert(scene.targets == Plan.build(scene.config))
-	assert(not scene.targets.is_empty())
-	assert(scene.config.anchor_midi == (72 if number == 7 else 60))
-	assert(scene.config.midi_min == 48 and scene.config.midi_max == 84)
-	assert(scene.position >= 0 and scene.position < scene.targets.size())
-	assert(scene.current_note() == scene.config.anchor_midi)
-	for name in ["MeditationPrompt", "MeditationStatus", "MeditationNext", "MeditationPrevious", "MeditationPlay", "MeditationFinish"]:
-		assert(scene.find_child(name, true, false) != null, "Missing named control: " + name)
-	var finish = scene.find_child("MeditationFinish", true, false)
-	assert(finish.visible and not finish.disabled, "Open work may finish without compulsory rounds")
-	var completion_text = (str(finish.text) + " " + visible_text(scene)).to_lower()
-	assert("verified" not in completion_text or "not verified" in completion_text or "unverified" in completion_text, "Self-report must not claim verified pitch recognition")
-	assert("100%" not in completion_text)
-	# RichTextLabel creates a stopped internal effects Timer even without BBCode.
-	# Only active timers could impose a deadline; an inert engine child is harmless.
-	assert(scene.find_children("*", "Timer", true, false).all(func(timer): return timer.is_stopped()), "Meditation has no active timer or deadline")
-	scene.next_target()
-	assert_silent(midi)
-	# Traverse to both boundaries without requiring playback or recording results.
-	for step in range(scene.targets.size() + 1):
-		scene.next_target()
-		assert_silent(midi)
-	assert(scene.position == scene.targets.size() - 1)
-	assert(finish.visible and not finish.disabled)
-	if number == 5:
-		var status = str(scene.find_child("MeditationStatus", true, false).text).to_lower()
-		assert("set" in status and ("choose" in status or "optional" in status or "quota" in status))
-	if number == 7:
-		var text = visible_text(scene).to_lower()
-		assert("app" in text and "source" in text and "endpoint" in text)
-	for step in range(scene.targets.size() + 1):
-		scene.previous_target()
-		assert_silent(midi)
-	assert(scene.position == 0)
-	scene.previous_target()
-	assert(scene.position == 0 and scene.current_note() == scene.targets[0])
-	assert_silent(midi)
-	if number == 3:
-		for collection in ["black", "mixed", "white"]:
-			scene.change_collection(collection)
-			assert(scene.config.collection == collection)
-			assert(scene.targets == Plan.build(scene.config))
-			assert_silent(midi)
-	if number == 9:
-		for attempt in 30:
-			scene.choose_random_target()
-			assert(scene.current_note() in range(48, 85))
-			assert(scene.current_note() in scene.targets)
-			assert_silent(midi)
-	if number in [2, 5, 6, 7]:
-		var anchor_before: int = scene.config.anchor_midi
-		scene.shift_anchor(1)
-		assert(scene.config.anchor_midi == anchor_before + 1)
-		assert(scene.targets == Plan.build(scene.config))
-		assert_silent(midi)
-		scene.shift_anchor(-1)
-		assert(scene.config.anchor_midi == anchor_before)
-		assert_silent(midi)
-	var reference: int = scene.current_note()
-	scene.play_reference()
-	assert(midi.noteActionQueue.size() == 1, "Explicit reference is exactly one note, not a cue or batch")
-	assert(midi.noteActionQueue[0].midi == reference)
-	midi.allNotesOff()
-	assert(global.get_practice() == original, "Local root/collection/navigation changes must not alter source definitions")
-	scene.queue_free()
-	await process_frame
-	assert_silent(midi)
+	await load("res://tests/support/core_scene_check.gd").check(self, practice)
 
 func check_guided(practice: Dictionary):
-	assert(practice.practiceType == "PHONE_PRACTICE")
+	assert(practice.has("phone"))
 	assert(practice.session.kind == "manual" and practice.session.target == 1)
 	assert(practice.session.assessment == "self_report")
 	var midi = root.get_node("MidiPlayer")
 	midi.allNotesOff()
-	var scene = load("res://scenes/practice_phone_practice.tscn").instantiate()
-	root.add_child(scene)
-	await process_frame
-	assert_silent(midi)
-	assert(not scene.notes.is_empty())
-	scene.queue_free()
-	await process_frame
+	await load("res://tests/support/core_scene_check.gd").check(self, practice)
 
 func run():
 	var global = root.get_node("Global")
@@ -285,5 +205,5 @@ func run():
 	midi.allNotesOff()
 	midi.synth.queue_free()
 	await process_frame
-	print("Class 13 passed: ten stable source IDs, six open meditation guides, four guided assignments, deterministic bounded plans, silent navigation, explicit one-note references, no progress writes.")
+	print("Class 13 passed: ten stable source IDs, deterministic source plans, original guidance and current core-template views without progress writes.")
 	quit()

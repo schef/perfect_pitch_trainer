@@ -11,13 +11,10 @@ func settle():
 
 func correct_example(scene):
 	scene.next_example()
-	for pitch in scene.expected_classes():
-		scene.enter_note(pitch)
-	scene.check_answer()
+	scene.record_attempt("correct")
 
 func run():
 	var global = root.get_node("Global")
-	preload("res://scripts/practice_test_catalog.gd").apply(global.root, true)
 	var original = global.file_data.duplicate(true)
 	global.phone_progress_persistence = false
 	var count = 0
@@ -55,47 +52,46 @@ func run():
 	for i in 20:
 		state = Policy.advance(state, "correct", policy)
 	assert(Policy.passed(state, policy))
-	# Real shared UI + persistence integration, using the Tests neighbor fixture.
+	# Shared verification/persistence integration through the active judgment
+	# template. Actual button/playback flow is covered in listening_verification.
 	for m in global.root.masterclasses.size():
 		if global.root.masterclasses[m].id == 0:
 			global.set_masterclass_index(m)
 	var practices = global.get_masterclass().practices
 	for p in practices.size():
-		if practices[p].id == 13:
+		if practices[p].id == 5:
 			global.set_practice_index(p)
 	var practice = global.get_practice()
+	var original_policy = practice.verification.duplicate(true)
+	practice.verification = policy.duplicate(true)
 	var key = global.phone_progress_key(practice)
 	global.file_data = {"phone_progress": {key: {"attempts": 500, "correct": 500, "history": []}}}
-	assert(not global.is_practice_finished(0, 13), "Legacy attempts are not verification rounds")
-	var scene = load("res://scenes/practice_phone_practice.tscn").instantiate()
+	assert(not global.is_practice_finished(0, 5), "Legacy attempts are not verification rounds")
+	var scene = load("res://scenes/practice_listening_judgment.tscn").instantiate()
 	root.add_child(scene)
 	await settle()
 	for i in 20:
 		correct_example(scene)
 	state = global.get_phone_verification_state(practice, practice.phone, policy)
-	assert(state.rounds_completed == 1 and not global.is_practice_finished(0, 13))
+	assert(state.rounds_completed == 1 and not global.is_practice_finished(0, 5))
 	var attempts = global.file_data.phone_progress[key].attempts
-	scene.check_answer()
+	scene.record_attempt("correct")
 	assert(global.file_data.phone_progress[key].attempts == attempts)
 	scene.next_example()
-	scene.neighbor(1)
-	for pitch in scene.expected_classes():
-		scene.enter_note(pitch)
-	scene.check_answer()
+	scene.record_attempt("assisted")
 	state = global.get_phone_verification_state(practice, practice.phone, policy)
 	assert(state.rounds_completed == 1 and state.streak == 0)
 	for i in 5:
 		correct_example(scene)
 	scene.next_example()
-	scene.enter_note((int(scene.notes[0]) + 1) % 12)
-	scene.check_answer()
+	scene.record_attempt("incorrect")
 	state = global.get_phone_verification_state(practice, practice.phone, policy)
 	assert(state.rounds_completed == 1 and state.streak == 0)
 	for i in 20:
 		correct_example(scene)
-	assert(global.is_practice_finished(0, 13))
+	assert(global.is_practice_finished(0, 5))
 	# Another collection cannot inherit this collection's verification score.
-	scene.profile.pool = [0, 2]
+	scene.profile.target_midi = 70
 	scene.next_example()
 	state = global.get_phone_verification_state(practice, scene.example_profile, policy)
 	assert(state.is_empty())
@@ -103,13 +99,14 @@ func run():
 	scene.queue_free()
 	await settle()
 	# Reopening restores the original configuration's completed rounds.
-	scene = load("res://scenes/practice_phone_practice.tscn").instantiate()
+	scene = load("res://scenes/practice_listening_judgment.tscn").instantiate()
 	root.add_child(scene)
 	await settle()
 	assert("2/2 verification rounds passed" in scene.verification_label.text)
 	scene.queue_free()
 	await settle()
 	global.file_data = original
+	practice.verification = original_policy
 	global.phone_progress_persistence = true
 	root.get_node("MidiPlayer").synth.queue_free()
 	await create_timer(0.1).timeout

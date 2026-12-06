@@ -16,9 +16,10 @@ func run():
 	var screen = load(scene).instantiate()
 	root.add_child(screen)
 	await process_frame
-	assert(screen.is_listening_only() and screen.batch == null)
+	assert(screen.scene_file_path == "res://scenes/practice_listening.tscn")
+	assert(not screen.has_method("next_batch") and not screen.has_method("refresh_score"), "Listening has no identification/scoring implementation")
 	assert(midi.noteActionQueue.is_empty(), "Listening-only activities open silently")
-	assert(screen.scroll_array.get_child_count() == 2, "Only Back and the two-note row")
+	assert(screen.scroll_array.get_child_count() == 4, "Back, note row and shared Debug footer")
 	var row = screen.scroll_array.get_child(1)
 	assert(row.get_child_count() == 2)
 	assert(row.get_child(0).text == "F#" and row.get_child(1).text == "Eb")
@@ -38,7 +39,7 @@ func run():
 	root.add_child(screen)
 	await process_frame
 	assert(midi.noteActionQueue.is_empty())
-	assert(screen.scroll_array.get_child_count() == 3, "Back, note row, octave row only")
+	assert(screen.scroll_array.get_child_count() == 5, "Back, note row, octave row and shared Debug footer")
 	row = screen.scroll_array.get_child(1)
 	assert(row.get_child_count() == 3)
 	assert(row.get_child(0).text == "F#" and row.get_child(1).text == "Eb" and row.get_child(2).text == "Ab")
@@ -65,17 +66,26 @@ func run():
 	root.add_child(screen)
 	await process_frame
 	assert(midi.noteActionQueue.is_empty(), "Chord listening opens silently")
-	assert(screen.scroll_array.get_child_count() == 2)
+	assert(screen.scroll_array.get_child_count() == 5, "Chord listening includes the octave row and Debug footer")
 	row = screen.scroll_array.get_child(1)
 	assert(row.get_child_count() == 2)
 	assert(row.get_child(0).text == "F# major" and row.get_child(1).text == "Eb major")
 	var chords = [[54, 58, 61], [51, 55, 58]]
-	for i in 2:
-		row.get_child(i).pressed.emit()
-		assert(midi.noteActionQueue.size() == 3, "One major triad, not stacked previous playback")
-		for note in 3:
-			assert(midi.noteActionQueue[note].midi == chords[i][note])
-			assert(midi.noteActionQueue[note].startTimestamp == midi.noteActionQueue[0].startTimestamp, "Chord tones sound together")
+	octave_row = screen.scroll_array.get_child(2)
+	assert(octave_row.get_child(0).text == "Octave -" and octave_row.get_child(1).text == "Octave +")
+	assert(screen.subtitle.text == "Octave 3")
+	for offset in [0, 1, 2, 1, 0, -1]:
+		if offset != screen.listening_octave_offset:
+			octave_row.get_child(1 if offset > screen.listening_octave_offset else 0).pressed.emit()
+		assert(screen.listening_octave_offset == offset)
+		assert(midi.noteActionQueue.is_empty(), "Octave controls must stop old sound without autoplay")
+		assert(screen.subtitle.text == "Octave %d" % (3 + offset))
+		for i in 2:
+			row.get_child(i).pressed.emit()
+			assert(midi.noteActionQueue.size() == 3, "One major triad, not stacked previous playback")
+			for note in 3:
+				assert(midi.noteActionQueue[note].midi == chords[i][note] + offset * 12)
+				assert(midi.noteActionQueue[note].startTimestamp == midi.noteActionQueue[0].startTimestamp, "Chord tones sound together")
 	assert(global.file_data == saved)
 	screen.queue_free()
 	await process_frame
@@ -90,7 +100,7 @@ func run():
 	root.add_child(screen)
 	await process_frame
 	assert(midi.noteActionQueue.is_empty())
-	assert(screen.scroll_array.get_child_count() == 3)
+	assert(screen.scroll_array.get_child_count() == 5)
 	assert(screen.scroll_array.get_child(1).get_child_count() == 3)
 	screen.scroll_array.get_child(2).get_child(1).pressed.emit()
 	screen.scroll_array.get_child(1).get_child(2).pressed.emit()

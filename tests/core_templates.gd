@@ -14,6 +14,7 @@ func run():
 	var reviewed = 0
 	var count = 0
 	var types = {}
+	var renderers = {}
 	for m in global.root.masterclasses.size():
 		global.set_masterclass_index(m)
 		for p in global.get_masterclass().practices.size():
@@ -23,9 +24,12 @@ func run():
 				continue
 			var original = source.duplicate(true)
 			var path = Interaction.scene_path(source)
+			if source.interaction_type in [Interaction.JUDGMENT, Interaction.ADJUSTMENT, Interaction.ASSOCIATION, Interaction.EXPLORATION]:
+				assert(source.practiceType == source.interaction_type.to_upper(), "Distinct interactions must declare their own template")
+			renderers[path] = true
 			assert(path == Adapter.scene_path(source), "Every playable activity must use a core template")
 			if source.get("source_practice_id") == "master-class-02-p01":
-				assert(path == "res://scenes/practice_pitch_identify_drill.tscn", "Class 2 listening uses the core identification interface")
+				assert(path == "res://scenes/practice_listening.tscn", "Class 2 uses the dedicated Listening template")
 				assert(source.phone.pool == [3, 6], "Keep the source F-sharp/E-flat collection")
 			var scene = load(path).instantiate()
 			root.add_child(scene)
@@ -59,6 +63,14 @@ func run():
 			assert(not global.has_core_view())
 			assert(global.get_practice() == original)
 	assert(types.size() == 7 and reviewed > 0)
+	assert(renderers.size() == 8, "Seven distinct practice templates plus unscored Listening")
+	for filename in DirAccess.get_files_at("res://scenes"):
+		if not filename.begins_with("practice_") or not filename.ends_with(".tscn"):
+			continue
+		var kind = filename.trim_prefix("practice_").trim_suffix(".tscn").to_upper()
+		if kind in Interaction.SUPPORT or kind == "INFO":
+			continue
+		assert(renderers.has("res://scenes/" + filename), "No unused/alternate practice scene may remain: " + filename)
 	global.file_data = saved
 	root.get_node("MidiPlayer").synth.queue_free()
 	await create_timer(0.25).timeout

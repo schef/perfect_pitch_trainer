@@ -99,10 +99,13 @@ func assistance_batch18(notes: Array, cue: Array = []) -> Dictionary:
 		"answer_order": "presentation_order"}
 
 func check_assistance18(global, practice: Dictionary, mixed: bool = false):
+	if mixed:
+		await load("res://tests/support/core_scene_check.gd").check(self, practice)
+		return
 	assert(practice.get("semitone_assistance", false), "Class 18 naming explicitly opts into optional help")
 	var midi = root.get_node("MidiPlayer")
 	var before = practice.duplicate(true)
-	var path = "res://scenes/practice_mixed_pattern.tscn" if mixed else "res://scenes/practice_pitch_naming_drill.tscn"
+	var path = "res://scenes/practice_pitch_naming_drill.tscn"
 	var scene = load(path).instantiate()
 	root.add_child(scene)
 	await process_frame
@@ -175,67 +178,7 @@ func check_mixed18(global, practice: Dictionary, number: int):
 	assert(not practice.info.implementation_decisions.is_empty(), "Pattern error/help policy must be disclosed as an app choice")
 	for position in 20:
 		assert(Plan18.mixed_pool(config, position) == (BLACK if position % 4 == 3 else WHITE))
-	var scene = load("res://scenes/practice_mixed_pattern.tscn").instantiate()
-	root.add_child(scene)
-	await process_frame
-	assert(scene.pattern_length() == 4 and scene.session_total_target() == 30)
-	scene.restart_patterns()
-	# Inherited ordering guidance supplies no answer sound or failed-pattern penalty.
-	scene.batch = assistance_batch18([60, 64])
-	midi.allNotesOff()
-	scene.on_key_press(["e", "c"])
-	assert(scene.pattern_position == 0 and scene.pattern_valid and not scene.assisted)
-	assert(scene.keyboard.textbox.text == "Reorder" and midi.noteActionQueue.is_empty())
-	scene.next_batch()
-	var responses = 0
-	for position in 4:
-		assert(scene.pattern_position == position)
-		var count = 2 if position < 3 else int(config.black_note_count)
-		assert(scene.batch.notes.size() == count)
-		assert(classes(scene.batch.notes).all(func(pc): return pc in (BLACK if position == 3 else WHITE)))
-		assert(scene.batch.presentation == "simultaneous")
-		var answer: Array = global.get_flat_pitch_list(scene.batch.anwser)
-		assert(answer.size() == count and scene.check_pitch_match(answer))
-		assert(not scene.check_pitch_match(answer.slice(0, count - 1)))
-		assert(not scene.check_pitch_match(answer + ["c"]))
-		for slot in count:
-			var wrong = answer.duplicate()
-			wrong[slot] = NAMES[(NAMES.find(str(answer[slot])) + 1) % 12]
-			assert(not scene.check_pitch_match(wrong), "Inherited naming checks every target slot")
-		if count == 2:
-			var batch_before = scene.batch.duplicate(true)
-			scene.on_key_press(answer.slice(0, 1))
-			assert(scene.pattern_position == position and scene.batch == batch_before and scene.score == 0)
-		responses += count
-		scene.on_key_press(answer)
-		assert(scene.score == (1 if position == 3 else 0), "One response is one example, not one named tone")
-	assert(responses == (7 if number == 3 else 8))
-	assert(scene.patterns == 1 and scene.pattern_position == 0)
-	var correct: Array = global.get_flat_pitch_list(scene.batch.anwser)
-	var wrong_second = correct.duplicate()
-	wrong_second[1] = NAMES[(NAMES.find(str(correct[1])) + 1) % 12]
-	var batch_before = scene.batch.duplicate(true)
-	scene.on_key_press(wrong_second)
-	assert(not scene.pattern_valid and scene.pattern_position == 0 and scene.batch == batch_before)
-	for position in 4:
-		scene.on_key_press(global.get_flat_pitch_list(scene.batch.anwser))
-	assert(scene.score == 1 and scene.patterns == 1, "Wrong second name invalidates whole pattern, not previous completed patterns")
-	scene.play_neighbor(1)
-	assert(scene.assisted and not scene.pattern_valid)
-	for position in 4:
-		scene.record_response(true)
-	assert(scene.score == 1 and scene.patterns == 1, "An assisted pattern earns no new credit")
-	for pattern in range(2, 31):
-		for position in 4:
-			scene.record_response(true)
-		assert(scene.score == pattern and scene.patterns == pattern)
-		if pattern == 10:
-			assert(scene.session_score_text(scene.score) == "R2: 0/10")
-		elif pattern == 20:
-			assert(scene.session_score_text(scene.score) == "R3: 0/10")
-	assert(scene.session_score_text(scene.score).to_lower() == "3 rounds done")
-	await dispose_scene(scene)
-	await check_assistance18(global, practice, true)
+	await load("res://tests/support/core_scene_check.gd").check(self, practice)
 
 func check_reference18(practice: Dictionary):
 	assert(practice.practiceType == "REFERENCE_PATTERN")
@@ -252,23 +195,7 @@ func check_reference18(practice: Dictionary):
 		assert(step.block == ("A" if index % 8 < 4 else "G"))
 		assert(integers(step.cue_midi) == ([] if index % 4 == 3 else [45 if index % 8 < 4 else 55]))
 	assert(Plan18.reference_step({"mode": "blocks", "targets_per_cue": 3}, 6).window_complete)
-	var scene = load("res://scenes/practice_reference_pattern.tscn").instantiate()
-	root.add_child(scene)
-	await process_frame
-	scene.restart_reference()
-	for index in 36:
-		var local = index % 12
-		var block = int(local / 4)
-		var step = Plan18.reference_step(config, index)
-		assert(not step.window_complete and step.block == ["A", "D", "G"][block])
-		assert(step.extra == (local in [3, 7, 11]))
-		assert(integers(step.cue_midi) == ([] if step.extra else [[45], [50], [55]][block]))
-		assert(scene.step_index == index and flattened(scene.batch.anwser).size() == 1)
-		assert(flattened(scene.batch.question) == integers(step.cue_midi) + flattened(scene.batch.anwser))
-		assert(scene.score == 0)
-		scene.next_reference()
-	assert(scene.score == 0)
-	await dispose_scene(scene)
+	await load("res://tests/support/core_scene_check.gd").check(self, practice)
 
 func check_completion18(global, practices: Array):
 	var saved = global.file_data
@@ -408,5 +335,5 @@ func run():
 	midi.allNotesOff()
 	midi.synth.queue_free()
 	await create_timer(0.25).timeout
-	print("Class 18 passed: 32 entries / 30 activities / 8 exact source groups; 23 formulas x 80 twin-seeded cases; 11 fixed major chords; 7/8-response mixed patterns counted as four examples and 3x10 complete patterns; A/D/G 12-step references with unchanged legacy fallback; cumulative chromatic semitone assistance with safe MIDI boundaries; 4 manual guides; 10 optional naming and 2 optional recall adaptations do not block completion; no curriculum or progress writes.")
+	print("Class 18 passed: exact source groups, seeded formulas/chords, source pattern/reference plans, basic naming assistance, optional gating and current core-template views.")
 	quit()

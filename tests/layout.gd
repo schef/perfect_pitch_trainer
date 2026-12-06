@@ -97,7 +97,7 @@ func run():
 			await process_frame
 			for practice_index in global.get_masterclass().practices.size():
 				global.set_practice_index(practice_index)
-				var scene = load("res://scenes/practice_%s.tscn" % global.get_field("practiceType").to_lower()).instantiate()
+				var scene = load(load("res://scripts/practice_interaction.gd").scene_path(global.get_practice())).instantiate()
 				root.add_child(scene)
 				await check_layout(scene)
 				if global.get_field("practiceType") == "COMMENTS":

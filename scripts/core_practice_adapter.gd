@@ -4,17 +4,21 @@ extends RefCounted
 ## rewritten to claim that a simplified activity implements a specialized task.
 const CORE = {
 	"meditation": "meditation", "pitch_extraction": "pitch_identify_drill",
-	"pitch_naming": "pitch_naming_drill", "listening_judgment": "phone_practice",
-	"pitch_adjustment": "phone_practice", "personal_association": "phone_practice",
-	"instrument_exploration": "phone_practice",
+	"pitch_naming": "pitch_naming_drill", "listening_judgment": "listening_judgment",
+	"pitch_adjustment": "pitch_adjustment", "personal_association": "personal_association",
+	"instrument_exploration": "instrument_exploration",
 }
-const BASIC = ["MEDITATION", "PITCH_IDENTIFY_DRILL", "PITCH_NAMING_DRILL"]
+const BASIC = ["MEDITATION", "PITCH_IDENTIFY_DRILL", "PITCH_NAMING_DRILL", "LISTENING"]
 
 static func needs_review(practice: Dictionary) -> bool:
+	if practice.practiceType == "LISTENING":
+		return false
 	var type = practice.get("interaction_type", "")
 	return type in ["meditation", "pitch_extraction", "pitch_naming"] and (practice.has("phone") or practice.practiceType not in BASIC)
 
 static func scene_path(practice: Dictionary) -> String:
+	if practice.practiceType == "LISTENING":
+		return "res://scenes/practice_listening.tscn"
 	return "res://scenes/practice_%s.tscn" % CORE[practice.interaction_type]
 
 static func view(practice: Dictionary) -> Dictionary:

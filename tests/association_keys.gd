@@ -10,7 +10,7 @@ func run():
 	global.file_data = {}
 	global.set_masterclass_index(0)
 	global.set_practice_index(7)
-	var scene = load("res://scenes/practice_phone_practice.tscn").instantiate()
+	var scene = load("res://scenes/practice_personal_association.tscn").instantiate()
 	root.add_child(scene)
 	await process_frame
 	var keys = scene.color_keys
@@ -40,7 +40,7 @@ func run():
 	assert(not root.get_node("MidiPlayer").noteActionQueue.is_empty())
 	scene.queue_free()
 	await process_frame
-	scene = load("res://scenes/practice_phone_practice.tscn").instantiate()
+	scene = load("res://scenes/practice_personal_association.tscn").instantiate()
 	root.add_child(scene)
 	await process_frame
 	keys = scene.color_keys

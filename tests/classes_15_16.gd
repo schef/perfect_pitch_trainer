@@ -258,22 +258,13 @@ func check_recall_scene(global, practice: Dictionary):
 	await dispose_scene(scene)
 
 func check_manual_scene(practice: Dictionary):
-	assert(practice.practiceType == "PHONE_PRACTICE")
+	assert(practice.has("phone"))
 	assert(not practice.has("formula"), "Guidance is not a made-up generated test")
 	assert(practice.session.kind == "manual" and practice.session.assessment == "self_report")
 	for field in ["bpm", "tempo_bpm", "time_limit", "turn_order", "health_score", "readiness_score"]:
 		assert(not practice.has(field) and not practice.session.has(field), "Source guidance must not become invented timing, turns or a health test")
 	assert(practice.get("implementation_status", "") != "deferred")
-	var scene = load("res://scenes/practice_phone_practice.tscn").instantiate()
-	root.get_node("MidiPlayer").allNotesOff()
-	root.add_child(scene)
-	await process_frame
-	assert(practice.phone.instructions in scene.get_practice_info_text(), "Instructions remain available in the shared Info page")
-	assert(not scene.notes.is_empty())
-	assert(scene.find_child("Check", true, false) is Button or practice.phone.interaction == "listening_judgment")
-	assert(root.get_node("MidiPlayer").noteActionQueue.is_empty())
-	# Do NOT emit ManualComplete: logging deliberately writes progress.
-	await dispose_scene(scene)
+	await load("res://tests/support/core_scene_check.gd").check(self, practice)
 
 func disk_progress_snapshot(global) -> Dictionary:
 	var path: String = global.FILE_PATH
@@ -374,5 +365,5 @@ func run():
 	midi.allNotesOff()
 	midi.synth.queue_free()
 	await create_timer(0.25).timeout
-	print("Classes 15/16 passed: readiness guidance; 41 activities / 13 source groups; 38 formulas x 80 twin-seeded cases; 23 fixed major chords; exact source info; all target slots assessed; recall sequential/together checks with no autoplay; four manual guidance scenes; no curriculum or progress writes.")
+	print("Classes 15/16 passed: source groups and evidence, seeded formulas/chords, target assessment, recall checks and current core-template views.")
 	quit()

@@ -11,6 +11,7 @@ var back_navigation_pending := false
 var practice_info_screen: Node
 var menu_scroll_key := ""
 var tap_navigation_pending := false
+var template_debug_details: Label
 
 func generate_label(index: int, text: String):
 	var l = label.instantiate()
@@ -109,6 +110,7 @@ func _ready():
 	subtitle.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
 	init_scroll_array()
 	init_practice_info()
+	init_template_debug()
 	if scene_file_path == "res://scenes/root.tscn":
 		menu_scroll_key = "root"
 	elif scene_file_path == "res://scenes/masterclass.tscn":
@@ -130,6 +132,45 @@ func init_practice_info():
 	var info_button = generate_button(-2, "Practice info / source", "on_practice_info_pressed")
 	info_button.name = "PracticeInfo"
 	scroll_array.add_child(info_button)
+
+func init_template_debug():
+	if Global.practice_index < 0:
+		return
+	var debug_button: Button
+	for control in scroll_array.find_children("*", "Button", true, false):
+		if control.text == "Debug":
+			debug_button = control
+			break
+	if debug_button == null:
+		debug_button = create_practice_button("Debug")
+		debug_button.name = "TemplateDebug"
+		scroll_array.add_child(debug_button)
+	debug_button.pressed.connect(show_template_debug)
+	template_debug_details = create_practice_label("TemplateDebugDetails")
+	template_debug_details.theme = load("res://assets/font_small.tres")
+	template_debug_details.horizontal_alignment = HORIZONTAL_ALIGNMENT_LEFT
+	template_debug_details.hide()
+	scroll_array.add_child(template_debug_details)
+
+func show_template_debug():
+	var practice = Global.get_practice()
+	var source = Global.get_masterclass().practices[Global.practice_index]
+	var template_name = scene_file_path.get_file().get_basename().trim_prefix("practice_").capitalize()
+	var lines = PackedStringArray([
+		"Template: " + template_name,
+		"Scene: " + scene_file_path,
+		"Script: " + get_script().resource_path,
+		"Activity: %d.%d" % [int(Global.get_masterclass().id), int(practice.id) + 1],
+		"Stored definition type: " + str(source.practiceType),
+		"Interaction: " + ("listening (unscored)" if scene_file_path == "res://scenes/practice_listening.tscn" else str(practice.get("interaction_type", "supporting screen"))),
+	])
+	if scene_file_path == "res://scenes/practice_listening.tscn":
+		lines.append("Mode: Unscored listening (dedicated Listening template)")
+	if practice.has("core_review"):
+		lines.append("Adaptation: simplified core-template view")
+		lines.append(practice.core_review)
+	template_debug_details.text = "\n".join(lines)
+	template_debug_details.show()
 
 func on_practice_info_pressed(_index: int):
 	show_practice_info()

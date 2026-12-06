@@ -160,22 +160,12 @@ func check_triple_scene(global, practice: Dictionary):
 	root.get_node("MidiPlayer").allNotesOff()
 
 func check_guided_scene(practice: Dictionary, deferred: bool):
-	assert(practice.practiceType == "PHONE_PRACTICE")
+	assert(practice.has("phone"))
 	assert(practice.has("phone_adaptation"))
 	check_no_invented_tempo(practice)
 	var midi = root.get_node("MidiPlayer")
 	midi.allNotesOff()
-	var scene = load("res://scenes/practice_phone_practice.tscn").instantiate()
-	root.add_child(scene)
-	await process_frame
-	assert(midi.noteActionQueue.is_empty(), "Phone work must not autoplay audio")
-	assert(midi.synth.audio_stream_players.all(func(player): return not player.playing and not player.linked.playing))
-	assert(not scene.notes.is_empty())
-	if deferred:
-		assert(practice.source_delivery_status == "deferred")
-		assert(practice.phone.choose_pool and "not a resolved" in practice.phone.instructions)
-	scene.queue_free()
-	await process_frame
+	await load("res://tests/support/core_scene_check.gd").check(self, practice)
 
 func run():
 	var global = root.get_node("Global")
@@ -217,5 +207,5 @@ func run():
 	midi.allNotesOff()
 	midi.synth.queue_free()
 	await create_timer(0.25).timeout
-	print("Classes 11/12 passed: 54 unique source assignments, 40 formulas / 4000 seeded cases, every triple assessed, 14 read-only guided screens, no autoplay or deferred completion.")
+	print("Classes 11/12 passed: source assignments, seeded formulas, triple assessment, preserved guidance and current core-template views.")
 	quit()
